@@ -1,0 +1,43 @@
+{
+  "id": 34,
+  "title": {
+    "de": "Hans im Glück",
+    "en": "Hans in Luck"
+  },
+  "tags": ["A2", "Fairy Tale", "Everyday Life"],
+  "image": "34.webp",
+  "story": [
+    {
+      "de": "Hans arbeitet sieben Jahre für seinen Chef.",
+      "en": "Hans works for his employer for seven years."
+    },
+    {
+      "de": "Als Lohn bekommt er ein großes Stück Gold.",
+      "en": "As payment, he receives a large piece of gold."
+    },
+    {
+      "de": "Das Gold ist schwer, deshalb tauscht Hans es gegen ein Pferd.",
+      "en": "The gold is heavy, so Hans trades it for a horse."
+    },
+    {
+      "de": "Später tauscht er das Pferd gegen eine Kuh und die Kuh gegen ein Schwein.",
+      "en": "Later he trades the horse for a cow and the cow for a pig."
+    },
+    {
+      "de": "Danach bekommt er eine Gans und schließlich zwei Steine.",
+      "en": "After that he gets a goose and finally two stones."
+    },
+    {
+      "de": "Die Steine fallen in einen Brunnen.",
+      "en": "The stones fall into a well."
+    },
+    {
+      "de": "Hans hat jetzt nichts mehr, aber er fühlt sich frei und glücklich.",
+      "en": "Hans now has nothing left, but he feels free and happy."
+    },
+    {
+      "de": "Ohne schwere Sachen geht er zu seiner Mutter nach Hause.",
+      "en": "Without heavy things to carry, he goes home to his mother."
+    }
+  ]
+}

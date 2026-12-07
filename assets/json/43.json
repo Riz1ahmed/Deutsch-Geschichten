@@ -1,0 +1,51 @@
+{
+  "id": 43,
+  "title": {
+    "de": "Die Prinzessin auf der Erbse",
+    "en": "The Princess and the Pea"
+  },
+  "tags": ["A1", "Fairy Tale", "Family"],
+  "image": "43.webp",
+  "story": [
+    {
+      "de": "Ein Prinz möchte eine echte Prinzessin heiraten.",
+      "en": "A prince wants to marry a real princess."
+    },
+    {
+      "de": "Er sucht lange, aber er findet keine.",
+      "en": "He searches for a long time, but he finds none."
+    },
+    {
+      "de": "Eines Abends regnet es sehr stark.",
+      "en": "One evening, it rains very heavily."
+    },
+    {
+      "de": "Ein nasses Mädchen steht vor der Tür des Schlosses.",
+      "en": "A wet girl stands at the castle door."
+    },
+    {
+      "de": "Sie sagt: „Ich bin eine Prinzessin.“",
+      "en": "She says, “I am a princess.”"
+    },
+    {
+      "de": "Die Königin legt eine kleine Erbse unter viele Matratzen.",
+      "en": "The queen puts a small pea under many mattresses."
+    },
+    {
+      "de": "Das Mädchen schläft in diesem Bett.",
+      "en": "The girl sleeps in this bed."
+    },
+    {
+      "de": "Am Morgen sagt sie: „Ich habe sehr schlecht geschlafen.“",
+      "en": "In the morning, she says, “I slept very badly.”"
+    },
+    {
+      "de": "Die Königin glaubt nun, dass das Mädchen eine echte Prinzessin ist.",
+      "en": "The queen now believes that the girl is a real princess."
+    },
+    {
+      "de": "Der Prinz heiratet sie.",
+      "en": "The prince marries her."
+    }
+  ]
+}

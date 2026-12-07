@@ -1,0 +1,35 @@
+{
+  "id": 1,
+  "title": {
+    "de": "Der kleine Hund",
+    "en": "The Little Dog"
+  },
+  "tags": ["A1", "Animals", "Everyday Life"],
+  "image": "1.webp",
+  "story": [
+    {
+      "de": "Tom hat einen kleinen Hund. Der Hund heißt Max. Max ist braun und sehr süß.",
+      "en": "Tom has a little dog. The dog’s name is Max. Max is brown and very cute."
+    },
+    {
+      "de": "Jeden Morgen geht Tom mit Max in den Park. Max läuft gern und spielt mit einem roten Ball.",
+      "en": "Every morning, Tom goes to the park with Max. Max likes to run and play with a red ball."
+    },
+    {
+      "de": "Heute ist das Wetter schön. Die Sonne scheint, und viele Kinder spielen im Park.",
+      "en": "Today the weather is nice. The sun is shining, and many children are playing in the park."
+    },
+    {
+      "de": "Plötzlich sieht Max eine Katze. Er läuft zu ihr. Aber die Katze hat Angst und läuft weg.",
+      "en": "Suddenly, Max sees a cat. He runs towards her. But the cat is afraid and runs away."
+    },
+    {
+      "de": "Tom ruft: „Max, komm zurück!“ Max kommt zurück und setzt sich neben Tom. Tom gibt ihm Wasser.",
+      "en": "Tom calls, “Max, come back!” Max comes back and sits next to Tom. Tom gives him water."
+    },
+    {
+      "de": "Nach einer Stunde gehen sie nach Hause. Max bekommt etwas zu essen. Dann schläft er in seinem Bett. Er ist müde, aber glücklich.",
+      "en": "After an hour, they go home. Max gets something to eat. Then he sleeps in his bed. He is tired but happy."
+    }
+  ]
+}

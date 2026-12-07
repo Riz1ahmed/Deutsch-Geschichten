@@ -1,0 +1,23 @@
+{
+  "id": 63,
+  "title": {
+    "de": "Sindbad und die lebende Insel",
+    "en": "Sinbad and the Living Island"
+  },
+  "tags": ["A2", "Folktale", "Adventure", "Sea"],
+  "image": "63.webp",
+  "story": [
+    {
+      "de": "Sindbad fährt mit einem Schiff über das Meer. Eines Tages gehen die Männer auf eine kleine Insel. Sie machen ein Feuer und wollen dort essen.",
+      "en": "Sinbad sails across the sea. One day the men go ashore on a small island. They light a fire and get ready to eat."
+    },
+    {
+      "de": "Plötzlich bewegt sich der Boden. Die Insel ist ein riesiger Fisch! Alle laufen zum Schiff, aber Sindbad fällt ins Wasser. Er hält sich an einem Stück Holz fest.",
+      "en": "Suddenly the ground moves. The island is a giant fish! Everyone runs back to the ship, but Sinbad falls into the water. He holds on to a piece of wood."
+    },
+    {
+      "de": "Die Wellen tragen ihn zu einer echten Insel. Dort helfen ihm die Leute. Später kommt sein Schiff in den Hafen, und Sindbad kann nach Hause fahren.",
+      "en": "The waves carry him to a real island, where the people help him. Later his ship comes into port, and Sinbad can sail home."
+    }
+  ]
+}

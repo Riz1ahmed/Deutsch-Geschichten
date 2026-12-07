@@ -1,0 +1,47 @@
+{
+  "id": 14,
+  "title": {
+    "de": "Die Stadtmaus und die Landmaus",
+    "en": "The Town Mouse and the Country Mouse"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "14.webp",
+  "story": [
+    {
+      "de": "Eine Landmaus lebt auf einem ruhigen Bauernhof.",
+      "en": "A country mouse lives on a quiet farm."
+    },
+    {
+      "de": "Eines Tages besucht sie ihre Freundin, die Stadtmaus.",
+      "en": "One day she visits her friend, the town mouse."
+    },
+    {
+      "de": "Die Stadtmaus zeigt ihr ein großes Haus mit gutem Essen.",
+      "en": "The town mouse shows her a big house with fine food."
+    },
+    {
+      "de": "Es gibt Käse, Obst und viele leckere Sachen.",
+      "en": "There is cheese, fruit, and many tasty things."
+    },
+    {
+      "de": "Zuerst ist die Landmaus sehr glücklich.",
+      "en": "At first the country mouse is very happy."
+    },
+    {
+      "de": "Aber dann hören sie laute Schritte und verstecken sich schnell.",
+      "en": "But then they hear loud footsteps and hide quickly."
+    },
+    {
+      "de": "Die Landmaus hat Angst vor dem Lärm und der Gefahr.",
+      "en": "The country mouse is afraid of the noise and danger."
+    },
+    {
+      "de": "Sie sagt: „Lieber esse ich einfaches Brot in Ruhe.“",
+      "en": "She says, “I would rather eat simple bread in peace.”"
+    },
+    {
+      "de": "Ein ruhiges Leben ist oft besser als ein gefährlicher Luxus.",
+      "en": "A peaceful life is often better than dangerous luxury."
+    }
+  ]
+}

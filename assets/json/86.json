@@ -1,0 +1,23 @@
+{
+  "id": 86,
+  "title": {
+    "de": "Robinson Crusoe und Freitag",
+    "en": "Robinson Crusoe and Friday"
+  },
+  "tags": ["A2", "Adventure", "Sea"],
+  "image": "86.webp",
+  "story": [
+    {
+      "de": "Nach einem Sturm kommt Robinson allein auf eine Insel. Er holt Werkzeuge vom kaputten Schiff. Dann baut er eine Hütte und lernt, selbst Brot zu machen.",
+      "en": "After a storm, Robinson ends up alone on an island. He takes tools from the wrecked ship. Then he builds a hut and learns to make his own bread."
+    },
+    {
+      "de": "Jahrelang lebt er allein. Eines Tages sieht er einen Fußabdruck im Sand. Später hilft er einem Mann, der vor anderen Männern flieht. Robinson nennt ihn Freitag.",
+      "en": "He lives alone for years. One day he sees a footprint in the sand. Later he helps a man who is running away from other men. Robinson calls him Friday."
+    },
+    {
+      "de": "Die beiden leben und arbeiten zusammen. Als ein Schiff vor der Insel ankert, helfen sie seinem Kapitän. Er nimmt sie mit nach England.",
+      "en": "They live and work together. When a ship anchors off the island, they help its captain. He takes them to England."
+    }
+  ]
+}

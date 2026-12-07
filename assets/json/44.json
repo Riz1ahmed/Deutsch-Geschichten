@@ -1,0 +1,51 @@
+{
+  "id": 44,
+  "title": {
+    "de": "Das kleine Mädchen mit den Schwefelhölzern",
+    "en": "The Little Match Girl"
+  },
+  "tags": ["A2", "Fairy Tale", "Kindness"],
+  "image": "44.webp",
+  "story": [
+    {
+      "de": "Am letzten Abend des Jahres ist es draußen sehr kalt.",
+      "en": "On the last evening of the year, it is very cold outside."
+    },
+    {
+      "de": "Ein armes Mädchen verkauft Schwefelhölzer auf der Straße.",
+      "en": "A poor girl sells matches in the street."
+    },
+    {
+      "de": "Aber niemand kauft etwas, und ihre Hände sind ganz kalt.",
+      "en": "But nobody buys anything, and her hands are very cold."
+    },
+    {
+      "de": "Sie setzt sich in eine Ecke und zündet ein Schwefelholz an.",
+      "en": "She sits in a corner and lights a match."
+    },
+    {
+      "de": "Im kleinen Licht sieht sie einen warmen Ofen.",
+      "en": "In the little light, she sees a warm stove."
+    },
+    {
+      "de": "Beim nächsten Licht sieht sie ein gutes Essen und einen Weihnachtsbaum.",
+      "en": "In the next light, she sees a good meal and a Christmas tree."
+    },
+    {
+      "de": "Dann sieht sie ihre liebe Großmutter und möchte bei ihr bleiben.",
+      "en": "Then she sees her dear grandmother and wants to stay with her."
+    },
+    {
+      "de": "Am nächsten Morgen finden die Menschen das Mädchen leblos im Schnee.",
+      "en": "The next morning, people find the girl lifeless in the snow."
+    },
+    {
+      "de": "Niemand weiß, welche schönen Bilder sie in der Nacht gesehen hat.",
+      "en": "Nobody knows what beautiful visions she saw during the night."
+    },
+    {
+      "de": "Die traurige Geschichte erinnert uns daran, Menschen in Not zu helfen.",
+      "en": "The sad story reminds us to help people in need."
+    }
+  ]
+}

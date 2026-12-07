@@ -1,0 +1,23 @@
+{
+  "id": 75,
+  "title": {
+    "de": "Anansi und die Geschichten der Welt",
+    "en": "Anansi and the Stories of the World"
+  },
+  "tags": ["A2", "Folktale", "Mythology"],
+  "image": "75.webp",
+  "story": [
+    {
+      "de": "Alle Geschichten gehören Nyame, dem Gott des Himmels. Die Spinne Anansi möchte sie zu den Menschen bringen. Nyame gibt ihr dafür schwere Aufgaben.",
+      "en": "All the stories belong to Nyame, the sky god. Anansi the spider wants to bring them to the people. Nyame gives Anansi some difficult tasks in return."
+    },
+    {
+      "de": "Anansi bindet eine Schlange an einen langen Stock. Dann lockt sie Hornissen in einen leeren Kürbis. Mit weiteren Tricks fängt sie auch einen Leoparden und ein kleines Waldwesen.",
+      "en": "Anansi ties a snake to a long stick. Then the spider lures hornets into an empty gourd. With more tricks, Anansi also catches a leopard and a little forest spirit."
+    },
+    {
+      "de": "Nyame staunt und gibt Anansi die Geschichten. Sie bringt sie zu den Menschen. Seitdem erzählen die Menschen einander diese Geschichten.",
+      "en": "Nyame is amazed and gives Anansi the stories. Anansi brings them to the people. Ever since then, people have told one another these stories."
+    }
+  ]
+}

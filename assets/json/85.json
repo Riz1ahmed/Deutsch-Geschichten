@@ -1,0 +1,23 @@
+{
+  "id": 85,
+  "title": {
+    "de": "Die Schweizer Familie Robinson",
+    "en": "The Swiss Family Robinson"
+  },
+  "tags": ["A2", "Adventure", "Family"],
+  "image": "85.webp",
+  "story": [
+    {
+      "de": "Ein Schiff gerät in einen Sturm und bleibt vor einer Insel liegen. Eine Familie baut aus Fässern und Brettern ein kleines Boot. So kommen alle ans Ufer.",
+      "en": "A ship gets caught in a storm and runs aground off an island. A family builds a small boat from barrels and boards, and everyone makes it to shore."
+    },
+    {
+      "de": "Sie holen Werkzeuge und Tiere vom Schiff. In einem großen Baum bauen sie ein Haus. Bald haben sie einen Garten und genug zu essen.",
+      "en": "They fetch tools and animals from the ship. They build a house in a large tree. Soon they have a garden and enough to eat."
+    },
+    {
+      "de": "Viele Jahre später kommt ein Schiff vorbei. Einige aus der Familie wollen nach Europa zurück. Die Eltern bleiben auf der Insel, denn sie ist ihr Zuhause geworden.",
+      "en": "Many years later a ship passes by. Some of the family want to return to Europe. The parents stay because the island has become their home."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 61,
+  "title": {
+    "de": "Aladin und die Wunderlampe",
+    "en": "Aladdin and the Wonderful Lamp"
+  },
+  "tags": ["A2", "Folktale", "Magic", "Adventure"],
+  "image": "61.webp",
+  "story": [
+    {
+      "de": "Ein Zauberer schickt Aladin in eine Höhle. Dort soll Aladin eine alte Lampe holen. Als er die Lampe findet, lässt der Zauberer ihn in der Höhle zurück.",
+      "en": "A magician sends Aladdin into a cave to fetch an old lamp. When Aladdin finds it, the magician leaves him in the cave."
+    },
+    {
+      "de": "Aladin reibt die Lampe, und ein Geist erscheint. Der Geist bringt ihn nach Hause. Später baut er für Aladin und seine Frau einen Palast.",
+      "en": "Aladdin rubs the lamp, and a genie appears. The genie takes him home. Later, he builds a palace for Aladdin and his wife."
+    },
+    {
+      "de": "Der Zauberer stiehlt die Lampe und nimmt den Palast mit. Aladin findet seine Frau wieder. Gemeinsam holen sie die Lampe zurück, und der Geist bringt den Palast wieder nach Hause.",
+      "en": "The magician steals the lamp and takes the palace away with him. Aladdin finds his wife again. Together they get the lamp back, and the genie brings the palace home."
+    }
+  ]
+}

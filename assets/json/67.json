@@ -1,0 +1,23 @@
+{
+  "id": 67,
+  "title": {
+    "de": "Der sprechende Vogel",
+    "en": "The Talking Bird"
+  },
+  "tags": ["A2", "Folktale", "Magic", "Animals"],
+  "image": "67.webp",
+  "story": [
+    {
+      "de": "Zwei Brüder suchen einen sprechenden Vogel, einen singenden Baum und goldenes Wasser. Auf dem Weg hören sie laute Stimmen. Sie drehen sich um und werden zu Stein.",
+      "en": "Two brothers look for a talking bird, a singing tree and golden water. On the way they hear loud voices. They turn around and turn to stone."
+    },
+    {
+      "de": "Ihre Schwester Parizade sucht sie. Sie steckt sich Baumwolle in die Ohren und geht weiter. Oben auf dem Berg findet sie den Vogel, den Baum und das Wasser.",
+      "en": "Their sister Parizade goes looking for them. She puts cotton in her ears and keeps walking. At the top of the mountain she finds the bird, the tree and the water."
+    },
+    {
+      "de": "Mit dem Wasser macht sie aus den Steinen wieder Menschen. Später erzählt der Vogel dem König, dass Parizade und ihre Brüder seine Kinder sind. So findet die Familie zusammen.",
+      "en": "She uses the water to turn the stones back into people. Later the bird tells the king that Parizade and her brothers are his children. The family is together at last."
+    }
+  ]
+}

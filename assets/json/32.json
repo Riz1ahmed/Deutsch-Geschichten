@@ -1,0 +1,39 @@
+{
+  "id": 32,
+  "title": {
+    "de": "Das tapfere Schneiderlein",
+    "en": "The Brave Little Tailor"
+  },
+  "tags": ["A2", "Fairy Tale", "Adventure"],
+  "image": "32.webp",
+  "story": [
+    {
+      "de": "Ein Schneider isst Brot mit Marmelade.",
+      "en": "A tailor eats bread with jam."
+    },
+    {
+      "de": "Viele Fliegen kommen, und er trifft sieben mit einem Schlag.",
+      "en": "Many flies arrive, and he hits seven with one blow."
+    },
+    {
+      "de": "Er schreibt „Sieben auf einen Streich“ auf seinen Gürtel und geht in die Welt hinaus.",
+      "en": "He writes “Seven at one blow” on his belt and sets out into the world."
+    },
+    {
+      "de": "Ein Riese glaubt, dass der Schneider sieben Menschen besiegt hat.",
+      "en": "A giant believes that the tailor has defeated seven people."
+    },
+    {
+      "de": "Der Schneider ist nicht stark, aber er ist sehr klug.",
+      "en": "The tailor is not strong, but he is very clever."
+    },
+    {
+      "de": "Ein König gibt ihm schwere Aufgaben, die er mit guten Ideen löst.",
+      "en": "A king gives him difficult tasks, which he solves with clever ideas."
+    },
+    {
+      "de": "Am Ende heiratet er die Prinzessin und wird König.",
+      "en": "In the end, he marries the princess and becomes king."
+    }
+  ]
+}

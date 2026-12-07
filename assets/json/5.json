@@ -1,0 +1,35 @@
+{
+  "id": 5,
+  "title": {
+    "de": "Ein Tag im Wald",
+    "en": "A Day in the Forest"
+  },
+  "tags": ["A1", "Nature", "Everyday Life"],
+  "image": "5.webp",
+  "story": [
+    {
+      "de": "Am Samstag gehen Ben und Mia in den Wald. Das Wetter ist schön. Sie haben Brot, Äpfel und Wasser dabei.",
+      "en": "On Saturday, Ben and Mia go into the forest. The weather is nice. They have bread, apples and water with them."
+    },
+    {
+      "de": "Sie gehen einen kleinen Weg entlang. Überall sind große Bäume. Sie hören viele Vögel.",
+      "en": "They walk along a small path. There are tall trees everywhere. They hear many birds."
+    },
+    {
+      "de": "Mia sieht einen kleinen Bach. Das Wasser ist klar und kalt. Die Kinder bleiben dort stehen.",
+      "en": "Mia sees a little stream. The water is clear and cold. The children stop there."
+    },
+    {
+      "de": "Ben hat Hunger. Sie setzen sich auf einen Stein und essen ihr Brot. Danach trinken sie Wasser.",
+      "en": "Ben is hungry. They sit on a rock and eat their bread. Afterwards, they drink water."
+    },
+    {
+      "de": "Am Nachmittag kommen dunkle Wolken. „Wir müssen nach Hause“, sagt Mia.",
+      "en": "In the afternoon, dark clouds appear. “We have to go home,” says Mia."
+    },
+    {
+      "de": "Die Kinder gehen zurück. Zu Hause erzählen sie ihrer Mutter von ihrem schönen Tag im Wald.",
+      "en": "The children walk back. At home, they tell their mother about their lovely day in the forest."
+    }
+  ]
+}

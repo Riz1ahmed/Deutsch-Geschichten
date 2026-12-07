@@ -1,0 +1,47 @@
+{
+  "id": 12,
+  "title": {
+    "de": "Der Hirtenjunge und der Wolf",
+    "en": "The Boy Who Cried Wolf"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "12.webp",
+  "story": [
+    {
+      "de": "Ein Hirtenjunge passt auf seine Schafe auf.",
+      "en": "A shepherd boy watches his sheep."
+    },
+    {
+      "de": "Er langweilt sich und ruft: „Wolf! Wolf!“",
+      "en": "He is bored and shouts, “Wolf! Wolf!”"
+    },
+    {
+      "de": "Die Leute aus dem Dorf laufen schnell zu ihm.",
+      "en": "The people from the village run quickly to him."
+    },
+    {
+      "de": "Aber da ist kein Wolf.",
+      "en": "But there is no wolf."
+    },
+    {
+      "de": "Der Junge lacht, weil er die Leute getäuscht hat.",
+      "en": "The boy laughs because he has fooled the people."
+    },
+    {
+      "de": "Am nächsten Tag macht er das noch einmal.",
+      "en": "The next day he does it again."
+    },
+    {
+      "de": "Dann kommt wirklich ein Wolf auf den Hügel.",
+      "en": "Then a real wolf comes onto the hill."
+    },
+    {
+      "de": "Der Junge ruft laut um Hilfe, aber niemand glaubt ihm.",
+      "en": "The boy cries loudly for help, but no one believes him."
+    },
+    {
+      "de": "Man soll immer die Wahrheit sagen.",
+      "en": "One should always tell the truth."
+    }
+  ]
+}

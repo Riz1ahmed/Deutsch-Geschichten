@@ -1,0 +1,23 @@
+{
+  "id": 80,
+  "title": {
+    "de": "Die Mäuse und die Glocke",
+    "en": "Belling the Cat"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "80.webp",
+  "story": [
+    {
+      "de": "Eine Katze schleicht jeden Abend durch das Haus. Die Mäuse hören sie erst, wenn sie ganz nah ist. Darum treffen sie sich nachts unter dem Tisch.",
+      "en": "A cat creeps through the house every evening. The mice only hear her when she is very close. So they meet under the table at night."
+    },
+    {
+      "de": "Eine junge Maus sagt: „Wir hängen der Katze eine Glocke um den Hals. Dann hören wir sie immer.“ Alle Mäuse finden die Idee gut.",
+      "en": "A young mouse says, “We’ll put a bell around the cat’s neck. Then we’ll always hear her.” All the mice like the idea."
+    },
+    {
+      "de": "Eine alte Maus fragt: „Und wer hängt ihr die Glocke um?“ Jetzt sagen alle nichts mehr. Die Glocke bleibt auf dem Tisch.",
+      "en": "An old mouse asks, “And who will put the bell on her?” Now nobody says a word. The bell stays on the table."
+    }
+  ]
+}

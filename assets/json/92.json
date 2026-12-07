@@ -1,0 +1,23 @@
+{
+  "id": 92,
+  "title": {
+    "de": "Alice und das weiße Kaninchen",
+    "en": "Alice and the White Rabbit"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Adventure"],
+  "image": "92.webp",
+  "story": [
+    {
+      "de": "Alice sitzt mit ihrer Schwester am Fluss. Ein weißes Kaninchen läuft vorbei und schaut auf seine Uhr. Alice folgt ihm in ein Loch.",
+      "en": "Alice is sitting by the river with her sister. A white rabbit runs past and looks at his watch. Alice follows him down a hole."
+    },
+    {
+      "de": "Sie fällt sehr tief und kommt in einen Saal mit vielen Türen. Ein Getränk macht sie klein. Später wird sie wieder groß und trifft auf seltsame Leute.",
+      "en": "She falls a long way and lands in a hall full of doors. A drink makes her small. Later she grows tall again and meets some strange people."
+    },
+    {
+      "de": "Eine Königin wird wütend und schickt Spielkarten auf Alice los. Da wacht Alice neben ihrer Schwester auf. Alles war ein Traum.",
+      "en": "A queen gets angry and sends playing cards after Alice. Then Alice wakes up next to her sister. It was all a dream."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 30,
+  "title": {
+    "de": "Der Wolf und die sieben Geißlein",
+    "en": "The Wolf and the Seven Little Goats"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals"],
+  "image": "30.webp",
+  "story": [
+    {
+      "de": "Eine Ziegenmutter hat sieben kleine Kinder.",
+      "en": "A mother goat has seven little children."
+    },
+    {
+      "de": "Eines Tages geht sie in den Wald, um Essen zu holen.",
+      "en": "One day she goes into the forest to get food."
+    },
+    {
+      "de": "Sie warnt ihre Kinder: „Macht dem Wolf nicht die Tür auf!“",
+      "en": "She warns her children, “Do not open the door to the wolf!”"
+    },
+    {
+      "de": "Bald kommt der Wolf und versucht, wie die Mutter zu sprechen.",
+      "en": "Soon the wolf comes and tries to speak like their mother."
+    },
+    {
+      "de": "Die Kinder erkennen zuerst seine tiefe Stimme und seine dunkle Pfote.",
+      "en": "At first the children recognize his deep voice and dark paw."
+    },
+    {
+      "de": "Der Wolf macht seine Stimme weich und seine Pfote weiß.",
+      "en": "The wolf makes his voice soft and his paw white."
+    },
+    {
+      "de": "Nun öffnen die Kinder die Tür, und der Wolf frisst sechs von ihnen.",
+      "en": "Now the children open the door, and the wolf eats six of them."
+    },
+    {
+      "de": "Das jüngste Geißlein versteckt sich in einer großen Uhr.",
+      "en": "The youngest little goat hides in a large clock."
+    },
+    {
+      "de": "Als die Mutter zurückkommt, erzählt es ihr alles.",
+      "en": "When the mother returns, it tells her everything."
+    },
+    {
+      "de": "Sie findet den schlafenden Wolf und rettet ihre sechs Kinder aus seinem Bauch.",
+      "en": "She finds the sleeping wolf and rescues her six children from his belly."
+    },
+    {
+      "de": "Die Familie ist endlich wieder zusammen.",
+      "en": "The family is finally together again."
+    }
+  ]
+}

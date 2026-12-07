@@ -1,0 +1,23 @@
+{
+  "id": 73,
+  "title": {
+    "de": "Der Hase und der Löwe am Brunnen",
+    "en": "The Hare and the Lion at the Well"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "73.webp",
+  "story": [
+    {
+      "de": "Ein Löwe jagt jeden Tag viele Tiere. Die Tiere machen ihm ein Angebot: Jeden Tag kommt ein Tier zu ihm. Dafür lässt er die anderen in Ruhe.",
+      "en": "A lion hunts many animals every day. They make him an offer: One animal will come to him each day if he leaves the others alone."
+    },
+    {
+      "de": "Eines Tages kommt ein Hase spät. „Ein anderer Löwe wollte mich fressen“, sagt er. Er führt den Löwen zu einem tiefen Brunnen.",
+      "en": "One day a hare arrives late. “Another lion tried to eat me,” he says. He leads the lion to a deep well."
+    },
+    {
+      "de": "Der Löwe sieht sein Spiegelbild im Wasser. Er springt in den Brunnen und kommt nicht mehr heraus. Der Hase kehrt zu den anderen Tieren zurück.",
+      "en": "The lion sees his reflection in the water. He jumps into the well and cannot get back out. The hare returns to the other animals."
+    }
+  ]
+}

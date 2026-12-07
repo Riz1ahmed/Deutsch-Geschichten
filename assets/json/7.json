@@ -1,0 +1,35 @@
+{
+  "id": 7,
+  "title": {
+    "de": "Der verlorene Schlüssel",
+    "en": "The Lost Key"
+  },
+  "tags": ["A2", "Everyday Life"],
+  "image": "7.webp",
+  "story": [
+    {
+      "de": "Auf dem Weg nach Hause findet Anna einen Schlüssel neben einer Bank im Park. Sie hebt ihn auf und schaut sich um.",
+      "en": "On her way home, Anna finds a key next to a bench in the park. She picks it up and looks around."
+    },
+    {
+      "de": "In der Nähe steht eine ältere Frau. Sie sucht etwas in ihrer Tasche und sieht sehr nervös aus.",
+      "en": "An older woman is standing nearby. She is looking for something in her bag and looks very nervous."
+    },
+    {
+      "de": "Anna fragt: „Entschuldigung, suchen Sie vielleicht einen Schlüssel?“ Die Frau nickt und erklärt, dass sie ihren Hausschlüssel verloren hat.",
+      "en": "Anna asks, “Excuse me, are you perhaps looking for a key?” The woman nods and explains that she has lost her house key."
+    },
+    {
+      "de": "Anna zeigt ihr den Schlüssel. Die Frau erkennt ihn sofort. „Das ist meiner!“, ruft sie glücklich.",
+      "en": "Anna shows her the key. The woman recognizes it immediately. “That’s mine!” she cries happily."
+    },
+    {
+      "de": "Sie bedankt sich bei Anna und möchte ihr etwas Geld geben. Anna sagt freundlich: „Das ist nicht nötig.“",
+      "en": "She thanks Anna and wants to give her some money. Anna says kindly, “That’s not necessary.”"
+    },
+    {
+      "de": "Als Anna nach Hause kommt, erzählt sie ihrer Familie, was passiert ist. Sie freut sich, dass sie helfen konnte.",
+      "en": "When Anna gets home, she tells her family what happened. She is happy that she was able to help."
+    }
+  ]
+}

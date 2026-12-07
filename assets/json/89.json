@@ -1,0 +1,23 @@
+{
+  "id": 89,
+  "title": {
+    "de": "Die drei Musketiere",
+    "en": "The Three Musketeers"
+  },
+  "tags": ["A2", "Adventure", "Historical Fiction"],
+  "image": "89.webp",
+  "story": [
+    {
+      "de": "D’Artagnan reist nach Paris, weil er Musketier werden will. Dort lernt er Athos, Porthos und Aramis kennen. Bald werden die vier Freunde.",
+      "en": "D’Artagnan goes to Paris because he wants to become a musketeer. There he meets Athos, Porthos and Aramis. The four soon become friends."
+    },
+    {
+      "de": "Die Königin hat einem Freund in England ihre Diamanten geschenkt. Nun soll sie die Diamanten bei einem Fest tragen. Die vier Freunde wollen sie zurückholen.",
+      "en": "The queen has given her diamonds to a friend in England. Now she is expected to wear them at a party. The four friends set out to bring them back."
+    },
+    {
+      "de": "Auf dem Weg müssen drei von ihnen zurückbleiben. D’Artagnan erreicht England allein und bringt die Diamanten rechtzeitig nach Paris. Die Königin kann sie beim Fest tragen.",
+      "en": "Three of them have to stay behind along the way. D’Artagnan reaches England alone and gets the diamonds back to Paris in time. The queen can wear them at the party."
+    }
+  ]
+}

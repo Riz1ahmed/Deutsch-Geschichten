@@ -1,0 +1,23 @@
+{
+  "id": 82,
+  "title": {
+    "de": "Reise zum Mittelpunkt der Erde",
+    "en": "Journey to the Center of the Earth"
+  },
+  "tags": ["A2", "Adventure", "Science Fiction"],
+  "image": "82.webp",
+  "story": [
+    {
+      "de": "Ein Professor findet in einem alten Buch eine Nachricht. Ein Vulkan in Island soll der Eingang zu einer Welt tief unter der Erde sein. Er reist mit seinem Neffen Axel dorthin.",
+      "en": "A professor finds a message in an old book. It says a volcano in Iceland is the entrance to a world deep underground. He goes there with his nephew Axel."
+    },
+    {
+      "de": "Ein Mann namens Hans führt sie in den Vulkan. Tief unten finden sie ein Meer. Auf einem Floß fahren sie zwischen riesigen Tieren hindurch.",
+      "en": "A man named Hans leads them into the volcano. Far below, they find a sea. They sail on a raft past enormous animals."
+    },
+    {
+      "de": "Ein starker Strom zieht das Floß in einen dunklen Gang. Heißes Wasser trägt die Männer nach oben. Sie kommen in Italien aus einem anderen Vulkan heraus.",
+      "en": "A strong current pulls the raft into a dark passage. Hot water carries the men upward. They come out of another volcano in Italy."
+    }
+  ]
+}

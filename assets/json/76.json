@@ -1,0 +1,23 @@
+{
+  "id": 76,
+  "title": {
+    "de": "Die Schildkröte und das Fest im Himmel",
+    "en": "The Tortoise and the Feast in the Sky"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "76.webp",
+  "story": [
+    {
+      "de": "Die Vögel sind zu einem Fest im Himmel eingeladen. Die Schildkröte möchte mit. Jeder Vogel leiht ihr eine Feder, und bald kann sie fliegen.",
+      "en": "The birds are invited to a feast in the sky. The tortoise wants to go too. Each bird lends the tortoise a feather, and soon the tortoise can fly."
+    },
+    {
+      "de": "Oben sagt die Schildkröte: „Mein Name ist Alle.“ Als die Gastgeber sagen: „Das Essen ist für alle“, nimmt sie alles für sich.",
+      "en": "Up in the sky, the tortoise says, “My name is Everyone.” When the hosts say, “The food is for everyone,” the tortoise takes it all."
+    },
+    {
+      "de": "Die Vögel holen ihre Federn zurück. Die Schildkröte fällt vom Himmel, und ihr Panzer bricht. Die Stücke wachsen wieder zusammen, aber die Risse kann man noch sehen.",
+      "en": "The birds take back their feathers. The tortoise falls from the sky, and the shell breaks. The pieces grow back together, but you can still see the cracks."
+    }
+  ]
+}

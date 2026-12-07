@@ -1,0 +1,23 @@
+{
+  "id": 71,
+  "title": {
+    "de": "Der Affe und das Krokodil",
+    "en": "The Monkey and the Crocodile"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "71.webp",
+  "story": [
+    {
+      "de": "Ein Affe lebt in einem Baum am Wasser. Jeden Tag gibt er einem Krokodil süße Früchte. Die beiden werden Freunde.",
+      "en": "A monkey lives in a tree by the water. Every day he gives a crocodile sweet fruit. They become friends."
+    },
+    {
+      "de": "Eines Tages trägt das Krokodil den Affen auf seinem Rücken ins Wasser. Dort sagt es: „Meine Frau will dein Herz essen.“",
+      "en": "One day the crocodile carries the monkey into the water on his back. There he says, “My wife wants to eat your heart.”"
+    },
+    {
+      "de": "Der Affe sagt: „Mein Herz liegt noch im Baum!“ Das Krokodil bringt ihn zurück. Der Affe springt auf einen Ast und bleibt dort oben.",
+      "en": "The monkey says, “I left my heart in the tree!” The crocodile takes him back. The monkey jumps onto a branch and stays up there."
+    }
+  ]
+}

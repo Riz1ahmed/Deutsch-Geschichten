@@ -1,0 +1,23 @@
+{
+  "id": 65,
+  "title": {
+    "de": "Das fliegende Holzpferd",
+    "en": "The Flying Wooden Horse"
+  },
+  "tags": ["A2", "Folktale", "Magic", "Adventure"],
+  "image": "65.webp",
+  "story": [
+    {
+      "de": "Ein Mann bringt dem König ein Pferd aus Holz. Der Prinz setzt sich darauf und dreht an einem kleinen Knopf. Sofort fliegt das Pferd in die Luft.",
+      "en": "A man brings the king a wooden horse. The prince climbs onto it and turns a small knob. The horse immediately takes to the air."
+    },
+    {
+      "de": "Nach langer Zeit findet der Prinz den Knopf für die Landung. In einem fernen Land lernt er eine Prinzessin kennen. Der Mann mit dem Holzpferd nimmt sie jedoch mit.",
+      "en": "It takes the prince a long time to find the knob for landing. In a faraway land he meets a princess, but the man who brought the wooden horse takes her away."
+    },
+    {
+      "de": "Der Prinz sucht die Prinzessin und findet sie am Hof eines anderen Königs. Er hilft ihr auf das Pferd, und die beiden fliegen zusammen fort.",
+      "en": "The prince looks for the princess and finds her at another king’s court. He helps her onto the horse, and they fly away together."
+    }
+  ]
+}

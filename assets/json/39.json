@@ -1,0 +1,43 @@
+{
+  "id": 39,
+  "title": {
+    "de": "Der süße Brei",
+    "en": "Sweet Porridge"
+  },
+  "tags": ["A1", "Fairy Tale", "Magic"],
+  "image": "39.webp",
+  "story": [
+    {
+      "de": "Ein Mädchen lebt mit seiner Mutter in einem kleinen Haus.",
+      "en": "A girl lives with her mother in a little house."
+    },
+    {
+      "de": "Sie sind arm und haben oft Hunger.",
+      "en": "They are poor and are often hungry."
+    },
+    {
+      "de": "Eine alte Frau schenkt dem Mädchen einen kleinen Topf.",
+      "en": "An old woman gives the girl a little pot."
+    },
+    {
+      "de": "Wenn das Mädchen „Töpfchen, koche!“ sagt, kocht der Topf süßen Brei.",
+      "en": "When the girl says “Little pot, cook!”, the pot cooks sweet porridge."
+    },
+    {
+      "de": "Mit den Worten „Töpfchen, steh!“ hört er auf.",
+      "en": "With the words “Little pot, stop!”, it stops."
+    },
+    {
+      "de": "Eines Tages kocht die Mutter Brei, aber sie kennt die zweiten Worte nicht.",
+      "en": "One day the mother cooks porridge, but she does not know the second phrase."
+    },
+    {
+      "de": "Der Brei läuft aus dem Topf und bis auf die Straße.",
+      "en": "The porridge flows out of the pot and onto the street."
+    },
+    {
+      "de": "Das Mädchen kommt nach Hause und stoppt den Topf.",
+      "en": "The girl comes home and stops the pot."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 25,
+  "title": {
+    "de": "Rapunzel",
+    "en": "Rapunzel"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "25.webp",
+  "story": [
+    {
+      "de": "Eine Zauberin hält ein Mädchen namens Rapunzel in einem hohen Turm fest.",
+      "en": "A sorceress keeps a girl named Rapunzel in a tall tower."
+    },
+    {
+      "de": "Der Turm hat keine Tür, nur ein Fenster ganz oben.",
+      "en": "The tower has no door, only a window at the very top."
+    },
+    {
+      "de": "Rapunzel hat sehr lange goldene Haare.",
+      "en": "Rapunzel has very long golden hair."
+    },
+    {
+      "de": "Wenn die Zauberin kommt, lässt Rapunzel ihre Haare herunter.",
+      "en": "When the sorceress comes, Rapunzel lets down her hair."
+    },
+    {
+      "de": "Eines Tages hört ein Prinz Rapunzel singen.",
+      "en": "One day a prince hears Rapunzel singing."
+    },
+    {
+      "de": "Er lernt, wie er zu ihr hinaufkommen kann.",
+      "en": "He learns how to climb up to her."
+    },
+    {
+      "de": "Die beiden mögen sich und planen, gemeinsam wegzugehen.",
+      "en": "They like each other and plan to leave together."
+    },
+    {
+      "de": "Doch die Zauberin entdeckt ihren Plan und bringt Rapunzel an einen anderen Ort.",
+      "en": "But the sorceress discovers their plan and takes Rapunzel somewhere else."
+    },
+    {
+      "de": "Der Prinz fällt vom Turm und verliert sein Augenlicht.",
+      "en": "The prince falls from the tower and loses his sight."
+    },
+    {
+      "de": "Nach langer Zeit findet er Rapunzel wieder.",
+      "en": "After a long time he finds Rapunzel again."
+    },
+    {
+      "de": "Ihre Tränen heilen seine Augen, und sie leben glücklich zusammen.",
+      "en": "Her tears heal his eyes, and they live happily together."
+    }
+  ]
+}

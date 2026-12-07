@@ -1,0 +1,47 @@
+{
+  "id": 19,
+  "title": {
+    "de": "Der Wolf im Schafspelz",
+    "en": "The Wolf in Sheep's Clothing"
+  },
+  "tags": ["A2", "Fable", "Animals"],
+  "image": "19.webp",
+  "story": [
+    {
+      "de": "Ein hungriger Wolf will in die Nähe einer Schafherde kommen.",
+      "en": "A hungry wolf wants to get close to a flock of sheep."
+    },
+    {
+      "de": "Die Schafe laufen aber immer vor ihm weg.",
+      "en": "But the sheep always run away from him."
+    },
+    {
+      "de": "Darum hat der Wolf einen Plan.",
+      "en": "So the wolf has a plan."
+    },
+    {
+      "de": "Er zieht ein Schafsfell an und stellt sich zwischen die Schafe.",
+      "en": "He puts on a sheep's skin and stands among the sheep."
+    },
+    {
+      "de": "Zuerst bemerkt niemand den Wolf.",
+      "en": "At first nobody notices the wolf."
+    },
+    {
+      "de": "Doch sein Blick und sein Verhalten sind anders als bei den Schafen.",
+      "en": "But his look and behavior are different from the sheep."
+    },
+    {
+      "de": "Bald wird klar, dass er kein echtes Schaf ist.",
+      "en": "Soon it becomes clear that he is not a real sheep."
+    },
+    {
+      "de": "Die Herde ist in Gefahr, nur weil sie dem Schein vertraut hat.",
+      "en": "The flock is in danger only because it trusted appearances."
+    },
+    {
+      "de": "Man soll nicht nur nach dem Äußeren urteilen.",
+      "en": "One should not judge only by appearances."
+    }
+  ]
+}

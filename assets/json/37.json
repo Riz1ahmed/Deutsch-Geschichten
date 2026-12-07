@@ -1,0 +1,43 @@
+{
+  "id": 37,
+  "title": {
+    "de": "Die sechs Schwäne",
+    "en": "The Six Swans"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals", "Magic"],
+  "image": "37.webp",
+  "story": [
+    {
+      "de": "Eine böse Königin verwandelt sechs Brüder in Schwäne.",
+      "en": "An evil queen turns six brothers into swans."
+    },
+    {
+      "de": "Ihre Schwester möchte sie retten.",
+      "en": "Their sister wants to save them."
+    },
+    {
+      "de": "Sie muss sechs Jahre lang schweigen und sechs Hemden aus Sternblumen nähen.",
+      "en": "She must stay silent for six years and sew six shirts from starflowers."
+    },
+    {
+      "de": "Ein König findet sie im Wald und heiratet sie.",
+      "en": "A king finds her in the forest and marries her."
+    },
+    {
+      "de": "Auch als sie in große Gefahr kommt, spricht sie kein Wort.",
+      "en": "Even when she is in great danger, she does not say a word."
+    },
+    {
+      "de": "Am letzten Tag kommen die sechs Schwäne zu ihr.",
+      "en": "On the final day, the six swans come to her."
+    },
+    {
+      "de": "Sie wirft ihnen die Hemden zu, und sie werden wieder Menschen.",
+      "en": "She throws the shirts to them, and they become human again."
+    },
+    {
+      "de": "Nur der jüngste Bruder behält einen Flügel, weil sein Hemd noch nicht ganz fertig ist.",
+      "en": "Only the youngest brother keeps one wing because his shirt is not quite finished."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 28,
+  "title": {
+    "de": "Die Bremer Stadtmusikanten",
+    "en": "The Bremen Town Musicians"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals", "Adventure"],
+  "image": "28.webp",
+  "story": [
+    {
+      "de": "Ein alter Esel kann nicht mehr so gut arbeiten wie früher.",
+      "en": "An old donkey can no longer work as well as before."
+    },
+    {
+      "de": "Er möchte nach Bremen gehen und Musiker werden.",
+      "en": "He wants to go to Bremen and become a musician."
+    },
+    {
+      "de": "Auf dem Weg trifft er einen Hund, eine Katze und einen Hahn.",
+      "en": "On the way he meets a dog, a cat, and a rooster."
+    },
+    {
+      "de": "Alle vier sind alt und suchen ein neues Zuhause.",
+      "en": "All four are old and are looking for a new home."
+    },
+    {
+      "de": "Am Abend sehen sie ein Haus im Wald.",
+      "en": "In the evening they see a house in the forest."
+    },
+    {
+      "de": "Darin sitzen Räuber an einem Tisch und essen.",
+      "en": "Inside, robbers are sitting at a table and eating."
+    },
+    {
+      "de": "Die Tiere stellen sich aufeinander und machen großen Lärm.",
+      "en": "The animals stand on top of each other and make a great noise."
+    },
+    {
+      "de": "Die Räuber bekommen Angst und laufen weg.",
+      "en": "The robbers get scared and run away."
+    },
+    {
+      "de": "Die Tiere gehen hinein, essen und schlafen dort.",
+      "en": "The animals go inside, eat, and sleep there."
+    },
+    {
+      "de": "Als ein Räuber zurückkommt, erschrecken sie ihn noch einmal.",
+      "en": "When one robber returns, they frighten him again."
+    },
+    {
+      "de": "Die vier Freunde bleiben in dem Haus und leben glücklich zusammen.",
+      "en": "The four friends stay in the house and live happily together."
+    }
+  ]
+}

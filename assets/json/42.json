@@ -1,0 +1,51 @@
+{
+  "id": 42,
+  "title": {
+    "de": "Die kleine Meerjungfrau",
+    "en": "The Little Mermaid"
+  },
+  "tags": ["A2", "Fairy Tale", "Fantasy"],
+  "image": "42.webp",
+  "story": [
+    {
+      "de": "Tief im Meer lebt eine kleine Meerjungfrau mit ihrer Familie.",
+      "en": "Deep in the sea, a little mermaid lives with her family."
+    },
+    {
+      "de": "Sie möchte die Welt über dem Wasser kennenlernen.",
+      "en": "She wants to get to know the world above the water."
+    },
+    {
+      "de": "Eines Tages sieht sie ein Schiff mit einem jungen Prinzen.",
+      "en": "One day, she sees a ship with a young prince."
+    },
+    {
+      "de": "Ein Sturm kommt, und der Prinz fällt ins Meer.",
+      "en": "A storm comes, and the prince falls into the sea."
+    },
+    {
+      "de": "Die Meerjungfrau rettet ihn und bringt ihn ans Ufer.",
+      "en": "The mermaid saves him and brings him to shore."
+    },
+    {
+      "de": "Eine Meerhexe gibt ihr Beine, aber dafür verliert sie ihre Stimme.",
+      "en": "A sea witch gives her legs, but in return she loses her voice."
+    },
+    {
+      "de": "Der Prinz ist freundlich zu ihr, doch er heiratet eine andere Frau.",
+      "en": "The prince is kind to her, but he marries another woman."
+    },
+    {
+      "de": "Die Meerjungfrau möchte ihm nicht wehtun.",
+      "en": "The mermaid does not want to hurt him."
+    },
+    {
+      "de": "Sie kehrt nicht zu ihrem alten Leben zurück, sondern wird ein Luftgeist.",
+      "en": "She does not return to her old life but becomes a spirit of the air."
+    },
+    {
+      "de": "Nun kann sie anderen Menschen helfen.",
+      "en": "Now she can help other people."
+    }
+  ]
+}

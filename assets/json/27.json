@@ -1,0 +1,55 @@
+{
+  "id": 27,
+  "title": {
+    "de": "Der Froschkönig",
+    "en": "The Frog Prince"
+  },
+  "tags": ["A1", "Fairy Tale", "Animals", "Magic"],
+  "image": "27.webp",
+  "story": [
+    {
+      "de": "Eine Prinzessin spielt mit einer goldenen Kugel.",
+      "en": "A princess plays with a golden ball."
+    },
+    {
+      "de": "Die Kugel fällt in einen tiefen Brunnen.",
+      "en": "The ball falls into a deep well."
+    },
+    {
+      "de": "Die Prinzessin weint, denn sie kann die Kugel nicht holen.",
+      "en": "The princess cries because she cannot get the ball."
+    },
+    {
+      "de": "Ein Frosch sagt: „Ich helfe dir. Aber du musst mein Freund sein.“",
+      "en": "A frog says, “I will help you. But you must be my friend.”"
+    },
+    {
+      "de": "Die Prinzessin sagt ja.",
+      "en": "The princess says yes."
+    },
+    {
+      "de": "Der Frosch holt die Kugel, aber die Prinzessin läuft weg.",
+      "en": "The frog retrieves the ball, but the princess runs away."
+    },
+    {
+      "de": "Am Abend kommt er zum Schloss.",
+      "en": "In the evening he comes to the castle."
+    },
+    {
+      "de": "Der König sagt: „Du musst dein Versprechen halten.“",
+      "en": "The king says, “You must keep your promise.”"
+    },
+    {
+      "de": "Die Prinzessin lässt den Frosch herein und teilt ihr Essen mit ihm.",
+      "en": "The princess lets the frog in and shares her food with him."
+    },
+    {
+      "de": "Später wird der Frosch wieder ein Prinz, denn ein Zauber endet.",
+      "en": "Later the frog becomes a prince again because a spell ends."
+    },
+    {
+      "de": "Die beiden beginnen ein glückliches Leben.",
+      "en": "The two begin a happy life."
+    }
+  ]
+}

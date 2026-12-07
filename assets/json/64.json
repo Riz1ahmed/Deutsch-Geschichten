@@ -1,0 +1,23 @@
+{
+  "id": 64,
+  "title": {
+    "de": "Der Fischer und der Flaschengeist",
+    "en": "The Fisherman and the Genie"
+  },
+  "tags": ["A2", "Folktale", "Magic", "Sea"],
+  "image": "64.webp",
+  "story": [
+    {
+      "de": "Ein Fischer zieht eine alte Flasche aus dem Meer. Er öffnet sie, und ein riesiger Geist kommt heraus. Der Geist ist wütend und droht dem Fischer.",
+      "en": "A fisherman pulls an old bottle out of the sea. He opens it, and a huge genie comes out. The genie is angry and threatens him."
+    },
+    {
+      "de": "„Du bist viel zu groß für diese kleine Flasche“, sagt der Fischer. Der Geist will es ihm zeigen. Er wird zu Rauch und fliegt wieder hinein.",
+      "en": "“You’re far too big for this little bottle,” says the fisherman. The genie wants to prove him wrong. He turns into smoke and flies back inside."
+    },
+    {
+      "de": "Schnell macht der Fischer die Flasche zu. Der Geist verspricht jetzt, ihm zu helfen. Der Fischer lässt ihn frei, und der Geist zeigt ihm einen See mit bunten Fischen.",
+      "en": "The fisherman quickly closes the bottle. The genie now promises to help him. The fisherman lets him out, and the genie shows him a lake full of colorful fish."
+    }
+  ]
+}

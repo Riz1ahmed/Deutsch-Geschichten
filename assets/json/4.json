@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "title": {
+    "de": "Der hungrige Fuchs",
+    "en": "The Hungry Fox"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "4.webp",
+  "story": [
+    {
+      "de": "Ein Fuchs geht durch den Wald. Er hat großen Hunger und sucht etwas zu essen.",
+      "en": "A fox walks through the forest. He is very hungry and looks for something to eat."
+    },
+    {
+      "de": "Er sieht viele schöne Trauben an einer Pflanze. Die Trauben hängen sehr hoch.",
+      "en": "He sees many beautiful grapes on a plant. The grapes are hanging very high."
+    },
+    {
+      "de": "„Die Trauben sehen lecker aus“, sagt der Fuchs. Er springt hoch, aber er kommt nicht an die Trauben.",
+      "en": "“The grapes look delicious,” says the fox. He jumps high, but he cannot reach the grapes."
+    },
+    {
+      "de": "Er versucht es noch einmal. Dann versucht er es wieder. Aber die Trauben sind zu hoch.",
+      "en": "He tries again. Then he tries once more. But the grapes are too high."
+    },
+    {
+      "de": "Der Fuchs ist jetzt müde und wütend. Er sagt: „Die Trauben sind bestimmt sauer!“",
+      "en": "The fox is now tired and angry. He says, “The grapes are probably sour!”"
+    },
+    {
+      "de": "Er geht weiter und sucht anderes Essen. Aber er weiß nicht, wie die Trauben wirklich schmecken.",
+      "en": "He walks on and looks for other food. But he does not know how the grapes really taste."
+    }
+  ]
+}

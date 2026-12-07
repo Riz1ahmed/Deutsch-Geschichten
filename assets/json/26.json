@@ -1,0 +1,55 @@
+{
+  "id": 26,
+  "title": {
+    "de": "Dornröschen",
+    "en": "Sleeping Beauty"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "26.webp",
+  "story": [
+    {
+      "de": "Ein König und eine Königin bekommen eine Tochter.",
+      "en": "A king and queen have a daughter."
+    },
+    {
+      "de": "Sie feiern ein großes Fest und laden viele weise Frauen ein.",
+      "en": "They hold a big celebration and invite many wise women."
+    },
+    {
+      "de": "Eine Frau bekommt keine Einladung und ist sehr wütend.",
+      "en": "One woman receives no invitation and is very angry."
+    },
+    {
+      "de": "Sie sagt, dass die Prinzessin an ihrem fünfzehnten Geburtstag sterben soll.",
+      "en": "She says that the princess will die on her fifteenth birthday."
+    },
+    {
+      "de": "Eine andere Frau ändert den Zauber: Die Prinzessin wird nur hundert Jahre schlafen.",
+      "en": "Another woman changes the spell: the princess will only sleep for a hundred years."
+    },
+    {
+      "de": "Als Dornröschen fünfzehn wird, sticht sie sich an einer Spindel.",
+      "en": "When Sleeping Beauty turns fifteen, she pricks herself on a spindle."
+    },
+    {
+      "de": "Sie schläft ein, und alle Menschen im Schloss schlafen ebenfalls ein.",
+      "en": "She falls asleep, and everyone in the castle falls asleep too."
+    },
+    {
+      "de": "Um das Schloss wachsen viele Rosen mit Dornen.",
+      "en": "Many roses with thorns grow around the castle."
+    },
+    {
+      "de": "Nach hundert Jahren kommt ein Prinz und findet einen Weg hinein.",
+      "en": "After a hundred years, a prince comes and finds a way inside."
+    },
+    {
+      "de": "Er küsst Dornröschen, und der Zauber endet.",
+      "en": "He kisses Sleeping Beauty, and the spell ends."
+    },
+    {
+      "de": "Alle wachen auf, und das Schloss wird wieder lebendig.",
+      "en": "Everyone wakes up, and the castle comes back to life."
+    }
+  ]
+}

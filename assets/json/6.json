@@ -1,0 +1,35 @@
+{
+  "id": 6,
+  "title": {
+    "de": "Der Löwe und die Maus",
+    "en": "The Lion and the Mouse"
+  },
+  "tags": ["A2", "Fable", "Animals"],
+  "image": "6.webp",
+  "story": [
+    {
+      "de": "Ein großer Löwe schläft unter einem Baum. Eine kleine Maus läuft über seinen Fuß. Davon wacht der Löwe auf.",
+      "en": "A big lion is sleeping under a tree. A little mouse runs over his foot. This wakes the lion up."
+    },
+    {
+      "de": "Er fängt die Maus. Sie hat Angst und bittet ihn: „Lass mich bitte frei! Vielleicht kann ich dir eines Tages helfen.“",
+      "en": "He catches the mouse. She is afraid and begs him, “Please let me go! Maybe I can help you one day.”"
+    },
+    {
+      "de": "Der Löwe lacht, weil die Maus so klein ist. Trotzdem lässt er sie frei.",
+      "en": "The lion laughs because the mouse is so small. Nevertheless, he lets her go."
+    },
+    {
+      "de": "Ein paar Tage später gerät der Löwe in ein Netz. Er kann sich nicht befreien und ruft laut um Hilfe.",
+      "en": "A few days later, the lion gets caught in a net. He cannot free himself and calls loudly for help."
+    },
+    {
+      "de": "Die Maus hört ihn und kommt sofort. Mit ihren kleinen Zähnen beißt sie die Seile durch.",
+      "en": "The mouse hears him and comes immediately. She bites through the ropes with her little teeth."
+    },
+    {
+      "de": "Endlich ist der Löwe frei. Er bedankt sich bei der Maus. Jetzt versteht er, dass auch kleine Tiere große Hilfe leisten können.",
+      "en": "Finally, the lion is free. He thanks the mouse. Now he understands that even small animals can be a great help."
+    }
+  ]
+}

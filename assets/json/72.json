@@ -1,0 +1,23 @@
+{
+  "id": 72,
+  "title": {
+    "de": "Der blaue Schakal",
+    "en": "The Blue Jackal"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "72.webp",
+  "story": [
+    {
+      "de": "Ein Schakal läuft vor Hunden weg. Er fällt in einen Topf mit blauer Farbe. Als er wieder herauskommt, ist sein ganzes Fell blau.",
+      "en": "A jackal runs away from some dogs. He falls into a pot of blue dye. When he climbs back out, his fur is blue all over."
+    },
+    {
+      "de": "Im Wald staunen die Tiere. „Ich bin euer neuer König“, sagt der Schakal. Die Tiere glauben ihm und bringen ihm Futter.",
+      "en": "The animals in the forest are amazed. “I’m your new king,” says the jackal. They believe him and bring him food."
+    },
+    {
+      "de": "Eines Abends hört er andere Schakale rufen. Er ruft laut mit. Jetzt erkennen ihn die Tiere an seiner Stimme und jagen ihn fort.",
+      "en": "One evening he hears other jackals calling. He calls out with them. Now the animals recognize his voice and chase him away."
+    }
+  ]
+}

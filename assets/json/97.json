@@ -1,0 +1,23 @@
+{
+  "id": 97,
+  "title": {
+    "de": "Peter Hase im Gemüsegarten",
+    "en": "Peter Rabbit in the Vegetable Garden"
+  },
+  "tags": ["A2", "Children’s Classic", "Animals"],
+  "image": "97.webp",
+  "story": [
+    {
+      "de": "Die Hasenmutter geht einkaufen. „Geht nicht in Herrn McGregors Garten“, sagt sie zu ihren Kindern. Peter schlüpft trotzdem unter dem Tor hindurch.",
+      "en": "Mother Rabbit goes shopping. “Don’t go into Mr. McGregor’s garden,” she tells her children. Peter slips under the gate anyway."
+    },
+    {
+      "de": "Im Garten frisst Peter Salat und Möhren. Herr McGregor sieht ihn und läuft hinter ihm her. Peter verliert seine Schuhe und seine Jacke.",
+      "en": "In the garden Peter eats lettuce and carrots. Mr. McGregor sees him and chases him. Peter loses his shoes and his jacket."
+    },
+    {
+      "de": "Endlich findet Peter das Tor und rennt nach Hause. Seine Mutter gibt ihm Tee. Müde und mit Bauchweh legt er sich ins Bett.",
+      "en": "At last Peter finds the gate and runs home. His mother gives him tea. Tired and with a stomachache, he goes to bed."
+    }
+  ]
+}

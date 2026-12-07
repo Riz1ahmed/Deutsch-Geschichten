@@ -1,0 +1,23 @@
+{
+  "id": 94,
+  "title": {
+    "de": "Der geheime Garten",
+    "en": "The Secret Garden"
+  },
+  "tags": ["A2", "Children’s Classic", "Nature", "Friendship"],
+  "image": "94.webp",
+  "story": [
+    {
+      "de": "Mary zieht in ein großes Haus in England. Ein Rotkehlchen hilft ihr, den Schlüssel zu einem alten Garten zu finden. Mary öffnet die Tür und beginnt, den Garten zu pflegen.",
+      "en": "Mary moves into a large house in England. A robin helps her find the key to an old garden. Mary opens the door and starts looking after the garden."
+    },
+    {
+      "de": "Im Haus lernt Mary ihren Cousin Colin kennen. Er liegt fast immer im Bett. Mary und ihr Freund Dickon bringen Colin in den Garten.",
+      "en": "In the house, Mary meets her cousin Colin. He spends nearly all his time in bed. Mary and her friend Dickon take him into the garden."
+    },
+    {
+      "de": "Draußen übt Colin jeden Tag, auf seinen Beinen zu stehen. Eines Tages kommt sein Vater nach Hause. Colin läuft ihm im Garten entgegen.",
+      "en": "Outside, Colin practices standing every day. One day his father comes home. Colin runs to meet him in the garden."
+    }
+  ]
+}

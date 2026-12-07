@@ -1,0 +1,55 @@
+{
+  "id": 24,
+  "title": {
+    "de": "Hänsel und Gretel",
+    "en": "Hansel and Gretel"
+  },
+  "tags": ["A2", "Fairy Tale", "Adventure"],
+  "image": "24.webp",
+  "story": [
+    {
+      "de": "Hänsel und Gretel leben mit ihrem Vater in einem kleinen Haus.",
+      "en": "Hansel and Gretel live with their father in a small house."
+    },
+    {
+      "de": "Die Familie ist arm und hat kaum etwas zu essen.",
+      "en": "The family is poor and has hardly anything to eat."
+    },
+    {
+      "de": "Eines Tages bleiben die Kinder allein im Wald zurück.",
+      "en": "One day the children are left alone in the forest."
+    },
+    {
+      "de": "Hänsel legt kleine Brotstücke auf den Weg, aber die Vögel fressen sie.",
+      "en": "Hansel leaves little pieces of bread along the path, but the birds eat them."
+    },
+    {
+      "de": "Die Kinder finden ein Haus aus Kuchen und Süßigkeiten.",
+      "en": "The children find a house made of cake and sweets."
+    },
+    {
+      "de": "Eine alte Hexe wohnt dort und lässt sie herein.",
+      "en": "An old witch lives there and lets them in."
+    },
+    {
+      "de": "Doch sie sperrt Hänsel ein und zwingt Gretel zur Arbeit.",
+      "en": "But she locks Hansel up and forces Gretel to work."
+    },
+    {
+      "de": "Gretel ist klug und stößt die Hexe in den Ofen.",
+      "en": "Gretel is clever and pushes the witch into the oven."
+    },
+    {
+      "de": "Sie öffnet die Tür von Hänsels Käfig.",
+      "en": "She opens the door of Hansel’s cage."
+    },
+    {
+      "de": "Die Kinder finden Gold im Haus und laufen nach Hause.",
+      "en": "The children find gold in the house and run home."
+    },
+    {
+      "de": "Ihr Vater freut sich sehr, als er sie wieder sieht.",
+      "en": "Their father is very happy when he sees them again."
+    }
+  ]
+}

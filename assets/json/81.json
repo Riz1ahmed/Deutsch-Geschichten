@@ -1,0 +1,23 @@
+{
+  "id": 81,
+  "title": {
+    "de": "Die Schatzinsel",
+    "en": "Treasure Island"
+  },
+  "tags": ["A2", "Adventure", "Sea"],
+  "image": "81.webp",
+  "story": [
+    {
+      "de": "Jim findet in der Truhe eines alten Seemanns eine Schatzkarte. Er fährt mit einem Schiff zu der Insel auf der Karte. Der Koch an Bord heißt Long John Silver.",
+      "en": "Jim finds a treasure map in an old sailor’s chest. He sails to the island on the map. The ship’s cook is called Long John Silver."
+    },
+    {
+      "de": "Eines Abends hört Jim, dass Silver und einige Männer den Schatz für sich haben wollen. Auf der Insel trifft Jim Ben Gunn, der seit Jahren dort lebt.",
+      "en": "One evening Jim hears that Silver and some of the men want the treasure for themselves. On the island Jim meets Ben Gunn, who has lived there for years."
+    },
+    {
+      "de": "Die Piraten graben an der Stelle auf der Karte. Das Loch ist leer, denn Ben hat das Gold schon gefunden. Jim und seine Freunde nehmen den Schatz mit nach Hause.",
+      "en": "The pirates dig at the spot marked on the map. The hole is empty because Ben has already found the gold. Jim and his friends take the treasure home."
+    }
+  ]
+}

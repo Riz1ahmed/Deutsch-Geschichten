@@ -1,0 +1,23 @@
+{
+  "id": 84,
+  "title": {
+    "de": "Die geheimnisvolle Insel",
+    "en": "The Mysterious Island"
+  },
+  "tags": ["A2", "Adventure", "Science Fiction"],
+  "image": "84.webp",
+  "story": [
+    {
+      "de": "Fünf Männer fliehen in einem Ballon. Ein Sturm trägt sie weit über das Meer. Schließlich landen sie auf einer Insel.",
+      "en": "Five men escape in a balloon. A storm carries them far out over the sea. At last they land on an island."
+    },
+    {
+      "de": "Sie bauen ein Haus im Felsen und machen Werkzeuge. Manchmal hilft ihnen jemand, aber sie sehen ihn nie. Eines Tages finden sie ein geheimes U-Boot in einer Höhle.",
+      "en": "They build a home in the rocks and make tools. Sometimes someone helps them, but they never see him. One day they find a hidden submarine in a cave."
+    },
+    {
+      "de": "Darin lebt Kapitän Nemo. Er hat ihnen die ganze Zeit geholfen. Als später der Vulkan auf der Insel ausbricht, rettet ein Schiff die Männer.",
+      "en": "Captain Nemo lives inside it. He has been helping them all along. When the island’s volcano later erupts, a ship rescues the men."
+    }
+  ]
+}

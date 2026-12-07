@@ -1,0 +1,35 @@
+{
+  "id": 9,
+  "title": {
+    "de": "Der kleine Fischer",
+    "en": "The Little Fisherman"
+  },
+  "tags": ["A2", "Nature", "Family"],
+  "image": "9.webp",
+  "story": [
+    {
+      "de": "Paul steht am Sonntag früh auf, weil er mit seinem Opa angeln möchte. Sie fahren zusammen an einen See.",
+      "en": "Paul gets up early on Sunday because he wants to go fishing with his grandpa. They travel to a lake together."
+    },
+    {
+      "de": "Am See ist es ruhig. Opa zeigt Paul, wie man eine Angel benutzt. Paul hört aufmerksam zu.",
+      "en": "It is quiet at the lake. Grandpa shows Paul how to use a fishing rod. Paul listens carefully."
+    },
+    {
+      "de": "Sie warten lange, aber kein Fisch kommt. Paul wird langsam ungeduldig. Opa sagt: „Du musst noch ein bisschen warten.“",
+      "en": "They wait a long time, but no fish comes. Paul slowly becomes impatient. Grandpa says, “You have to wait a little longer.”"
+    },
+    {
+      "de": "Plötzlich bewegt sich Pauls Angel. Er zieht vorsichtig daran und sieht einen kleinen Fisch.",
+      "en": "Suddenly, Paul’s fishing rod moves. He pulls it carefully and sees a small fish."
+    },
+    {
+      "de": "Der Fisch ist noch sehr klein. Deshalb lassen Paul und Opa ihn wieder ins Wasser.",
+      "en": "The fish is still very small. So Paul and Grandpa put it back into the water."
+    },
+    {
+      "de": "Auf dem Heimweg erzählt Paul, wie viel Spaß er hatte. Er möchte nächsten Sonntag wieder mit Opa an den See fahren.",
+      "en": "On the way home, Paul talks about how much fun he had. He wants to go to the lake with Grandpa again next Sunday."
+    }
+  ]
+}

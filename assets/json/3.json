@@ -1,0 +1,35 @@
+{
+  "id": 3,
+  "title": {
+    "de": "Der Hase und die Schildkröte",
+    "en": "The Hare and the Tortoise"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "3.webp",
+  "story": [
+    {
+      "de": "Ein Hase kann sehr schnell laufen. Eine Schildkröte ist langsam. Der Hase lacht über sie.",
+      "en": "A hare can run very fast. A tortoise is slow. The hare laughs at her."
+    },
+    {
+      "de": "Die Schildkröte sagt: „Wir machen ein Rennen!“ Der Hase findet die Idee lustig.",
+      "en": "The tortoise says, “Let’s have a race!” The hare thinks the idea is funny."
+    },
+    {
+      "de": "Das Rennen beginnt. Der Hase läuft schnell. Die Schildkröte geht langsam, aber sie bleibt nicht stehen.",
+      "en": "The race begins. The hare runs fast. The tortoise walks slowly, but she does not stop."
+    },
+    {
+      "de": "Der Hase ist müde. Er sieht einen Baum und legt sich unter den Baum. Bald schläft er.",
+      "en": "The hare is tired. He sees a tree and lies down under it. Soon he falls asleep."
+    },
+    {
+      "de": "Die Schildkröte geht weiter. Sie kommt zuerst ans Ziel. Der Hase wacht auf und läuft schnell los.",
+      "en": "The tortoise keeps going. She reaches the finish line first. The hare wakes up and starts running fast."
+    },
+    {
+      "de": "Aber es ist zu spät. Die Schildkröte gewinnt das Rennen. Der Hase ist überrascht.",
+      "en": "But it is too late. The tortoise wins the race. The hare is surprised."
+    }
+  ]
+}

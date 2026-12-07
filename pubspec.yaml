@@ -1,0 +1,83 @@
+name: deutsch_geschichten
+description: An offline German and English illustrated story reader.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  shared_preferences: ^2.5.4
+  path_provider: ^2.1.5
+  file_picker: ^13.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/json/
+    - assets/images/
+    - assets/fonts/
+  fonts:
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/Literata.ttf
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora.ttf
+    - family: SourceSerif4
+      fonts:
+        - asset: assets/fonts/SourceSerif4.ttf
+    - family: CrimsonPro
+      fonts:
+        - asset: assets/fonts/CrimsonPro.ttf
+    - family: LibreBaskerville
+      fonts:
+        - asset: assets/fonts/LibreBaskerville.ttf
+    - family: Merriweather
+      fonts:
+        - asset: assets/fonts/Merriweather.ttf
+    - family: NotoSerif
+      fonts:
+        - asset: assets/fonts/NotoSerif.ttf
+    - family: AtkinsonHyperlegible
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegible.ttf
+
+
+############################ - Update app icon - ################################
+flutter_launcher_icons:
+  image_path: "assets/images/logo/app_logo_round.png" #Default logo
+
+  #android,
+  android: "ic_launcher"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  # From android 12 logo use as adaptive(inside a box). If not set it manually,
+  # the default logo will be used, doesn't look good.
+  adaptive_icon_background: "#1A2430" #Background color for icon
+  adaptive_icon_foreground: "assets/images/logo/app_logo_square.png"
+
+  #iOS,
+  #  ios: true
+  #  image_path_ios: "assets/images/logo/app_logo_square.png"
+  #  remove_alpha_ios: true #Removes alpha channel for IOS icons
+
+  web:
+    generate: true
+    image_path: "assets/images/logo/app_logo.png"
+    background_color: "#1A2430"
+    theme_color: "#ababab"
+
+  #How to,
+  #---# How to change app logo:
+  #---# 1. Replace the 'image_path' logo.
+  #---# 2. Run this command to build app icon:
+  #---#      flutter pub run flutter_launcher_icons

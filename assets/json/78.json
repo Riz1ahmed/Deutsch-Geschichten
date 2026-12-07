@@ -1,0 +1,23 @@
+{
+  "id": 78,
+  "title": {
+    "de": "Der Hase von Inaba",
+    "en": "The Hare of Inaba"
+  },
+  "tags": ["A2", "Folktale", "Animals", "Mythology"],
+  "image": "78.webp",
+  "story": [
+    {
+      "de": "Ein Hase will von einer Insel ans Festland. Er bittet die Krokodile, sich in einer Reihe aufzustellen. So kann er über ihre Rücken laufen.",
+      "en": "A hare wants to get from an island to the mainland. He asks the crocodiles to line up so he can run across their backs."
+    },
+    {
+      "de": "Kurz vor dem Ufer verrät der Hase seinen Trick. Das letzte Krokodil ist wütend und reißt ihm das Fell ab. Der Hase sitzt weinend am Strand.",
+      "en": "Just before he reaches the shore, the hare gives away his trick. The last crocodile is angry and tears off his fur. The hare sits crying on the beach."
+    },
+    {
+      "de": "Ein freundlicher Mann hilft ihm. Der Hase wäscht sich mit frischem Wasser und legt sich auf weiche Pflanzen. Bald geht es ihm besser.",
+      "en": "A kind man helps him. The hare washes in fresh water and lies down on soft plants. He soon feels better."
+    }
+  ]
+}

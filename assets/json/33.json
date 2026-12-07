@@ -1,0 +1,39 @@
+{
+  "id": 33,
+  "title": {
+    "de": "Die goldene Gans",
+    "en": "The Golden Goose"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "33.webp",
+  "story": [
+    {
+      "de": "Ein junger Mann geht in den Wald und trifft einen alten Mann.",
+      "en": "A young man goes into the forest and meets an old man."
+    },
+    {
+      "de": "Er teilt sein Brot mit ihm und bekommt dafür eine goldene Gans.",
+      "en": "He shares his bread with him and receives a golden goose in return."
+    },
+    {
+      "de": "Drei Mädchen wollen die goldenen Federn nehmen, aber sie bleiben an der Gans hängen.",
+      "en": "Three girls want to take the golden feathers, but they get stuck to the goose."
+    },
+    {
+      "de": "Auch andere Menschen bleiben an ihnen hängen.",
+      "en": "Other people get stuck to them too."
+    },
+    {
+      "de": "Der junge Mann geht mit der ganzen Gruppe durch die Stadt.",
+      "en": "The young man walks through the town with the whole group."
+    },
+    {
+      "de": "Eine Prinzessin, die nie lacht, sieht die Gruppe und lacht laut.",
+      "en": "A princess who never laughs sees the group and laughs loudly."
+    },
+    {
+      "de": "Nach einigen weiteren Aufgaben darf der junge Mann sie heiraten.",
+      "en": "After a few more tasks, the young man is allowed to marry her."
+    }
+  ]
+}

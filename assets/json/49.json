@@ -1,0 +1,51 @@
+{
+  "id": 49,
+  "title": {
+    "de": "Die wilden Schwäne",
+    "en": "The Wild Swans"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals", "Magic"],
+  "image": "49.webp",
+  "story": [
+    {
+      "de": "Eine Prinzessin namens Elisa hat elf Brüder.",
+      "en": "A princess named Elisa has eleven brothers."
+    },
+    {
+      "de": "Eine böse Königin verwandelt die Brüder in wilde Schwäne.",
+      "en": "An evil queen turns the brothers into wild swans."
+    },
+    {
+      "de": "Elisa findet sie nach einer langen Suche am Meer.",
+      "en": "Elisa finds them by the sea after a long search."
+    },
+    {
+      "de": "Sie erfährt, dass sie Hemden aus Brennnesseln machen muss.",
+      "en": "She learns that she must make shirts from nettles."
+    },
+    {
+      "de": "Bis alle Hemden fertig sind, darf sie kein Wort sprechen.",
+      "en": "Until all the shirts are finished, she must not speak a word."
+    },
+    {
+      "de": "Ein König findet Elisa im Wald und heiratet sie.",
+      "en": "A king finds Elisa in the forest and marries her."
+    },
+    {
+      "de": "Doch viele Menschen verstehen ihr Schweigen nicht und glauben, sie sei gefährlich.",
+      "en": "But many people do not understand her silence and think she is dangerous."
+    },
+    {
+      "de": "Elisa arbeitet trotzdem weiter und wirft die Hemden über die Schwäne.",
+      "en": "Elisa keeps working anyway and throws the shirts over the swans."
+    },
+    {
+      "de": "Ihre Brüder werden wieder Menschen, obwohl einer einen Flügel behält.",
+      "en": "Her brothers become human again, although one keeps a wing."
+    },
+    {
+      "de": "Jetzt kann Elisa endlich sprechen und die Wahrheit erzählen.",
+      "en": "Now Elisa can finally speak and tell the truth."
+    }
+  ]
+}

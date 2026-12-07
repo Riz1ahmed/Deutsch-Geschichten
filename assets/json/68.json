@@ -1,0 +1,23 @@
+{
+  "id": 68,
+  "title": {
+    "de": "Ali Cogia und der Olivenkrug",
+    "en": "Ali Cogia and the Jar of Olives"
+  },
+  "tags": ["A2", "Folktale", "Mystery"],
+  "image": "68.webp",
+  "story": [
+    {
+      "de": "Vor einer langen Reise legt Ali Cogia Gold in einen Krug und füllt ihn mit Oliven. Er bittet einen Nachbarn, auf den Krug aufzupassen.",
+      "en": "Before a long journey, Ali Cogia puts gold in a jar and fills it with olives. He asks a neighbor to look after the jar."
+    },
+    {
+      "de": "Der Nachbar findet das Gold. Er nimmt es heraus und füllt den Krug mit frischen Oliven. Als Ali Cogia zurückkommt, fehlt sein Gold.",
+      "en": "The neighbor finds the gold. He takes it out and fills the jar with fresh olives. When Ali Cogia returns, his gold is gone."
+    },
+    {
+      "de": "Ein Junge spielt auf der Straße Richter. Er sagt, dass alte Oliven anders aussehen müssen. Der Herrscher hört ihm zu und fragt einen Händler. Der Händler erkennt die frischen Oliven, und Ali Cogia bekommt sein Gold zurück.",
+      "en": "A boy playing judge in the street says old olives would look different. The ruler hears him and asks a merchant. The merchant recognizes the fresh olives, and Ali Cogia gets his gold back."
+    }
+  ]
+}

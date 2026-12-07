@@ -1,0 +1,23 @@
+{
+  "id": 99,
+  "title": {
+    "de": "Der glückliche Prinz",
+    "en": "The Happy Prince"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Kindness"],
+  "image": "99.webp",
+  "story": [
+    {
+      "de": "Über der Stadt steht die goldene Statue eines Prinzen. Eine Schwalbe macht unter ihr Rast. Der Prinz sieht die armen Menschen in der Stadt und bittet sie um Hilfe.",
+      "en": "A golden statue of a prince stands above the town. A swallow stops to rest beneath it. The prince sees the poor people in town and asks the swallow to help."
+    },
+    {
+      "de": "Die Schwalbe bringt ihnen die Edelsteine und das Gold der Statue. Der Prinz kann bald nichts mehr sehen. Die Schwalbe bleibt bei ihm, obwohl es immer kälter wird.",
+      "en": "The swallow takes them the jewels and gold from the statue. Soon the prince can no longer see. The swallow stays with him even though it grows colder and colder."
+    },
+    {
+      "de": "Im Winter stirbt die Schwalbe zu Füßen der Statue. Das Herz des Prinzen bricht. Ein Engel trägt die Schwalbe und das Herz in den Himmel.",
+      "en": "In winter the swallow dies at the statue’s feet. The prince’s heart breaks. An angel carries the swallow and the heart to heaven."
+    }
+  ]
+}

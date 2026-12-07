@@ -1,0 +1,35 @@
+{
+  "id": 2,
+  "title": {
+    "de": "Die drei kleinen Schweine",
+    "en": "The Three Little Pigs"
+  },
+  "tags": ["A1", "Fairy Tale", "Animals"],
+  "image": "2.webp",
+  "story": [
+    {
+      "de": "Drei kleine Schweine wollen ein Haus bauen. Jedes Schwein baut sein eigenes Haus.",
+      "en": "Three little pigs want to build a house. Each pig builds its own house."
+    },
+    {
+      "de": "Das erste Schwein baut ein Haus aus Stroh. Das zweite baut ein Haus aus Holz. Das dritte baut ein Haus aus Stein.",
+      "en": "The first pig builds a house of straw. The second builds a house of wood. The third builds a house of stone."
+    },
+    {
+      "de": "Eines Tages kommt ein Wolf. Er hat Hunger. Er pustet das erste Haus um. Das Schwein läuft zum zweiten Schwein.",
+      "en": "One day, a wolf comes. He is hungry. He blows the first house down. The pig runs to the second pig."
+    },
+    {
+      "de": "Der Wolf pustet auch das zweite Haus um. Beide Schweine laufen zum dritten Haus.",
+      "en": "The wolf blows down the second house too. Both pigs run to the third house."
+    },
+    {
+      "de": "Der Wolf pustet noch einmal. Aber das Haus aus Stein ist stark. Es bleibt stehen.",
+      "en": "The wolf blows again. But the stone house is strong. It stays standing."
+    },
+    {
+      "de": "Der Wolf geht weg. Die drei Schweine sind sicher und glücklich. Sie bleiben zusammen.",
+      "en": "The wolf goes away. The three pigs are safe and happy. They stay together."
+    }
+  ]
+}

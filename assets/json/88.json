@@ -1,0 +1,23 @@
+{
+  "id": 88,
+  "title": {
+    "de": "Die Eisenbahnkinder und der rote Stoff",
+    "en": "The Railway Children and the Red Cloth"
+  },
+  "tags": ["A2", "Adventure", "Family"],
+  "image": "88.webp",
+  "story": [
+    {
+      "de": "Drei Geschwister wohnen in der Nähe einer Bahnstrecke. Sie kennen die Züge und winken den Reisenden oft zu. Eines Tages fallen Erde und Steine auf die Schienen.",
+      "en": "Three siblings live near a railway line. They know the trains and often wave to the passengers. One day earth and rocks fall onto the tracks."
+    },
+    {
+      "de": "Bald kommt der nächste Zug. Die beiden Mädchen reißen rote Stücke aus ihren Unterröcken. Die Kinder binden den Stoff an Stöcke.",
+      "en": "The next train is due soon. The two girls tear red strips from their petticoats. The children tie the cloth to sticks."
+    },
+    {
+      "de": "Sie winken mit dem roten Stoff. Der Mann im Zug sieht das Signal und bremst. Der Zug hält vor den Steinen, und alle sind in Sicherheit.",
+      "en": "They wave the red cloth. The driver sees the signal and brakes. The train stops before it reaches the rocks, and everyone is safe."
+    }
+  ]
+}

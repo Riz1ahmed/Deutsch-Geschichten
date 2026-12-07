@@ -1,0 +1,43 @@
+{
+  "id": 38,
+  "title": {
+    "de": "Schneeweißchen und Rosenrot",
+    "en": "Snow-White and Rose-Red"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "38.webp",
+  "story": [
+    {
+      "de": "Zwei Schwestern leben mit ihrer Mutter in einem kleinen Haus am Wald.",
+      "en": "Two sisters live with their mother in a little house near the forest."
+    },
+    {
+      "de": "An einem kalten Winterabend klopft ein Bär an die Tür.",
+      "en": "On a cold winter evening, a bear knocks on the door."
+    },
+    {
+      "de": "Die Mädchen haben zuerst Angst, aber der Bär ist freundlich.",
+      "en": "At first the girls are afraid, but the bear is friendly."
+    },
+    {
+      "de": "Sie lassen ihn herein, und er besucht sie den ganzen Winter.",
+      "en": "They let him in, and he visits them throughout the winter."
+    },
+    {
+      "de": "Im Sommer helfen die Schwestern mehrmals einem unfreundlichen Zwerg.",
+      "en": "In summer, the sisters help an unfriendly dwarf several times."
+    },
+    {
+      "de": "Der Zwerg hat den Bären verzaubert und seinen Schatz gestohlen.",
+      "en": "The dwarf has put a spell on the bear and stolen his treasure."
+    },
+    {
+      "de": "Als der Bär den Zwerg besiegt, wird er wieder ein Prinz.",
+      "en": "When the bear defeats the dwarf, he becomes a prince again."
+    },
+    {
+      "de": "Die Schwestern und die Prinzen leben von nun an glücklich.",
+      "en": "The sisters and the princes live happily from then on."
+    }
+  ]
+}

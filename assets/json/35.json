@@ -1,0 +1,43 @@
+{
+  "id": 35,
+  "title": {
+    "de": "Die Sterntaler",
+    "en": "The Star Money"
+  },
+  "tags": ["A1", "Fairy Tale", "Kindness"],
+  "image": "35.webp",
+  "story": [
+    {
+      "de": "Ein armes Mädchen hat kein Zuhause mehr.",
+      "en": "A poor girl no longer has a home."
+    },
+    {
+      "de": "Sie hat nur ihre Kleidung und ein Stück Brot.",
+      "en": "She has only her clothes and a piece of bread."
+    },
+    {
+      "de": "Auf dem Weg trifft sie einen hungrigen Mann und gibt ihm das Brot.",
+      "en": "On the way, she meets a hungry man and gives him the bread."
+    },
+    {
+      "de": "Dann trifft sie Kinder, die frieren.",
+      "en": "Then she meets children who are cold."
+    },
+    {
+      "de": "Sie gibt ihnen ihre Kleidung.",
+      "en": "She gives them her clothes."
+    },
+    {
+      "de": "Am Abend steht sie allein im Wald.",
+      "en": "In the evening, she stands alone in the forest."
+    },
+    {
+      "de": "Plötzlich fallen Sterne vom Himmel und werden zu goldenen Münzen.",
+      "en": "Suddenly stars fall from the sky and turn into gold coins."
+    },
+    {
+      "de": "Das Mädchen bekommt auch ein neues Kleid und hat nun genug Geld zum Leben.",
+      "en": "The girl also receives a new dress and now has enough money to live on."
+    }
+  ]
+}

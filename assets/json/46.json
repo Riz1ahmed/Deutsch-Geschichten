@@ -1,0 +1,51 @@
+{
+  "id": 46,
+  "title": {
+    "de": "Däumelinchen",
+    "en": "Thumbelina"
+  },
+  "tags": ["A2", "Fairy Tale", "Adventure"],
+  "image": "46.webp",
+  "story": [
+    {
+      "de": "Eine Frau wünscht sich ein Kind und pflanzt ein besonderes Samenkorn.",
+      "en": "A woman wishes for a child and plants a special seed."
+    },
+    {
+      "de": "Aus einer schönen Blume kommt ein winziges Mädchen.",
+      "en": "A tiny girl appears from a beautiful flower."
+    },
+    {
+      "de": "Es heißt Däumelinchen, weil es so klein wie ein Daumen ist.",
+      "en": "Her name is Thumbelina because she is as small as a thumb."
+    },
+    {
+      "de": "Eine Kröte nimmt das Mädchen mit, doch kleine Fische helfen ihm.",
+      "en": "A toad takes the girl away, but little fish help her."
+    },
+    {
+      "de": "Im Winter findet Däumelinchen bei einer Feldmaus ein warmes Zuhause.",
+      "en": "In winter, Thumbelina finds a warm home with a field mouse."
+    },
+    {
+      "de": "Dort pflegt sie eine kranke Schwalbe, bis sie wieder gesund ist.",
+      "en": "There she cares for a sick swallow until it is well again."
+    },
+    {
+      "de": "Die Feldmaus möchte, dass Däumelinchen einen Maulwurf heiratet.",
+      "en": "The field mouse wants Thumbelina to marry a mole."
+    },
+    {
+      "de": "Aber Däumelinchen möchte lieber draußen in der Sonne leben.",
+      "en": "But Thumbelina would rather live outside in the sunshine."
+    },
+    {
+      "de": "Die Schwalbe bringt sie in ein warmes Land voller Blumen.",
+      "en": "The swallow takes her to a warm land full of flowers."
+    },
+    {
+      "de": "Dort findet sie einen kleinen Blumenprinzen und ein glückliches Zuhause.",
+      "en": "There she finds a little flower prince and a happy home."
+    }
+  ]
+}

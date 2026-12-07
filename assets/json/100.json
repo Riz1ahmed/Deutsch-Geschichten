@@ -1,0 +1,23 @@
+{
+  "id": 100,
+  "title": {
+    "de": "Peter Pan und das Nimmerland",
+    "en": "Peter Pan and Neverland"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Adventure"],
+  "image": "100.webp",
+  "story": [
+    {
+      "de": "Peter Pan fliegt nachts in Wendys Zimmer. Er zeigt Wendy und ihren Brüdern, wie man fliegt. Gemeinsam fliegen sie ins Nimmerland.",
+      "en": "Peter Pan flies into Wendy’s room at night. He shows Wendy and her brothers how to fly. Together they fly to Neverland."
+    },
+    {
+      "de": "Dort treffen sie Kinder, die ohne Eltern auf der Insel leben. Der Pirat Kapitän Hook nimmt Wendy und die anderen Kinder mit auf sein Schiff. Peter fliegt hinterher.",
+      "en": "There they meet children who live on the island without parents. The pirate Captain Hook takes Wendy and the other children onto his ship. Peter flies after them."
+    },
+    {
+      "de": "Peter und die Kinder besiegen die Piraten. Wendy und ihre Brüder kehren nach Hause zurück. Peter bleibt im Nimmerland, wo er für immer ein Kind sein kann.",
+      "en": "Peter and the children defeat the pirates. Wendy and her brothers return home. Peter stays in Neverland, where he can be a child forever."
+    }
+  ]
+}

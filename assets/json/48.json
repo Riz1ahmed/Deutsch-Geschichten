@@ -1,0 +1,51 @@
+{
+  "id": 48,
+  "title": {
+    "de": "Die Nachtigall",
+    "en": "The Nightingale"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals"],
+  "image": "48.webp",
+  "story": [
+    {
+      "de": "Ein Kaiser hört von einem kleinen Vogel mit einer wunderbaren Stimme.",
+      "en": "An emperor hears about a little bird with a wonderful voice."
+    },
+    {
+      "de": "Er lässt die Nachtigall in sein Schloss bringen.",
+      "en": "He has the nightingale brought to his palace."
+    },
+    {
+      "de": "Der schöne Gesang macht ihn sehr glücklich.",
+      "en": "The beautiful singing makes him very happy."
+    },
+    {
+      "de": "Eines Tages bekommt der Kaiser einen künstlichen Vogel aus Gold.",
+      "en": "One day, the emperor receives an artificial bird made of gold."
+    },
+    {
+      "de": "Der neue Vogel singt immer dasselbe Lied.",
+      "en": "The new bird always sings the same song."
+    },
+    {
+      "de": "Die echte Nachtigall fliegt zurück in den Wald.",
+      "en": "The real nightingale flies back into the forest."
+    },
+    {
+      "de": "Nach einiger Zeit geht der goldene Vogel kaputt.",
+      "en": "After some time, the golden bird breaks."
+    },
+    {
+      "de": "Als der Kaiser schwer krank wird, kommt die echte Nachtigall zurück.",
+      "en": "When the emperor becomes seriously ill, the real nightingale returns."
+    },
+    {
+      "de": "Sie singt für ihn, und er wird wieder gesund.",
+      "en": "She sings for him, and he recovers."
+    },
+    {
+      "de": "Nun versteht der Kaiser, wie wertvoll die Natur und echte Freundschaft sind.",
+      "en": "Now the emperor understands how valuable nature and true friendship are."
+    }
+  ]
+}

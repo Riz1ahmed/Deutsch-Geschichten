@@ -1,0 +1,23 @@
+{
+  "id": 96,
+  "title": {
+    "de": "Anne auf Green Gables",
+    "en": "Anne of Green Gables"
+  },
+  "tags": ["A2", "Children’s Classic", "Family", "Friendship"],
+  "image": "96.webp",
+  "story": [
+    {
+      "de": "Marilla und Matthew wollen einen Jungen bei sich aufnehmen. Am Bahnhof wartet aber ein Mädchen mit roten Haaren. Es heißt Anne und möchte so gern bei ihnen leben.",
+      "en": "Marilla and Matthew want to take in a boy. But a red-haired girl is waiting at the station. Her name is Anne, and she wants very much to live with them."
+    },
+    {
+      "de": "Marilla lässt Anne bleiben. Anne findet in Diana eine gute Freundin. Sie macht manchmal Fehler, aber sie lernt viel und arbeitet fleißig in der Schule.",
+      "en": "Marilla lets Anne stay. Anne finds a good friend in Diana. She makes mistakes sometimes, but she learns a lot and works hard at school."
+    },
+    {
+      "de": "Später soll Anne zum Studieren fortgehen. Als Marilla Hilfe braucht, bleibt Anne in der Nähe. Sie möchte unterrichten und zugleich für Marilla da sein.",
+      "en": "Later Anne is due to go away to study. When Marilla needs help, Anne stays nearby. She wants to teach and be there for Marilla too."
+    }
+  ]
+}

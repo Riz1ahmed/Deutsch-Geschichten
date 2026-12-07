@@ -1,0 +1,23 @@
+{
+  "id": 79,
+  "title": {
+    "de": "Der Hase und der Dornenbusch",
+    "en": "Brer Rabbit and the Briar Patch"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "79.webp",
+  "story": [
+    {
+      "de": "Ein Fuchs fängt einen Hasen. Der Hase sieht einen großen Busch voller Dornen. „Bitte wirf mich nicht in den Dornenbusch!“, ruft er.",
+      "en": "A fox catches a rabbit. The rabbit sees a big patch of thorny bushes. “Please don’t throw me into the briar patch!” he cries."
+    },
+    {
+      "de": "Der Fuchs denkt: „Davor hat er also Angst!“ Deshalb wirft er den Hasen genau in den Busch. Eine Weile ist alles still.",
+      "en": "The fox thinks, “So that’s what scares him!” He throws the rabbit straight into the patch. For a while everything is quiet."
+    },
+    {
+      "de": "Dann hört der Fuchs den Hasen lachen. Der Hase kennt jeden Weg durch die Dornen. Er läuft auf der anderen Seite heraus und ist wieder frei.",
+      "en": "Then the fox hears the rabbit laugh. The rabbit knows every path through the thorns. He runs out the other side and is free again."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 74,
+  "title": {
+    "de": "Der Reiher und der Krebs",
+    "en": "The Heron and the Crab"
+  },
+  "tags": ["A2", "Folktale", "Animals"],
+  "image": "74.webp",
+  "story": [
+    {
+      "de": "Ein Reiher steht an einem Teich. „Bald ist hier kein Wasser mehr“, sagt er zu den Fischen. Er bietet an, sie zu einem anderen Teich zu bringen.",
+      "en": "A heron stands by a pond. “Soon there’ll be no water here,” he tells the fish. He offers to take them to another pond."
+    },
+    {
+      "de": "Die Fische glauben ihm. Der Reiher trägt sie einzeln fort, aber er bringt sie zu einem Felsen und frisst sie.",
+      "en": "The fish believe him. He carries them away one at a time, but he takes them to a rock and eats them."
+    },
+    {
+      "de": "Dann nimmt er einen Krebs mit. Der Krebs sieht die Gräten am Felsen. Er hält den Reiher mit seinen Scheren fest. Der Reiher bringt ihn zurück, und der Krebs warnt die übrigen Tiere.",
+      "en": "Then he takes a crab. The crab sees the fish bones on the rock. He grips the heron with his claws. The heron takes him back, and the crab warns the other animals."
+    }
+  ]
+}

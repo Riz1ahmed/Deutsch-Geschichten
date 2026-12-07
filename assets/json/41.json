@@ -1,0 +1,51 @@
+{
+  "id": 41,
+  "title": {
+    "de": "Das hässliche Entlein",
+    "en": "The Ugly Duckling"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals"],
+  "image": "41.webp",
+  "story": [
+    {
+      "de": "Auf einem Bauernhof kommen kleine Enten aus ihren Eiern.",
+      "en": "On a farm, little ducks hatch from their eggs."
+    },
+    {
+      "de": "Ein Entlein ist größer und sieht anders aus als die anderen.",
+      "en": "One duckling is bigger and looks different from the others."
+    },
+    {
+      "de": "Die anderen Tiere lachen über das Entlein.",
+      "en": "The other animals laugh at the duckling."
+    },
+    {
+      "de": "Traurig verlässt es den Bauernhof und sucht ein neues Zuhause.",
+      "en": "Sadly, it leaves the farm and looks for a new home."
+    },
+    {
+      "de": "Der Winter ist kalt, und das Entlein ist oft allein.",
+      "en": "The winter is cold, and the duckling is often alone."
+    },
+    {
+      "de": "Im Frühling sieht es drei schöne Schwäne auf einem See.",
+      "en": "In spring, it sees three beautiful swans on a lake."
+    },
+    {
+      "de": "Es schwimmt zu ihnen und sieht sein Spiegelbild im Wasser.",
+      "en": "It swims towards them and sees its reflection in the water."
+    },
+    {
+      "de": "Jetzt erkennt es, dass es selbst ein schöner Schwan ist.",
+      "en": "Now it realizes that it is a beautiful swan itself."
+    },
+    {
+      "de": "Die anderen Schwäne nehmen es freundlich auf.",
+      "en": "The other swans welcome it warmly."
+    },
+    {
+      "de": "Endlich hat es einen Platz gefunden, an dem es glücklich ist.",
+      "en": "At last, it has found a place where it is happy."
+    }
+  ]
+}

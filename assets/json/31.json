@@ -1,0 +1,43 @@
+{
+  "id": 31,
+  "title": {
+    "de": "Frau Holle",
+    "en": "Mother Hulda"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "31.webp",
+  "story": [
+    {
+      "de": "Ein fleißiges Mädchen verliert seine Spindel in einem Brunnen.",
+      "en": "A hardworking girl loses her spindle in a well."
+    },
+    {
+      "de": "Sie springt hinein und kommt in eine fremde Welt.",
+      "en": "She jumps in and enters a strange world."
+    },
+    {
+      "de": "Auf dem Weg holt sie Brot aus einem Ofen und schüttelt einen Apfelbaum.",
+      "en": "On the way, she takes bread out of an oven and shakes an apple tree."
+    },
+    {
+      "de": "Dann trifft sie Frau Holle und hilft ihr jeden Tag im Haus.",
+      "en": "Then she meets Mother Hulda and helps her in the house every day."
+    },
+    {
+      "de": "Wenn sie das Bett ausschüttelt, schneit es auf der Erde.",
+      "en": "When she shakes out the bedding, it snows on Earth."
+    },
+    {
+      "de": "Als das Mädchen nach Hause möchte, bekommt es Gold als Dank.",
+      "en": "When the girl wants to go home, she receives gold as thanks."
+    },
+    {
+      "de": "Ihre faule Schwester versucht später dasselbe, aber sie hilft niemandem.",
+      "en": "Her lazy sister tries the same thing later, but she helps no one."
+    },
+    {
+      "de": "Sie bekommt statt Gold schwarzes Pech.",
+      "en": "Instead of gold, she gets black pitch."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": 62,
+  "title": {
+    "de": "Ali Baba und die vierzig Räuber",
+    "en": "Ali Baba and the Forty Thieves"
+  },
+  "tags": ["A2", "Folktale", "Adventure"],
+  "image": "62.webp",
+  "story": [
+    {
+      "de": "Ali Baba sammelt Holz im Wald. Da sieht er vierzig Räuber vor einem Felsen. Einer ruft: „Sesam, öffne dich!“ Im Felsen geht eine Tür auf.",
+      "en": "Ali Baba is gathering wood in the forest when he sees forty thieves by a rock. One cries, “Open sesame!” A door opens in the rock."
+    },
+    {
+      "de": "Als die Räuber weg sind, öffnet Ali Baba die Tür und findet Gold. Sein Bruder hört davon und geht auch in die Höhle. Doch er vergisst die Worte für die Tür.",
+      "en": "After the thieves leave, Ali Baba opens the door and finds gold. His brother hears about it and goes into the cave too. But he forgets the words that open the door."
+    },
+    {
+      "de": "Später kommen die Räuber zu Ali Babas Haus. Die kluge Morgiana findet sie in großen Krügen und vertreibt sie. Ali Baba dankt ihr, denn sie hat ihm das Leben gerettet.",
+      "en": "Later the thieves come to Ali Baba’s house. Clever Morgiana finds them hiding in large jars and drives them away. Ali Baba thanks her for saving his life."
+    }
+  ]
+}

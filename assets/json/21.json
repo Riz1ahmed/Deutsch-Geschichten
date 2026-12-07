@@ -1,0 +1,55 @@
+{
+  "id": 21,
+  "title": {
+    "de": "Schneewittchen",
+    "en": "Snow White"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "21.webp",
+  "story": [
+    {
+      "de": "Eine Königin hat einen Zauberspiegel.",
+      "en": "A queen has a magic mirror."
+    },
+    {
+      "de": "Jeden Tag fragt sie ihn, wer die schönste Frau im Land ist.",
+      "en": "Every day she asks it who the most beautiful woman in the land is."
+    },
+    {
+      "de": "Eines Tages nennt der Spiegel Schneewittchen.",
+      "en": "One day the mirror names Snow White."
+    },
+    {
+      "de": "Die Königin wird sehr neidisch, und Schneewittchen muss in den Wald fliehen.",
+      "en": "The queen becomes very jealous, and Snow White has to flee into the forest."
+    },
+    {
+      "de": "Dort findet sie das kleine Haus von sieben Zwergen.",
+      "en": "There she finds the little house of seven dwarfs."
+    },
+    {
+      "de": "Die Zwerge lassen sie bei sich wohnen.",
+      "en": "The dwarfs let her stay with them."
+    },
+    {
+      "de": "Die Königin verkleidet sich als alte Frau und gibt Schneewittchen einen vergifteten Apfel.",
+      "en": "The queen disguises herself as an old woman and gives Snow White a poisoned apple."
+    },
+    {
+      "de": "Schneewittchen isst davon und fällt zu Boden.",
+      "en": "Snow White takes a bite and falls to the ground."
+    },
+    {
+      "de": "Die traurigen Zwerge legen sie in einen Sarg aus Glas.",
+      "en": "The sad dwarfs lay her in a glass coffin."
+    },
+    {
+      "de": "Ein Prinz kommt vorbei. Als seine Diener den Sarg tragen, fällt das Apfelstück aus ihrem Hals.",
+      "en": "A prince comes by. As his servants carry the coffin, the piece of apple falls out of her throat."
+    },
+    {
+      "de": "Schneewittchen wacht auf und beginnt ein neues Leben mit dem Prinzen.",
+      "en": "Snow White wakes up and begins a new life with the prince."
+    }
+  ]
+}

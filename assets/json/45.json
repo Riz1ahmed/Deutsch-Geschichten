@@ -1,0 +1,51 @@
+{
+  "id": 45,
+  "title": {
+    "de": "Der standhafte Zinnsoldat",
+    "en": "The Steadfast Tin Soldier"
+  },
+  "tags": ["A2", "Fairy Tale", "Adventure"],
+  "image": "45.webp",
+  "story": [
+    {
+      "de": "Ein Junge bekommt eine Schachtel mit kleinen Zinnsoldaten.",
+      "en": "A boy receives a box of little tin soldiers."
+    },
+    {
+      "de": "Einer der Soldaten hat nur ein Bein.",
+      "en": "One of the soldiers has only one leg."
+    },
+    {
+      "de": "Er sieht eine Tänzerin aus Papier und findet sie sehr schön.",
+      "en": "He sees a paper ballerina and thinks she is very beautiful."
+    },
+    {
+      "de": "Eines Tages fällt der Soldat aus dem Fenster auf die Straße.",
+      "en": "One day, the soldier falls out of the window onto the street."
+    },
+    {
+      "de": "Zwei Jungen setzen ihn in ein kleines Papierboot.",
+      "en": "Two boys put him in a little paper boat."
+    },
+    {
+      "de": "Das Boot fährt durch das Wasser, und ein Fisch verschluckt den Soldaten.",
+      "en": "The boat travels through the water, and a fish swallows the soldier."
+    },
+    {
+      "de": "Der Fisch wird gefangen und in der Küche geöffnet.",
+      "en": "The fish is caught and cut open in the kitchen."
+    },
+    {
+      "de": "So kommt der Soldat wieder in das Haus des Jungen.",
+      "en": "That is how the soldier returns to the boy's house."
+    },
+    {
+      "de": "Doch später fallen der Soldat und die Tänzerin ins Feuer.",
+      "en": "But later the soldier and the ballerina fall into the fire."
+    },
+    {
+      "de": "Am Ende bleibt vom Soldaten nur ein kleines Herz aus Zinn übrig.",
+      "en": "In the end, only a little tin heart remains of the soldier."
+    }
+  ]
+}

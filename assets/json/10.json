@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "title": {
+    "de": "Das mutige Mädchen",
+    "en": "The Brave Girl"
+  },
+  "tags": ["A2", "Everyday Life", "Kindness"],
+  "image": "10.webp",
+  "story": [
+    {
+      "de": "Lisa geht mit ihrer Mutter auf den Markt. Dort gibt es viele Menschen, frisches Obst und Gemüse.",
+      "en": "Lisa goes to the market with her mother. There are many people, fresh fruit and vegetables there."
+    },
+    {
+      "de": "Während ihre Mutter Äpfel kauft, sieht Lisa einen kleinen Jungen. Er steht allein da und weint.",
+      "en": "While her mother buys apples, Lisa sees a little boy. He is standing alone and crying."
+    },
+    {
+      "de": "Lisa fragt ihn, warum er weint. Der Junge sagt, dass er seine Mutter nicht mehr finden kann.",
+      "en": "Lisa asks him why he is crying. The boy says that he can no longer find his mother."
+    },
+    {
+      "de": "Lisa bleibt bei ihm und ruft ihre eigene Mutter. Zusammen fragen sie eine Verkäuferin, ob sie helfen kann.",
+      "en": "Lisa stays with him and calls her own mother. Together they ask a saleswoman if she can help."
+    },
+    {
+      "de": "Die Verkäuferin bittet einen Kollegen um Hilfe. Wenig später kommt die Mutter des Jungen. Sie ist sehr erleichtert.",
+      "en": "The saleswoman asks a colleague for help. A little later, the boy’s mother arrives. She is very relieved."
+    },
+    {
+      "de": "Der Junge hört auf zu weinen. Seine Mutter bedankt sich bei Lisa. Lisa ist stolz, weil sie in dieser Situation ruhig geblieben ist.",
+      "en": "The boy stops crying. His mother thanks Lisa. Lisa is proud because she stayed calm in this situation."
+    }
+  ]
+}

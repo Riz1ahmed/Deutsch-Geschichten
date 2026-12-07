@@ -1,0 +1,23 @@
+{
+  "id": 87,
+  "title": {
+    "de": "Tom Sawyer in der Höhle",
+    "en": "Tom Sawyer in the Cave"
+  },
+  "tags": ["A2", "Adventure", "Mystery"],
+  "image": "87.webp",
+  "story": [
+    {
+      "de": "Tom und Becky gehen mit anderen Kindern in eine Höhle. Die beiden sehen einen kleinen Gang und folgen ihm. Bald wissen sie nicht mehr, wo die anderen sind.",
+      "en": "Tom and Becky go into a cave with some other children. They spot a narrow passage and follow it. Soon they no longer know where the others are."
+    },
+    {
+      "de": "Ihre Kerze brennt fast bis zum Ende. Becky bleibt an einer Quelle, und Tom sucht einen Weg nach draußen. In der Ferne sieht er plötzlich Licht.",
+      "en": "Their candle is almost gone. Becky stays by a spring while Tom looks for a way out. Suddenly he sees a light in the distance."
+    },
+    {
+      "de": "Tom findet ein Loch im Felsen. Er holt Becky, und beide klettern hinaus. Am Fluss treffen sie Leute, die ihnen helfen, nach Hause zu kommen.",
+      "en": "Tom finds a hole in the rock. He fetches Becky, and they both climb out. By the river they meet people who help them get home."
+    }
+  ]
+}

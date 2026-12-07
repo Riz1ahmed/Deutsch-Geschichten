@@ -1,0 +1,55 @@
+{
+  "id": 29,
+  "title": {
+    "de": "Rumpelstilzchen",
+    "en": "Rumpelstiltskin"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "29.webp",
+  "story": [
+    {
+      "de": "Ein Müller erzählt dem König, dass seine Tochter Stroh zu Gold machen kann.",
+      "en": "A miller tells the king that his daughter can turn straw into gold."
+    },
+    {
+      "de": "Der König bringt das Mädchen in ein Zimmer voller Stroh.",
+      "en": "The king takes the girl to a room full of straw."
+    },
+    {
+      "de": "Sie weiß nicht, was sie tun soll, und beginnt zu weinen.",
+      "en": "She does not know what to do and starts to cry."
+    },
+    {
+      "de": "Ein kleines Männchen erscheint und macht aus dem Stroh Gold.",
+      "en": "A little man appears and turns the straw into gold."
+    },
+    {
+      "de": "Es hilft ihr mehrmals und verlangt schließlich ihr erstes Kind.",
+      "en": "He helps her several times and finally demands her first child."
+    },
+    {
+      "de": "Das Mädchen wird Königin und bekommt später ein Baby.",
+      "en": "The girl becomes queen and later has a baby."
+    },
+    {
+      "de": "Das Männchen kommt zurück, aber es gibt ihr drei Tage Zeit, seinen Namen zu erraten.",
+      "en": "The little man returns, but he gives her three days to guess his name."
+    },
+    {
+      "de": "Ein Bote hört das Männchen im Wald seinen Namen singen.",
+      "en": "A messenger hears the little man singing his name in the forest."
+    },
+    {
+      "de": "Am dritten Tag sagt die Königin: „Du heißt Rumpelstilzchen!“",
+      "en": "On the third day the queen says, “Your name is Rumpelstiltskin!”"
+    },
+    {
+      "de": "Das Männchen wird wütend und verschwindet.",
+      "en": "The little man becomes angry and disappears."
+    },
+    {
+      "de": "Die Königin darf ihr Kind behalten.",
+      "en": "The queen gets to keep her child."
+    }
+  ]
+}

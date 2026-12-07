@@ -1,0 +1,55 @@
+{
+  "id": 22,
+  "title": {
+    "de": "Aschenputtel",
+    "en": "Cinderella"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "22.webp",
+  "story": [
+    {
+      "de": "Aschenputtel lebt mit ihrer Stiefmutter und ihren zwei Stiefschwestern.",
+      "en": "Cinderella lives with her stepmother and her two stepsisters."
+    },
+    {
+      "de": "Sie muss jeden Tag putzen und kochen.",
+      "en": "She has to clean and cook every day."
+    },
+    {
+      "de": "Eines Tages lädt der König alle jungen Frauen zu einem Fest ein.",
+      "en": "One day the king invites all the young women to a celebration."
+    },
+    {
+      "de": "Aschenputtel darf nicht mitkommen, aber ein Zauber hilft ihr.",
+      "en": "Cinderella is not allowed to go, but magic helps her."
+    },
+    {
+      "de": "Sie bekommt ein schönes Kleid und fährt zum Schloss.",
+      "en": "She receives a beautiful dress and goes to the palace."
+    },
+    {
+      "de": "Der Prinz tanzt den ganzen Abend mit ihr.",
+      "en": "The prince dances with her all evening."
+    },
+    {
+      "de": "Als sie nach Hause läuft, verliert sie einen Schuh.",
+      "en": "As she runs home, she loses a shoe."
+    },
+    {
+      "de": "Der Prinz sucht die Frau, der dieser Schuh passt.",
+      "en": "The prince looks for the woman whom the shoe fits."
+    },
+    {
+      "de": "Die beiden Schwestern probieren den Schuh an, aber er passt ihnen nicht.",
+      "en": "The two sisters try on the shoe, but it does not fit them."
+    },
+    {
+      "de": "Dann probiert Aschenputtel ihn an. Er passt perfekt.",
+      "en": "Then Cinderella tries it on. It fits perfectly."
+    },
+    {
+      "de": "Der Prinz erkennt sie, und die beiden heiraten.",
+      "en": "The prince recognizes her, and the two get married."
+    }
+  ]
+}

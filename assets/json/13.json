@@ -1,0 +1,47 @@
+{
+  "id": 13,
+  "title": {
+    "de": "Der Fuchs und der Rabe",
+    "en": "The Fox and the Crow"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "13.webp",
+  "story": [
+    {
+      "de": "Ein Rabe sitzt auf einem Ast.",
+      "en": "A crow sits on a branch."
+    },
+    {
+      "de": "In seinem Schnabel hat er ein Stück Käse.",
+      "en": "In his beak he has a piece of cheese."
+    },
+    {
+      "de": "Ein Fuchs sieht den Raben und bekommt Hunger.",
+      "en": "A fox sees the crow and becomes hungry."
+    },
+    {
+      "de": "Er sagt: „Du bist ein wunderschöner Vogel.“",
+      "en": "He says, “You are a beautiful bird.”"
+    },
+    {
+      "de": "Dann sagt er: „Bestimmt ist deine Stimme auch sehr schön.“",
+      "en": "Then he says, “Your voice is surely very beautiful too.”"
+    },
+    {
+      "de": "Der Rabe freut sich und will singen.",
+      "en": "The crow is pleased and wants to sing."
+    },
+    {
+      "de": "Er macht den Schnabel auf, und der Käse fällt herunter.",
+      "en": "He opens his beak, and the cheese falls down."
+    },
+    {
+      "de": "Der Fuchs schnappt den Käse und läuft weg.",
+      "en": "The fox grabs the cheese and runs away."
+    },
+    {
+      "de": "Man soll nicht alles glauben, was Schmeichler sagen.",
+      "en": "One should not believe everything that flatterers say."
+    }
+  ]
+}

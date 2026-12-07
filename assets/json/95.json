@@ -1,0 +1,23 @@
+{
+  "id": 95,
+  "title": {
+    "de": "Sara, die kleine Prinzessin",
+    "en": "Sara, the Little Princess"
+  },
+  "tags": ["A2", "Children’s Classic", "Kindness"],
+  "image": "95.webp",
+  "story": [
+    {
+      "de": "Sara lebt in einer Schule in London. Ihr Vater ist reich. Als er stirbt, muss Sara in einer kalten Kammer wohnen und für die Schule arbeiten.",
+      "en": "Sara lives at a school in London. Her father is rich. When he dies, Sara has to live in a cold attic room and work for the school."
+    },
+    {
+      "de": "Sara erzählt sich und ihrer Freundin Becky Geschichten. Eines Abends findet sie in ihrer Kammer warmes Essen. Auch das Bett hat plötzlich eine warme Decke.",
+      "en": "Sara tells stories to herself and her friend Becky. One evening she finds a hot meal in her room. There is suddenly a warm blanket on the bed too."
+    },
+    {
+      "de": "Ein Nachbar hat ihr heimlich geholfen. Er war ein Freund ihres Vaters und hat lange nach Sara gesucht. Als er sie endlich erkennt, nimmt er Sara bei sich auf.",
+      "en": "A neighbor has been helping her in secret. He was a friend of her father’s and has been looking for Sara for a long time. When he finally recognizes her, he takes her in."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 20,
+  "title": {
+    "de": "Der Bär und die zwei Reisenden",
+    "en": "The Bear and the Two Travelers"
+  },
+  "tags": ["A2", "Fable", "Animals"],
+  "image": "20.webp",
+  "story": [
+    {
+      "de": "Zwei Freunde gehen zusammen durch einen Wald.",
+      "en": "Two friends walk together through a forest."
+    },
+    {
+      "de": "Plötzlich sehen sie einen großen Bären.",
+      "en": "Suddenly they see a big bear."
+    },
+    {
+      "de": "Der erste Freund klettert sofort auf einen Baum.",
+      "en": "The first friend immediately climbs a tree."
+    },
+    {
+      "de": "Er denkt nur an sich selbst.",
+      "en": "He thinks only of himself."
+    },
+    {
+      "de": "Der zweite Freund kann nicht klettern.",
+      "en": "The second friend cannot climb."
+    },
+    {
+      "de": "Er legt sich schnell auf den Boden und bewegt sich nicht.",
+      "en": "He quickly lies on the ground and does not move."
+    },
+    {
+      "de": "Der Bär kommt näher und schnuppert an seinem Gesicht.",
+      "en": "The bear comes closer and sniffs at his face."
+    },
+    {
+      "de": "Dann geht der Bär wieder weg, weil er denkt, der Mann ist tot.",
+      "en": "Then the bear goes away because he thinks the man is dead."
+    },
+    {
+      "de": "Später fragt der erste Freund: „Was hat der Bär dir gesagt?“",
+      "en": "Later the first friend asks, “What did the bear say to you?”"
+    },
+    {
+      "de": "Der zweite antwortet: „Traue keinem Freund, der dich in Gefahr allein lässt.“",
+      "en": "The second answers, “Trust no friend who leaves you alone in danger.”"
+    }
+  ]
+}

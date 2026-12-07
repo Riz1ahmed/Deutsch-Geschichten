@@ -1,0 +1,23 @@
+{
+  "id": 91,
+  "title": {
+    "de": "Pinocchio, der Junge aus Holz",
+    "en": "Pinocchio, the Wooden Boy"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Adventure"],
+  "image": "91.webp",
+  "story": [
+    {
+      "de": "Geppetto macht aus Holz eine Puppe. Er nennt sie Pinocchio. Zu seiner großen Freude kann die Puppe sprechen und laufen.",
+      "en": "Geppetto makes a wooden puppet and calls him Pinocchio. To his delight, the puppet can talk and walk."
+    },
+    {
+      "de": "Pinocchio möchte viel erleben und vergisst dabei oft die Schule. Wenn er lügt, wird seine Nase lang. Eines Tages hört er, dass ein riesiger Fisch Geppetto verschluckt hat.",
+      "en": "Pinocchio wants to have adventures and often forgets about school. When he lies, his nose grows. One day he hears that a giant fish has swallowed Geppetto."
+    },
+    {
+      "de": "Pinocchio findet Geppetto im Bauch des Fisches und hilft ihm hinaus. Danach kümmert er sich um ihn. Die Fee sieht, wie sehr er sich bemüht, und macht aus ihm einen echten Jungen.",
+      "en": "Pinocchio finds Geppetto inside the fish and helps him get out. Afterward he takes care of him. The fairy sees how hard he tries and turns him into a real boy."
+    }
+  ]
+}

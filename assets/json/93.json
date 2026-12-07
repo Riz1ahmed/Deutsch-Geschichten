@@ -1,0 +1,23 @@
+{
+  "id": 93,
+  "title": {
+    "de": "Heidi in den Bergen",
+    "en": "Heidi in the Mountains"
+  },
+  "tags": ["A2", "Children’s Classic", "Family", "Nature"],
+  "image": "93.webp",
+  "story": [
+    {
+      "de": "Heidi lebt bei ihrem Großvater in den Bergen. Sie geht mit Peter auf die Wiese und hilft ihm mit den Ziegen. Dort ist sie glücklich.",
+      "en": "Heidi lives with her grandfather in the mountains. She goes to the meadow with Peter and helps him with the goats. She is happy there."
+    },
+    {
+      "de": "Eines Tages zieht sie nach Frankfurt. Dort freundet sie sich mit Klara an. Heidi hat aber so viel Heimweh, dass sie zu ihrem Großvater zurückkehrt.",
+      "en": "One day she moves to Frankfurt, where she makes friends with Klara. But Heidi misses home so much that she goes back to her grandfather."
+    },
+    {
+      "de": "Im Sommer besucht Klara sie in den Bergen. Heidi und Peter helfen Klara beim Stehen und Gehen. Am Ende kann Klara einige Schritte allein machen.",
+      "en": "In summer Klara visits her in the mountains. Heidi and Peter help Klara stand and walk. In the end Klara can take a few steps by herself."
+    }
+  ]
+}

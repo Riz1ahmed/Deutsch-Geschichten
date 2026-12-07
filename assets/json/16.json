@@ -1,0 +1,47 @@
+{
+  "id": 16,
+  "title": {
+    "de": "Der Nordwind und die Sonne",
+    "en": "The North Wind and the Sun"
+  },
+  "tags": ["A2", "Fable", "Nature"],
+  "image": "16.webp",
+  "story": [
+    {
+      "de": "Der Nordwind und die Sonne streiten sich.",
+      "en": "The North Wind and the Sun argue."
+    },
+    {
+      "de": "Jeder sagt, dass er stärker ist.",
+      "en": "Each one says that he is stronger."
+    },
+    {
+      "de": "Sie sehen einen Reisenden auf einem Weg.",
+      "en": "They see a traveler on a road."
+    },
+    {
+      "de": "Er trägt einen warmen Mantel und einen Hut.",
+      "en": "He is wearing a warm coat and a hat."
+    },
+    {
+      "de": "Der Nordwind beginnt und bläst sehr stark.",
+      "en": "The North Wind starts and blows very strongly."
+    },
+    {
+      "de": "Aber der Mann hält seinen Mantel nur noch fester.",
+      "en": "But the man only holds his coat even tighter."
+    },
+    {
+      "de": "Dann scheint die Sonne freundlich und warm.",
+      "en": "Then the Sun shines kindly and warmly."
+    },
+    {
+      "de": "Nach kurzer Zeit zieht der Reisende seinen Mantel aus.",
+      "en": "After a short time, the traveler takes off his coat."
+    },
+    {
+      "de": "Freundlichkeit kann mehr erreichen als Gewalt.",
+      "en": "Kindness can achieve more than force."
+    }
+  ]
+}

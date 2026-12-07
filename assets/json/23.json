@@ -1,0 +1,59 @@
+{
+  "id": 23,
+  "title": {
+    "de": "Rotkäppchen",
+    "en": "Little Red Riding Hood"
+  },
+  "tags": ["A1", "Fairy Tale", "Animals"],
+  "image": "23.webp",
+  "story": [
+    {
+      "de": "Ein kleines Mädchen trägt eine rote Mütze. Alle nennen es Rotkäppchen.",
+      "en": "A little girl wears a red cap. Everyone calls her Little Red Riding Hood."
+    },
+    {
+      "de": "Heute besucht sie ihre kranke Großmutter.",
+      "en": "Today she visits her sick grandmother."
+    },
+    {
+      "de": "Sie hat einen Korb mit Kuchen und Brot.",
+      "en": "She has a basket with cake and bread."
+    },
+    {
+      "de": "Im Wald trifft sie einen Wolf.",
+      "en": "In the forest she meets a wolf."
+    },
+    {
+      "de": "Der Wolf fragt: „Wohin gehst du?“",
+      "en": "The wolf asks, “Where are you going?”"
+    },
+    {
+      "de": "Rotkäppchen erzählt ihm von ihrer Großmutter.",
+      "en": "Little Red Riding Hood tells him about her grandmother."
+    },
+    {
+      "de": "Der Wolf läuft schnell zum Haus und frisst die Großmutter.",
+      "en": "The wolf runs quickly to the house and eats the grandmother."
+    },
+    {
+      "de": "Dann legt er sich in ihr Bett.",
+      "en": "Then he lies down in her bed."
+    },
+    {
+      "de": "Rotkäppchen kommt an und sieht den Wolf.",
+      "en": "Little Red Riding Hood arrives and sees the wolf."
+    },
+    {
+      "de": "Der Wolf frisst auch das Mädchen.",
+      "en": "The wolf eats the girl too."
+    },
+    {
+      "de": "Ein Jäger kommt vorbei und rettet beide.",
+      "en": "A hunter comes by and rescues them both."
+    },
+    {
+      "de": "Rotkäppchen ist wieder bei ihrer Großmutter und ist glücklich.",
+      "en": "Little Red Riding Hood is with her grandmother again and is happy."
+    }
+  ]
+}

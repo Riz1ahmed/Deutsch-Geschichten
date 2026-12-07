@@ -1,0 +1,23 @@
+{
+  "id": 77,
+  "title": {
+    "de": "Der Sperling und die zwei Körbe",
+    "en": "The Sparrow and the Two Baskets"
+  },
+  "tags": ["A2", "Folktale", "Animals", "Kindness"],
+  "image": "77.webp",
+  "story": [
+    {
+      "de": "Ein alter Mann kümmert sich um einen kleinen Sperling. Eines Tages fliegt der Vogel weg. Der Mann sucht ihn und findet sein Haus im Wald.",
+      "en": "An old man takes care of a little sparrow. One day the bird flies away. The man looks for him and finds his home in the woods."
+    },
+    {
+      "de": "Der Sperling empfängt den Mann freundlich. Beim Abschied bietet er ihm zwei Körbe an. Der Mann wählt den kleinen Korb und findet zu Hause Gold darin.",
+      "en": "The sparrow gives the man a warm welcome. As the man leaves, the sparrow offers him two baskets. The man chooses the small one and finds gold inside when he gets home."
+    },
+    {
+      "de": "Seine Frau geht auch zum Sperling. Sie nimmt den großen Korb und öffnet ihn gleich im Wald. Viele wilde Tiere springen heraus, und die Frau läuft davon.",
+      "en": "His wife visits the sparrow too. She takes the large basket and opens it right there in the woods. Wild animals leap out, and she runs away."
+    }
+  ]
+}

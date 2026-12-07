@@ -1,0 +1,23 @@
+{
+  "id": 83,
+  "title": {
+    "de": "In achtzig Tagen um die Welt",
+    "en": "Around the World in Eighty Days"
+  },
+  "tags": ["A2", "Adventure", "Travel"],
+  "image": "83.webp",
+  "story": [
+    {
+      "de": "Phileas Fogg wettet, dass er in achtzig Tagen um die Welt reisen kann. Mit seinem Diener Passepartout steigt er in London in den Zug.",
+      "en": "Phileas Fogg bets that he can travel around the world in eighty days. He boards a train in London with his servant Passepartout."
+    },
+    {
+      "de": "Sie fahren mit Zügen und Schiffen und reiten sogar auf einem Elefanten. Auf der Reise kommt Aouda zu ihnen. Als sie wieder in London sind, glaubt Fogg, dass er zu spät ist.",
+      "en": "They travel by train and ship and even ride an elephant. Aouda joins them on their journey. Back in London, Fogg thinks he is too late."
+    },
+    {
+      "de": "Passepartout merkt, dass es erst Samstag ist. Auf der Reise nach Osten haben sie einen Tag gewonnen. Fogg läuft schnell zu seinen Freunden und gewinnt die Wette.",
+      "en": "Passepartout realizes it is only Saturday. They have gained a day by traveling east. Fogg hurries to meet his friends and wins the bet."
+    }
+  ]
+}

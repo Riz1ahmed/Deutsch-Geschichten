@@ -1,0 +1,23 @@
+{
+  "id": 70,
+  "title": {
+    "de": "Der Fischer und der Mann aus dem Meer",
+    "en": "The Fisherman and the Merman"
+  },
+  "tags": ["A2", "Folktale", "Fantasy", "Sea"],
+  "image": "70.webp",
+  "story": [
+    {
+      "de": "Abdallah ist Fischer. Eines Tages findet er einen Mann in seinem Netz. Der Mann lebt im Meer und bittet Abdallah, ihn freizulassen.",
+      "en": "Abdallah is a fisherman. One day he finds a man in his net. The man lives in the sea and asks Abdallah to let him go."
+    },
+    {
+      "de": "Bald sind die beiden Freunde. Abdallah bringt dem Mann Obst, und der Mann gibt ihm Perlen. Eines Tages lädt er Abdallah in seine Stadt unter dem Wasser ein.",
+      "en": "The two soon become friends. Abdallah brings the man fruit, and the man gives him pearls. One day he invites Abdallah to his city under the sea."
+    },
+    {
+      "de": "Mit einer besonderen Salbe kann Abdallah dort atmen. Er sieht die Häuser und spricht mit den Menschen im Meer. Als er wieder an Land ist, erzählt er seiner Familie von der Reise.",
+      "en": "A special ointment lets Abdallah breathe there. He sees the houses and talks to the people who live in the sea. Back on land, he tells his family about the trip."
+    }
+  ]
+}

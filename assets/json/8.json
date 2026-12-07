@@ -1,0 +1,35 @@
+{
+  "id": 8,
+  "title": {
+    "de": "Der freundliche Riese",
+    "en": "The Friendly Giant"
+  },
+  "tags": ["A2", "Fantasy", "Kindness"],
+  "image": "8.webp",
+  "story": [
+    {
+      "de": "In einem kleinen Dorf lebt ein Riese. Er ist sehr groß, aber er ist freundlich und hilft den Menschen gern.",
+      "en": "A giant lives in a small village. He is very tall, but he is friendly and likes helping people."
+    },
+    {
+      "de": "Nach einem starken Sturm liegt ein großer Baum auf der Straße. Niemand kann mit dem Auto ins Dorf fahren.",
+      "en": "After a strong storm, a large tree lies across the road. Nobody can drive into the village."
+    },
+    {
+      "de": "Die Menschen versuchen, den Baum zu bewegen. Aber er ist viel zu schwer. Deshalb holen sie den Riesen.",
+      "en": "The people try to move the tree. But it is far too heavy. So they go and get the giant."
+    },
+    {
+      "de": "Der Riese kommt sofort. Er hebt den Baum vorsichtig hoch und trägt ihn an den Straßenrand.",
+      "en": "The giant comes immediately. He carefully lifts the tree and carries it to the side of the road."
+    },
+    {
+      "de": "Jetzt können alle wieder fahren. Die Kinder klatschen, und die Erwachsenen bedanken sich bei ihm.",
+      "en": "Now everyone can drive again. The children clap, and the adults thank him."
+    },
+    {
+      "de": "Am Abend laden die Menschen den Riesen zum Essen ein. Er ist glücklich, weil er so viele gute Freunde hat.",
+      "en": "In the evening, the people invite the giant to dinner. He is happy because he has so many good friends."
+    }
+  ]
+}

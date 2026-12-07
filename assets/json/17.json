@@ -1,0 +1,51 @@
+{
+  "id": 17,
+  "title": {
+    "de": "Die Krähe und der Wasserkrug",
+    "en": "The Crow and the Pitcher"
+  },
+  "tags": ["A2", "Fable", "Animals"],
+  "image": "17.webp",
+  "story": [
+    {
+      "de": "An einem heißen Tag ist eine Krähe sehr durstig.",
+      "en": "On a hot day, a crow is very thirsty."
+    },
+    {
+      "de": "Sie findet einen Krug mit etwas Wasser.",
+      "en": "She finds a pitcher with some water."
+    },
+    {
+      "de": "Aber das Wasser ist tief unten im Krug.",
+      "en": "But the water is low down in the pitcher."
+    },
+    {
+      "de": "Die Krähe kann es mit ihrem Schnabel nicht erreichen.",
+      "en": "The crow cannot reach it with her beak."
+    },
+    {
+      "de": "Neben dem Krug liegen viele kleine Steine.",
+      "en": "Next to the pitcher lie many small stones."
+    },
+    {
+      "de": "Die Krähe hat eine gute Idee.",
+      "en": "The crow has a good idea."
+    },
+    {
+      "de": "Sie wirft einen Stein nach dem anderen in den Krug.",
+      "en": "She throws one stone after another into the pitcher."
+    },
+    {
+      "de": "Langsam steigt das Wasser nach oben.",
+      "en": "Slowly the water rises."
+    },
+    {
+      "de": "Am Ende kann die Krähe trinken.",
+      "en": "In the end, the crow can drink."
+    },
+    {
+      "de": "Mit Geduld und Verstand findet man oft eine Lösung.",
+      "en": "With patience and intelligence, one often finds a solution."
+    }
+  ]
+}

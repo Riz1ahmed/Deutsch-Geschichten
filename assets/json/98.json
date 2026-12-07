@@ -1,0 +1,23 @@
+{
+  "id": 98,
+  "title": {
+    "de": "Das Samtkaninchen",
+    "en": "The Velveteen Rabbit"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Friendship"],
+  "image": "98.webp",
+  "story": [
+    {
+      "de": "Ein Junge bekommt ein weiches Kaninchen aus Stoff. Er nimmt es jeden Abend mit ins Bett. Mit der Zeit sieht das Kaninchen alt und müde aus.",
+      "en": "A boy gets a soft toy rabbit. He takes it to bed every night. Over time the rabbit begins to look old and worn."
+    },
+    {
+      "de": "Der Junge wird krank. Als er wieder gesund ist, soll sein altes Spielzeug weg. Das Kaninchen liegt draußen in einem Sack und weint.",
+      "en": "The boy gets sick. When he is well again, his old toys have to go. The rabbit lies outside in a sack and cries."
+    },
+    {
+      "de": "Aus einer Träne wächst eine Blume. Eine Fee kommt aus der Blume und macht das Stofftier zu einem echten Kaninchen. Jetzt kann es mit den anderen Kaninchen im Wald spielen.",
+      "en": "A flower grows from one of its tears. A fairy comes out of the flower and turns the toy into a real rabbit. Now it can play with the other rabbits in the woods."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 18,
+  "title": {
+    "de": "Der Fuchs und der Storch",
+    "en": "The Fox and the Stork"
+  },
+  "tags": ["A2", "Fable", "Animals"],
+  "image": "18.webp",
+  "story": [
+    {
+      "de": "Ein Fuchs lädt einen Storch zum Essen ein.",
+      "en": "A fox invites a stork to dinner."
+    },
+    {
+      "de": "Er serviert die Suppe auf einem flachen Teller.",
+      "en": "He serves the soup on a flat plate."
+    },
+    {
+      "de": "Der Fuchs kann gut essen, aber der Storch nicht.",
+      "en": "The fox can eat well, but the stork cannot."
+    },
+    {
+      "de": "Mit seinem langen Schnabel kommt der Storch nicht an die Suppe.",
+      "en": "With his long beak, the stork cannot get to the soup."
+    },
+    {
+      "de": "Ein paar Tage später lädt der Storch den Fuchs ein.",
+      "en": "A few days later, the stork invites the fox."
+    },
+    {
+      "de": "Jetzt gibt es Essen in einem hohen, schmalen Krug.",
+      "en": "Now there is food in a tall, narrow jar."
+    },
+    {
+      "de": "Der Storch kann leicht essen, aber der Fuchs nicht.",
+      "en": "The stork can eat easily, but the fox cannot."
+    },
+    {
+      "de": "So lernt der Fuchs eine wichtige Lektion.",
+      "en": "So the fox learns an important lesson."
+    },
+    {
+      "de": "Behandle andere so, wie du selbst behandelt werden möchtest.",
+      "en": "Treat others the way you want to be treated yourself."
+    }
+  ]
+}

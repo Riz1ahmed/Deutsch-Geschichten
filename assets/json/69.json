@@ -1,0 +1,23 @@
+{
+  "id": 69,
+  "title": {
+    "de": "Abu Hasan für einen Tag im Palast",
+    "en": "Abu Hasan’s Day at the Palace"
+  },
+  "tags": ["A2", "Folktale", "Humor"],
+  "image": "69.webp",
+  "story": [
+    {
+      "de": "Abu Hasan lädt einen fremden Mann zum Essen ein. Er sagt: „Ich möchte einmal einen Tag lang Herrscher sein.“ Der Gast ist der Herrscher selbst.",
+      "en": "Abu Hasan invites a stranger to dinner. He says, “I’d like to be the ruler for one day.” The guest is the ruler himself."
+    },
+    {
+      "de": "In der Nacht lässt der Herrscher Abu Hasan in den Palast bringen. Am Morgen nennen ihn alle „mein Herr“. Abu Hasan gibt den ganzen Tag Befehle.",
+      "en": "During the night the ruler has Abu Hasan carried to the palace. In the morning everyone calls him “my lord.” Abu Hasan spends the whole day giving orders."
+    },
+    {
+      "de": "Am Abend schläft er ein. Am nächsten Morgen liegt er wieder zu Hause im Bett. Später erzählt ihm der Herrscher alles, und die beiden lachen über den seltsamen Tag.",
+      "en": "That evening he falls asleep. The next morning he wakes up in his own bed. Later the ruler tells him everything, and they laugh about the strange day."
+    }
+  ]
+}

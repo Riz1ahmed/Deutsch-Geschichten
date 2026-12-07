@@ -1,0 +1,51 @@
+{
+  "id": 47,
+  "title": {
+    "de": "Die Schneekönigin",
+    "en": "The Snow Queen"
+  },
+  "tags": ["A2", "Fairy Tale", "Adventure", "Magic"],
+  "image": "47.webp",
+  "story": [
+    {
+      "de": "Gerda und Kay sind gute Freunde und spielen oft zusammen.",
+      "en": "Gerda and Kay are good friends and often play together."
+    },
+    {
+      "de": "Eines Tages kommt ein Stück von einem bösen Spiegel in Kays Auge und Herz.",
+      "en": "One day, a piece of an evil mirror enters Kay's eye and heart."
+    },
+    {
+      "de": "Er wird kalt und unfreundlich und vergisst seine Freundin.",
+      "en": "He becomes cold and unfriendly and forgets his friend."
+    },
+    {
+      "de": "Die Schneekönigin nimmt ihn mit in ihr Schloss aus Eis.",
+      "en": "The Snow Queen takes him to her palace of ice."
+    },
+    {
+      "de": "Gerda sucht Kay und reist durch viele fremde Länder.",
+      "en": "Gerda looks for Kay and travels through many unfamiliar lands."
+    },
+    {
+      "de": "Auf ihrer Reise helfen ihr verschiedene Menschen und ein Rentier.",
+      "en": "On her journey, different people and a reindeer help her."
+    },
+    {
+      "de": "Endlich erreicht sie das kalte Schloss und findet Kay.",
+      "en": "At last, she reaches the cold palace and finds Kay."
+    },
+    {
+      "de": "Gerda weint vor Freude, und ihre Tränen wärmen sein Herz.",
+      "en": "Gerda cries with joy, and her tears warm his heart."
+    },
+    {
+      "de": "Die Stücke des Spiegels verschwinden, und Kay erkennt seine Freundin wieder.",
+      "en": "The pieces of the mirror disappear, and Kay recognizes his friend again."
+    },
+    {
+      "de": "Zusammen kehren sie nach Hause zurück.",
+      "en": "Together they return home."
+    }
+  ]
+}

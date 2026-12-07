@@ -1,0 +1,23 @@
+{
+  "id": 90,
+  "title": {
+    "de": "Dorothy und der Zauberer von Oz",
+    "en": "Dorothy and the Wizard of Oz"
+  },
+  "tags": ["A2", "Children’s Classic", "Fantasy", "Adventure"],
+  "image": "90.webp",
+  "story": [
+    {
+      "de": "Ein Wirbelsturm trägt Dorothy und ihr Haus in ein fremdes Land. Sie möchte nach Hause. Darum folgt sie einer gelben Straße zum Zauberer von Oz.",
+      "en": "A tornado carries Dorothy and her house to a strange land. She wants to go home, so she follows a yellow road to the Wizard of Oz."
+    },
+    {
+      "de": "Auf dem Weg findet sie drei Freunde: eine Vogelscheuche, einen Mann aus Blech und einen Löwen. Jeder möchte den Zauberer um etwas bitten.",
+      "en": "On the way she makes three friends: a scarecrow, a man made of tin and a lion. Each wants to ask the Wizard for something."
+    },
+    {
+      "de": "Der Zauberer kann Dorothy nicht nach Hause bringen. Eine gute Hexe erklärt ihr, was ihre silbernen Schuhe können. Dorothy schlägt die Absätze zusammen und ist wieder zu Hause.",
+      "en": "The Wizard cannot take Dorothy home. A good witch explains what her silver shoes can do. Dorothy clicks her heels together and is home again."
+    }
+  ]
+}

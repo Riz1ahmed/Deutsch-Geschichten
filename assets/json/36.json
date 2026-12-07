@@ -1,0 +1,43 @@
+{
+  "id": 36,
+  "title": {
+    "de": "Die sieben Raben",
+    "en": "The Seven Ravens"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals", "Magic"],
+  "image": "36.webp",
+  "story": [
+    {
+      "de": "Ein Vater hat sieben Söhne und eine kleine Tochter.",
+      "en": "A father has seven sons and a little daughter."
+    },
+    {
+      "de": "Eines Tages ist er wütend und wünscht, dass seine Söhne Raben werden.",
+      "en": "One day he is angry and wishes that his sons would become ravens."
+    },
+    {
+      "de": "Sofort fliegen sieben schwarze Vögel davon.",
+      "en": "Immediately seven black birds fly away."
+    },
+    {
+      "de": "Als die Tochter größer ist, erfährt sie von ihren Brüdern.",
+      "en": "When the daughter is older, she learns about her brothers."
+    },
+    {
+      "de": "Sie macht sich auf den Weg und sucht sie lange.",
+      "en": "She sets out and searches for them for a long time."
+    },
+    {
+      "de": "Schließlich findet sie ihre Brüder in einem Berg aus Glas.",
+      "en": "Finally she finds her brothers inside a mountain made of glass."
+    },
+    {
+      "de": "Ein Ring ihrer Eltern hilft den Brüdern, ihre Schwester zu erkennen.",
+      "en": "A ring belonging to their parents helps the brothers recognize their sister."
+    },
+    {
+      "de": "Der Zauber endet, und alle gehen glücklich nach Hause.",
+      "en": "The spell ends, and everyone goes home happily."
+    }
+  ]
+}

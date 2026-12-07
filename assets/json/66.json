@@ -1,0 +1,23 @@
+{
+  "id": 66,
+  "title": {
+    "de": "Prinz Ahmed und die Fee",
+    "en": "Prince Ahmed and the Fairy"
+  },
+  "tags": ["A2", "Folktale", "Magic"],
+  "image": "66.webp",
+  "story": [
+    {
+      "de": "Drei Brüder kaufen auf Reisen drei besondere Dinge: einen Teppich, ein Rohr und einen Apfel. Durch das Rohr sehen sie, dass ihre Cousine sehr krank ist.",
+      "en": "On their travels, three brothers buy three unusual things: a carpet, a tube and an apple. Through the tube they see that their cousin is very ill."
+    },
+    {
+      "de": "Auf dem Teppich fliegen sie zu ihr. Ahmed hält ihr den Apfel unter die Nase. Sie atmet seinen Duft ein und wird gesund.",
+      "en": "They fly to her on the carpet. Ahmed holds the apple under her nose. She breathes in its scent and gets well."
+    },
+    {
+      "de": "Später folgt Ahmed einem Pfeil bis zu einer Höhle. Dort trifft er die Fee Pari Banu. Er besucht sie oft, und am Ende heiraten die beiden.",
+      "en": "Later Ahmed follows an arrow to a cave. There he meets the fairy Pari Banu. He visits her often, and in the end they get married."
+    }
+  ]
+}

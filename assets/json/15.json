@@ -1,0 +1,47 @@
+{
+  "id": 15,
+  "title": {
+    "de": "Der Hund und sein Spiegelbild",
+    "en": "The Dog and His Reflection"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "15.webp",
+  "story": [
+    {
+      "de": "Ein Hund findet einen großen Knochen.",
+      "en": "A dog finds a big bone."
+    },
+    {
+      "de": "Er trägt den Knochen stolz im Maul.",
+      "en": "He proudly carries the bone in his mouth."
+    },
+    {
+      "de": "Dann geht er über eine kleine Brücke.",
+      "en": "Then he walks over a small bridge."
+    },
+    {
+      "de": "Im Wasser sieht er sein Spiegelbild.",
+      "en": "In the water he sees his reflection."
+    },
+    {
+      "de": "Er denkt: „Dort ist noch ein Hund mit einem Knochen!“",
+      "en": "He thinks, “There is another dog with a bone!”"
+    },
+    {
+      "de": "Der Hund will auch diesen Knochen haben.",
+      "en": "The dog also wants that bone."
+    },
+    {
+      "de": "Er öffnet sein Maul, um zu bellen.",
+      "en": "He opens his mouth to bark."
+    },
+    {
+      "de": "Sein eigener Knochen fällt ins Wasser und ist weg.",
+      "en": "His own bone falls into the water and is gone."
+    },
+    {
+      "de": "Wer zu viel will, verliert oft alles.",
+      "en": "Who wants too much often loses everything."
+    }
+  ]
+}

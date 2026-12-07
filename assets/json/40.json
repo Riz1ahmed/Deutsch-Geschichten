@@ -1,0 +1,43 @@
+{
+  "id": 40,
+  "title": {
+    "de": "Die Wichtelmänner",
+    "en": "The Elves and the Shoemaker"
+  },
+  "tags": ["A1", "Fairy Tale", "Magic", "Kindness"],
+  "image": "40.webp",
+  "story": [
+    {
+      "de": "Ein armer Schuhmacher hat nur noch Leder für ein Paar Schuhe.",
+      "en": "A poor shoemaker has only enough leather for one pair of shoes."
+    },
+    {
+      "de": "Am Abend legt er das Leder auf den Tisch und geht schlafen.",
+      "en": "In the evening, he puts the leather on the table and goes to sleep."
+    },
+    {
+      "de": "Am nächsten Morgen stehen zwei schöne Schuhe auf dem Tisch.",
+      "en": "The next morning, two beautiful shoes are on the table."
+    },
+    {
+      "de": "Er verkauft sie und kauft mehr Leder.",
+      "en": "He sells them and buys more leather."
+    },
+    {
+      "de": "Jede Nacht entstehen neue Schuhe.",
+      "en": "New shoes appear every night."
+    },
+    {
+      "de": "Eines Abends sieht er mit seiner Frau zwei kleine Wichtel bei der Arbeit.",
+      "en": "One evening, he and his wife see two little elves at work."
+    },
+    {
+      "de": "Die beiden machen kleine Kleider und Schuhe für die Wichtel.",
+      "en": "The couple makes little clothes and shoes for the elves."
+    },
+    {
+      "de": "Die Wichtel freuen sich über die Geschenke, und der Schuhmacher hat von nun an genug Geld.",
+      "en": "The elves are happy about the gifts, and from then on the shoemaker has enough money."
+    }
+  ]
+}

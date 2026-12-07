@@ -1,0 +1,47 @@
+{
+  "id": 11,
+  "title": {
+    "de": "Die Ameise und die Heuschrecke",
+    "en": "The Ant and the Grasshopper"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "11.webp",
+  "story": [
+    {
+      "de": "An einem warmen Sommertag arbeitet eine Ameise auf dem Feld.",
+      "en": "On a warm summer day, an ant works in the field."
+    },
+    {
+      "de": "Sie trägt Körner zu ihrem kleinen Haus.",
+      "en": "She carries grains to her little home."
+    },
+    {
+      "de": "In der Nähe sitzt eine Heuschrecke unter einem Baum.",
+      "en": "Nearby, a grasshopper sits under a tree."
+    },
+    {
+      "de": "Die Heuschrecke singt und spielt den ganzen Tag.",
+      "en": "The grasshopper sings and plays all day."
+    },
+    {
+      "de": "Die Ameise sagt: „Komm und hilf mir!“",
+      "en": "The ant says, “Come and help me!”"
+    },
+    {
+      "de": "Aber die Heuschrecke lacht und sagt: „Später vielleicht.“",
+      "en": "But the grasshopper laughs and says, “Maybe later.”"
+    },
+    {
+      "de": "Dann kommt der Winter, und es ist sehr kalt.",
+      "en": "Then winter comes, and it is very cold."
+    },
+    {
+      "de": "Die Ameise hat genug Essen, aber die Heuschrecke hat nichts.",
+      "en": "The ant has enough food, but the grasshopper has nothing."
+    },
+    {
+      "de": "Jetzt versteht die Heuschrecke: Arbeit ist wichtig.",
+      "en": "Now the grasshopper understands: work is important."
+    }
+  ]
+}

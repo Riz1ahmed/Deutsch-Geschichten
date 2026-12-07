@@ -1,0 +1,51 @@
+{
+  "id": 50,
+  "title": {
+    "de": "Der Tannenbaum",
+    "en": "The Fir Tree"
+  },
+  "tags": ["A2", "Fairy Tale", "Nature"],
+  "image": "50.webp",
+  "story": [
+    {
+      "de": "Ein kleiner Tannenbaum wächst in einem schönen Wald.",
+      "en": "A little fir tree grows in a beautiful forest."
+    },
+    {
+      "de": "Die Sonne scheint, und viele Tiere leben in seiner Nähe.",
+      "en": "The sun shines, and many animals live near him."
+    },
+    {
+      "de": "Doch der Baum möchte schnell groß werden und etwas Besonderes erleben.",
+      "en": "But the tree wants to grow quickly and experience something special."
+    },
+    {
+      "de": "Eines Winters wird er gefällt und in ein Haus gebracht.",
+      "en": "One winter, he is cut down and brought into a house."
+    },
+    {
+      "de": "Die Menschen schmücken ihn mit Kerzen, Äpfeln und schönen Dingen.",
+      "en": "The people decorate him with candles, apples and beautiful things."
+    },
+    {
+      "de": "Am Weihnachtsabend freut er sich über das helle Licht und die Kinder.",
+      "en": "On Christmas Eve, he enjoys the bright light and the children."
+    },
+    {
+      "de": "Nach dem Fest stellen die Menschen ihn auf einen dunklen Dachboden.",
+      "en": "After the celebration, the people put him in a dark attic."
+    },
+    {
+      "de": "Dort erzählt er kleinen Mäusen von seinem Leben im Wald.",
+      "en": "There he tells little mice about his life in the forest."
+    },
+    {
+      "de": "Er merkt, dass er damals sehr glücklich war, ohne es zu wissen.",
+      "en": "He realizes that he was very happy back then without knowing it."
+    },
+    {
+      "de": "Doch diese schöne Zeit kommt nicht zurück.",
+      "en": "But that beautiful time does not return."
+    }
+  ]
+}
