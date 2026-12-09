@@ -5,10 +5,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/story.dart';
-import '../../view_models.dart';
-import '../common.dart';
-import 'reader.dart';
+import 'package:deutsch_geschichten/data/models/story.dart';
+import 'package:deutsch_geschichten/features/reader/reader_screen.dart';
+import 'package:deutsch_geschichten/features/shared/confirmation_dialog.dart';
+import 'package:deutsch_geschichten/features/shared/feedback.dart';
+import 'package:deutsch_geschichten/state/library_view_model.dart';
 
 class StoryImportScreen extends ConsumerStatefulWidget {
   const StoryImportScreen({super.key});
@@ -73,26 +74,14 @@ class _StoryImportScreenState extends ConsumerState<StoryImportScreen> {
   }
 
   Future<void> confirmDelete(Story story) async {
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text('Delete imported story?'),
-        content: Text(
+    final confirmed = await showConfirmation(
+      context,
+      title: 'Delete imported story?',
+      description:
           '“${story.title.de}” and its illustration will be removed from your library.',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(context, true),
-            child: const Text('Delete'),
-          ),
-        ],
-      ),
+      confirmLabel: 'Delete',
     );
-    if (!mounted || busy || confirmed != true) return;
+    if (!mounted || busy || !confirmed) return;
     setState(() => busy = true);
     try {
       await ref.read(libraryProvider.notifier).deleteImportedStory(story);

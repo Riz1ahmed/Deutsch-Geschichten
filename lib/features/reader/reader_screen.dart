@@ -1,12 +1,14 @@
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/preferences.dart';
-import '../../data/story.dart';
-import '../../view_models.dart';
-import '../common.dart';
-import '../reader_typography.dart';
+import 'package:deutsch_geschichten/data/models/story.dart';
+import 'package:deutsch_geschichten/data/models/word.dart';
+import 'package:deutsch_geschichten/features/reader/interactive_paragraph.dart';
+import 'package:deutsch_geschichten/features/shared/confirmation_dialog.dart';
+import 'package:deutsch_geschichten/features/shared/feedback.dart';
+import 'package:deutsch_geschichten/features/shared/illustration.dart';
+import 'package:deutsch_geschichten/features/shared/reader_typography.dart';
+import 'package:deutsch_geschichten/state/user_view_model.dart';
 
 enum _WordAction { known, unknown, clear }
 
@@ -24,26 +26,13 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   Future<void> _selectMode(_WordAction? mode) async {
     if (mode == _WordAction.clear) {
-      final confirmed = await showDialog<bool>(
-        context: context,
-        builder: (context) => AlertDialog(
-          title: const Text('Enable Clear mode?'),
-          content: const Text(
-            'Tapping a word will remove it and its saved meanings. Tap Clear again to exit this mode.',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: const Text('Cancel'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(context, true),
-              child: const Text('Enable Clear'),
-            ),
-          ],
-        ),
+      final confirmed = await showConfirmation(
+        context,
+        title: 'Enable Clear mode?',
+        description: 'Tapping a word will remove it and its saved meanings. Tap Clear again to exit this mode.',
+        confirmLabel: 'Enable Clear',
       );
-      if (!mounted || confirmed != true) return;
+      if (!mounted || !confirmed) return;
     }
     setState(() => _mode = mode);
   }
@@ -58,21 +47,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     };
     if (operation != null) await save(context, operation);
   }
-
-  Future<void> _showTypography(TypographyControl control) => showDialog<void>(
-    context: context,
-    builder: (context) => AlertDialog(
-      title: Text(control.label),
-      scrollable: true,
-      content: SizedBox(width: 340, child: ReaderTypography(control: control)),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.pop(context),
-          child: const Text('Done'),
-        ),
-      ],
-    ),
-  );
 
   void openNext(Story story) {
     save(context, ref.read(userProvider.notifier).openStory(story.id));
@@ -138,7 +112,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             ),
           PopupMenuButton<TypographyControl>(
             tooltip: 'Reading appearance',
-            onSelected: _showTypography,
+            onSelected: (control) => showReaderTypography(context, control),
             itemBuilder: (_) => [
               for (final control in TypographyControl.values)
                 PopupMenuItem(value: control, child: Text(control.label)),
@@ -188,7 +162,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
                 for (final entry in story.entries)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 12),
-                    child: _InteractiveParagraph(
+                    child: InteractiveParagraph(
                       text: entry.de,
                       data: data,
                       style: readingStyle,
@@ -250,95 +224,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
           ),
         ),
       ),
-    );
-  }
-}
-
-class _InteractiveParagraph extends StatefulWidget {
-  const _InteractiveParagraph({
-    required this.text,
-    required this.data,
-    required this.style,
-    required this.onWord,
-  });
-
-  final String text;
-  final UserData data;
-  final TextStyle style;
-  final ValueChanged<String>? onWord;
-
-  @override
-  State<_InteractiveParagraph> createState() => _InteractiveParagraphState();
-}
-
-class _InteractiveParagraphState extends State<_InteractiveParagraph> {
-  static final _word = RegExp(
-    r"\p{L}[\p{L}\p{M}]*(?:['’][\p{L}\p{M}]+)*",
-    unicode: true,
-  );
-  final _recognizers = <int, TapGestureRecognizer>{};
-
-  void _disposeRecognizers() {
-    for (final recognizer in _recognizers.values) {
-      recognizer.dispose();
-    }
-    _recognizers.clear();
-  }
-
-  @override
-  void didUpdateWidget(covariant _InteractiveParagraph oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (oldWidget.text != widget.text) _disposeRecognizers();
-  }
-
-  @override
-  void dispose() {
-    _disposeRecognizers();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    final spans = <TextSpan>[];
-    var start = 0;
-    for (final match in _word.allMatches(widget.text)) {
-      final word = match[0]!;
-      if (match.start > start) {
-        spans.add(TextSpan(text: widget.text.substring(start, match.start)));
-      }
-      final recognizer = _recognizers.putIfAbsent(
-        match.start,
-        TapGestureRecognizer.new,
-      );
-      final onWord = widget.onWord;
-      recognizer.onTap = onWord == null ? null : () => onWord(word);
-      final status = widget.data.showHighlights
-          ? widget.data.words[wordKey(word)]?.status
-          : null;
-      final background = switch (status) {
-        WordStatus.known =>
-          dark ? const Color(0xff245941) : const Color(0xffc7efd7),
-        WordStatus.unknown =>
-          dark ? const Color(0xff69531c) : const Color(0xffffeb9f),
-        null => null,
-      };
-      spans.add(
-        TextSpan(
-          text: word,
-          style: TextStyle(backgroundColor: background),
-          recognizer: onWord == null ? null : recognizer,
-          mouseCursor: onWord == null ? null : SystemMouseCursors.click,
-        ),
-      );
-      start = match.end;
-    }
-    spans.add(TextSpan(text: widget.text.substring(start)));
-    return Text.rich(
-      TextSpan(children: spans),
-      style: widget.style,
-      locale: const Locale('de'),
-      textAlign: widget.data.readerAlignment.textAlign,
     );
   }
 }

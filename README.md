@@ -27,7 +27,7 @@ In **Words**, choose **Export** and save `vocabulary_backup.json` outside the ap
 
 ## Architecture and checks
 
-`lib/data` contains the models, asset and file repository, and SharedPreferences repository. Riverpod view models in `lib/view_models.dart` drive the Material 3 screens in `lib/features`.
+Models and repositories live in `lib/data`. Riverpod view models live in `lib/state`. The screens, widgets, and feature-specific dialogs live under `lib/features`. Shared confirmations and snackbar feedback are in `lib/features/shared`, with app-wide styling in `lib/app_theme.dart`.
 
 ```sh
 flutter analyze

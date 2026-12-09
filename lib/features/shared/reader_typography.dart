@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../data/preferences.dart';
-import '../view_models.dart';
-import 'common.dart';
+import 'package:deutsch_geschichten/data/models/user_data.dart';
+import 'package:deutsch_geschichten/features/shared/feedback.dart';
+import 'package:deutsch_geschichten/state/user_view_model.dart';
 
 enum TypographyControl {
   font('Font'),
@@ -107,3 +107,21 @@ class _ReaderTypographyState extends ConsumerState<ReaderTypography> {
     );
   }
 }
+
+Future<void> showReaderTypography(
+  BuildContext context,
+  TypographyControl control,
+) => showDialog<void>(
+  context: context,
+  builder: (context) => AlertDialog(
+    title: Text(control.label),
+    scrollable: true,
+    content: SizedBox(width: 340, child: ReaderTypography(control: control)),
+    actions: [
+      TextButton(
+        onPressed: () => Navigator.pop(context),
+        child: const Text('Done'),
+      ),
+    ],
+  ),
+);

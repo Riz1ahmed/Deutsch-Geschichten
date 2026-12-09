@@ -1,17 +1,21 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:deutsch_geschichten/app.dart';
-import 'package:deutsch_geschichten/data/preferences.dart';
-import 'package:deutsch_geschichten/data/story.dart';
-import 'package:deutsch_geschichten/data/story_repository.dart';
-import 'package:deutsch_geschichten/view_models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:deutsch_geschichten/app.dart';
+import 'package:deutsch_geschichten/data/models/story.dart';
+import 'package:deutsch_geschichten/data/models/user_data.dart';
+import 'package:deutsch_geschichten/data/models/word.dart';
+import 'package:deutsch_geschichten/data/repositories/preferences_repository.dart';
+import 'package:deutsch_geschichten/data/repositories/story_repository.dart';
+import 'package:deutsch_geschichten/state/library_view_model.dart';
+import 'package:deutsch_geschichten/state/user_view_model.dart';
 
 void main() {
   testWidgets('Reader applies the selected marking mode with one tap', (
@@ -255,6 +259,15 @@ void main() {
       await tester.tap(find.widgetWithText(ActionChip, 'hund'));
       await tester.pumpAndSettle();
       expect(find.text('dog'), findsOneWidget);
+      await tester.tap(find.text('Edit meanings'));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextFormField), 'hound');
+      await tester.tap(find.text('Save'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(ActionChip, 'hund'));
+      await tester.pumpAndSettle();
+      expect(find.text('hound'), findsOneWidget);
+
       await tester.tap(find.text('Mark as Unknown'));
       await tester.pumpAndSettle();
       expect(find.text('hund'), findsNothing);
@@ -276,7 +289,7 @@ void main() {
       expect(find.text('hund'), findsNothing);
       final storedWord = (await PreferencesRepository().load()).words['hund'];
       expect(storedWord?.status, WordStatus.known);
-      expect(storedWord?.meanings, ['dog']);
+      expect(storedWord?.meanings, ['hound']);
       await tester.pageBack();
       await tester.pumpAndSettle();
 
@@ -405,6 +418,18 @@ void main() {
       await tester.tap(instructions);
       await tester.pumpAndSettle();
       expect(clipboard, Story.aiInstructions(nextId));
+      final notice = find.byType(SnackBar);
+      expect(
+        find.descendant(
+          of: notice,
+          matching: find.text('AI instructions copied.'),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        Theme.of(tester.element(notice)).snackBarTheme.behavior,
+        SnackBarBehavior.floating,
+      );
       expect(clipboard, contains('Length: about six short paragraphs'));
       expect(clipboard, contains('German level: A2'));
       expect(clipboard, isNot(contains('exactly six')));

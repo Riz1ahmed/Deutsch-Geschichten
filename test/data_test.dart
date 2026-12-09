@@ -1,14 +1,17 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:deutsch_geschichten/data/preferences.dart';
-import 'package:deutsch_geschichten/data/story.dart';
-import 'package:deutsch_geschichten/data/story_repository.dart';
-import 'package:deutsch_geschichten/view_models.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:deutsch_geschichten/data/models/story.dart';
+import 'package:deutsch_geschichten/data/models/word.dart';
+import 'package:deutsch_geschichten/data/repositories/preferences_repository.dart';
+import 'package:deutsch_geschichten/data/repositories/story_repository.dart';
+import 'package:deutsch_geschichten/state/library_view_model.dart';
+import 'package:deutsch_geschichten/state/user_view_model.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

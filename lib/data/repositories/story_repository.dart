@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'story.dart';
+import 'package:deutsch_geschichten/data/models/story.dart';
 
 class StoryLibrary {
   const StoryLibrary(this.stories, this.nextId, this.unavailableCount);

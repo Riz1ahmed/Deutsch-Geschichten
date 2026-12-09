@@ -5,14 +5,10 @@ import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/preferences.dart';
-import '../../view_models.dart';
-import '../common.dart';
-import '../word_actions.dart';
-
-enum _Restore { merge, replace }
-
-enum _WordAction { changeStatus, editMeanings, clear }
+import 'package:deutsch_geschichten/data/models/word.dart';
+import 'package:deutsch_geschichten/features/shared/feedback.dart';
+import 'package:deutsch_geschichten/features/vocabulary/vocabulary_dialogs.dart';
+import 'package:deutsch_geschichten/state/user_view_model.dart';
 
 class VocabularyScreen extends ConsumerStatefulWidget {
   const VocabularyScreen({super.key, this.initialFilter});
@@ -61,38 +57,11 @@ class _VocabularyScreenState extends ConsumerState<VocabularyScreen> {
         utf8.decode(await files.single.readAsBytes()),
       );
       if (!mounted) return;
-      final mode = await showDialog<_Restore>(
-        context: context,
-        builder: (context) => SimpleDialog(
-          title: Text('Restore ${backup.length} saved words?'),
-          children: [
-            SimpleDialogOption(
-              onPressed: () => Navigator.pop(context, _Restore.merge),
-              child: const ListTile(
-                title: Text('Merge'),
-                subtitle: Text(
-                  'Add words and update duplicates from the backup.',
-                ),
-              ),
-            ),
-            SimpleDialogOption(
-              onPressed: () => Navigator.pop(context, _Restore.replace),
-              child: const ListTile(
-                title: Text('Replace'),
-                subtitle: Text('Replace all saved words with the backup.'),
-              ),
-            ),
-            SimpleDialogOption(
-              onPressed: () => Navigator.pop(context),
-              child: const Text('Cancel'),
-            ),
-          ],
-        ),
-      );
+      final mode = await showVocabularyRestore(context, backup.length);
       if (mode == null || !mounted) return;
       await ref
           .read(userProvider.notifier)
-          .restore(backup, replace: mode == _Restore.replace);
+          .restore(backup, replace: mode == VocabularyRestore.replace);
       if (mounted) notify(context, 'Vocabulary restored.');
     } on FormatException catch (error) {
       if (mounted) notify(context, error.message);
@@ -105,64 +74,19 @@ class _VocabularyScreenState extends ConsumerState<VocabularyScreen> {
 
   Future<void> showWord(String word, Word entry) async {
     final known = entry.status == WordStatus.known;
-    final action = await showDialog<_WordAction>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(word),
-        scrollable: true,
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              known ? 'Known' : 'Unknown',
-              style: Theme.of(context).textTheme.labelLarge,
-            ),
-            const SizedBox(height: 8),
-            if (entry.meanings.isEmpty)
-              const Text('No meanings saved.')
-            else
-              for (final meaning in entry.meanings)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 6),
-                  child: Text(meaning),
-                ),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, _WordAction.changeStatus),
-            child: Text(known ? 'Mark as Unknown' : 'Mark as Known'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(context, _WordAction.editMeanings),
-            child: Text(
-              entry.meanings.isEmpty ? 'Add meaning' : 'Edit meanings',
-            ),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(context, _WordAction.clear),
-            child: const Text('Clear'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Close'),
-          ),
-        ],
-      ),
-    );
+    final action = await showWordDetails(context, word, entry);
     if (!mounted) return;
     switch (action) {
-      case _WordAction.changeStatus:
+      case VocabularyWordAction.changeStatus:
         await save(
           context,
           ref
               .read(userProvider.notifier)
               .mark(word, known ? WordStatus.unknown : WordStatus.known),
         );
-      case _WordAction.editMeanings:
+      case VocabularyWordAction.editMeanings:
         await editMeanings(context, ref, word);
-      case _WordAction.clear:
+      case VocabularyWordAction.clear:
         await confirmClear(context, ref, word);
       case null:
         break;
