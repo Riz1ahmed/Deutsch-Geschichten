@@ -66,9 +66,9 @@ class _ReaderTypographyState extends ConsumerState<ReaderTypography> {
           Text('Font size  ${size.round()} sp'),
           Slider(
             value: size,
-            min: 14,
-            max: 28,
-            divisions: 14,
+            min: UserData.minFontSize,
+            max: UserData.maxFontSize,
+            divisions: (UserData.maxFontSize - UserData.minFontSize).toInt(),
             label: '${size.round()}',
             onChanged: (value) => setState(() => _previewSize = value),
             onChangeEnd: (value) async {

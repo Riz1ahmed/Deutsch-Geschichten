@@ -48,7 +48,12 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect((await PreferencesRepository().load()).storySort, StorySort.oldest);
-    await tester.tap(find.text('Der kleine Hund'));
+    await tester.tap(find.byTooltip('Search stories'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'Der kleine Hund');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(Card, 'Der kleine Hund'));
     await tester.pumpAndSettle();
 
     expect(container.read(userProvider).requireValue.lastStory, 1);
@@ -166,6 +171,14 @@ void main() {
     await tester.tap(find.text('Mark as completed'));
     await tester.pumpAndSettle();
     expect(container.read(userProvider).requireValue.completed, {1});
+    await tester.ensureVisible(find.text('Next story'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next story'));
+    await tester.pumpAndSettle();
+    expect(find.text('Die drei kleinen Schweine'), findsOneWidget);
+    expect(container.read(userProvider).requireValue.lastStory, 2);
+    expect(container.read(userProvider).requireValue.completed, {1});
+
     await tester.pageBack();
     await tester.pumpAndSettle();
     expect(find.byTooltip('Continue reading'), findsOneWidget);
@@ -239,8 +252,9 @@ void main() {
             .selected,
         isTrue,
       );
-      await tester.tap(find.byTooltip('Word actions'));
+      await tester.tap(find.widgetWithText(ActionChip, 'hund'));
       await tester.pumpAndSettle();
+      expect(find.text('dog'), findsOneWidget);
       await tester.tap(find.text('Mark as Unknown'));
       await tester.pumpAndSettle();
       expect(find.text('hund'), findsNothing);
@@ -255,7 +269,7 @@ void main() {
         isTrue,
       );
       expect(find.text('hund'), findsOneWidget);
-      await tester.tap(find.byTooltip('Word actions'));
+      await tester.tap(find.widgetWithText(ActionChip, 'hund'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Mark as Known'));
       await tester.pumpAndSettle();

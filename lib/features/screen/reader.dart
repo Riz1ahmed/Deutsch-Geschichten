@@ -11,8 +11,9 @@ import '../reader_typography.dart';
 enum _WordAction { known, unknown, clear }
 
 class ReaderScreen extends ConsumerStatefulWidget {
-  const ReaderScreen(this.story, {super.key});
+  const ReaderScreen(this.story, {super.key, this.readingOrder = const []});
   final Story story;
+  final List<Story> readingOrder;
 
   @override
   ConsumerState<ReaderScreen> createState() => _ReaderScreenState();
@@ -73,9 +74,22 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     ),
   );
 
+  void openNext(Story story) {
+    save(context, ref.read(userProvider.notifier).openStory(story.id));
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => ReaderScreen(story, readingOrder: widget.readingOrder),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final story = widget.story;
+    final index = widget.readingOrder.indexWhere((item) => item.id == story.id);
+    final next = index >= 0 && index + 1 < widget.readingOrder.length
+        ? widget.readingOrder[index + 1]
+        : null;
     final data = ref.watch(userProvider).requireValue;
     final theme = Theme.of(context);
     final completed = data.completed.contains(story.id);
@@ -205,15 +219,31 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
                     ),
                 ],
                 const SizedBox(height: 16),
-                FilledButton.tonalIcon(
-                  onPressed: () => save(
-                    context,
-                    ref.read(userProvider.notifier).toggleCompletion(story.id),
-                  ),
-                  icon: Icon(completed ? Icons.check_circle : Icons.check),
-                  label: Text(
-                    completed ? 'Mark as unread' : 'Mark as completed',
-                  ),
+                Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    FilledButton.tonalIcon(
+                      onPressed: () => save(
+                        context,
+                        ref
+                            .read(userProvider.notifier)
+                            .toggleCompletion(story.id),
+                      ),
+                      icon: Icon(completed ? Icons.check_circle : Icons.check),
+                      label: Text(
+                        completed ? 'Mark as unread' : 'Mark as completed',
+                      ),
+                    ),
+                    if (next != null)
+                      FilledButton.icon(
+                        onPressed: () => openNext(next),
+                        iconAlignment: IconAlignment.end,
+                        icon: const Icon(Icons.arrow_forward),
+                        label: const Text('Next story'),
+                      ),
+                  ],
                 ),
               ],
             ),

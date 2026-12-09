@@ -103,6 +103,9 @@ enum ReaderAlignment {
 }
 
 class UserData {
+  static const minFontSize = 10.0;
+  static const maxFontSize = 28.0;
+
   const UserData({
     this.words = const {},
     this.completed = const {},
@@ -178,7 +181,10 @@ class UserData {
       (json['completed_stories'] as List? ?? []).whereType<int>(),
     ),
     lastStory: json['last_story'] as int?,
-    fontSize: (json['font_size'] as num? ?? 18).toDouble().clamp(14.0, 28.0),
+    fontSize: (json['font_size'] as num? ?? 18).toDouble().clamp(
+      minFontSize,
+      maxFontSize,
+    ),
     readerFont:
         ReaderFont.values
             .where((font) => font.name == json['reader_font'])

@@ -213,14 +213,14 @@ void main() {
         user.openStory(4),
         user.toggleCompletion(4),
         user.change(
-          (value) => value.copyWith(showEnglish: false, fontSize: 24),
+          (value) => value.copyWith(showEnglish: false, fontSize: 10),
         ),
       ]);
       final stored = await PreferencesRepository().load();
       expect(stored.lastStory, 4);
       expect(stored.completed, {4});
       expect(stored.showEnglish, false);
-      expect(stored.fontSize, 24);
+      expect(stored.fontSize, 10);
 
       final backup = VocabularyBackup.decode(
         VocabularyBackup.encode(stored.words),

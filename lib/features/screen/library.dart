@@ -22,14 +22,16 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
   bool searching = false;
   String? selectedTag;
 
-  Future<void> open(Story story) async {
+  Future<void> open(Story story, List<Story> readingOrder) async {
     final update = save(
       context,
       ref.read(userProvider.notifier).openStory(story.id),
     );
-    await Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (context) => ReaderScreen(story)));
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (context) => ReaderScreen(story, readingOrder: readingOrder),
+      ),
+    );
     await update;
   }
 
@@ -111,18 +113,29 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
             final selection = tags.containsKey(selectedTag)
                 ? selectedTag
                 : null;
-            final matching = stories.where((story) {
-              return (selection == null ||
-                      story.tags.any(
-                        (tag) => Story.tagKey(tag) == selection,
-                      )) &&
-                  [
-                    story.title.de,
-                    story.title.en,
-                    ...story.tags,
-                    '${story.id}',
-                  ].any((field) => Story.tagKey(field).contains(query));
-            }).toList()..sort((a, b) => _compareStories(a, b, data.storySort));
+            final sorted = stories.toList()
+              ..sort((a, b) => _compareStories(a, b, data.storySort));
+            final readingOrder = selection == null
+                ? sorted
+                : sorted
+                      .where(
+                        (story) => story.tags.any(
+                          (tag) => Story.tagKey(tag) == selection,
+                        ),
+                      )
+                      .toList();
+            final matching = query.isEmpty
+                ? readingOrder
+                : readingOrder
+                      .where(
+                        (story) => [
+                          story.title.de,
+                          story.title.en,
+                          ...story.tags,
+                          '${story.id}',
+                        ].any((field) => Story.tagKey(field).contains(query)),
+                      )
+                      .toList();
             final model = ref.read(userProvider.notifier);
             Widget card(int index) {
               final story = matching[index];
@@ -130,7 +143,7 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
                 story,
                 data.storyView,
                 data.completed.contains(story.id),
-                () => open(story),
+                () => open(story, readingOrder),
               );
             }
 
@@ -188,7 +201,12 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen> {
                                 IconButton(
                                   tooltip: 'Continue reading',
                                   icon: const Icon(Icons.history, size: 21),
-                                  onPressed: () => open(last),
+                                  onPressed: () => open(
+                                    last,
+                                    readingOrder.contains(last)
+                                        ? readingOrder
+                                        : sorted,
+                                  ),
                                 ),
                               IconButton(
                                 tooltip: 'Import Story',

@@ -103,6 +103,72 @@ class _VocabularyScreenState extends ConsumerState<VocabularyScreen> {
     }
   }
 
+  Future<void> showWord(String word, Word entry) async {
+    final known = entry.status == WordStatus.known;
+    final action = await showDialog<_WordAction>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(word),
+        scrollable: true,
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              known ? 'Known' : 'Unknown',
+              style: Theme.of(context).textTheme.labelLarge,
+            ),
+            const SizedBox(height: 8),
+            if (entry.meanings.isEmpty)
+              const Text('No meanings saved.')
+            else
+              for (final meaning in entry.meanings)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Text(meaning),
+                ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, _WordAction.changeStatus),
+            child: Text(known ? 'Mark as Unknown' : 'Mark as Known'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context, _WordAction.editMeanings),
+            child: Text(
+              entry.meanings.isEmpty ? 'Add meaning' : 'Edit meanings',
+            ),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context, _WordAction.clear),
+            child: const Text('Clear'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('Close'),
+          ),
+        ],
+      ),
+    );
+    if (!mounted) return;
+    switch (action) {
+      case _WordAction.changeStatus:
+        await save(
+          context,
+          ref
+              .read(userProvider.notifier)
+              .mark(word, known ? WordStatus.unknown : WordStatus.known),
+        );
+      case _WordAction.editMeanings:
+        await editMeanings(context, ref, word);
+      case _WordAction.clear:
+        await confirmClear(context, ref, word);
+      case null:
+        break;
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final words = ref.watch(userProvider).requireValue.words;
@@ -180,62 +246,31 @@ class _VocabularyScreenState extends ConsumerState<VocabularyScreen> {
                     ? 'Tap a German word in a story to start saving vocabulary.'
                     : 'No matching words.',
               ),
-            for (final entry in matching)
-              Card(
-                child: ListTile(
-                  isThreeLine: entry.value.meanings.isNotEmpty,
-                  title: Text(entry.key),
-                  subtitle: Text(
-                    [
+            Wrap(
+              spacing: 6,
+              runSpacing: 2,
+              children: [
+                for (final entry in matching)
+                  ActionChip(
+                    visualDensity: VisualDensity.compact,
+                    avatar: Icon(
                       entry.value.status == WordStatus.known
-                          ? 'Known'
-                          : 'Unknown',
-                      ...entry.value.meanings,
-                    ].join('\n'),
+                          ? Icons.check_circle_outline
+                          : Icons.help_outline,
+                      size: 15,
+                    ),
+                    label: Text(
+                      entry.key,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    tooltip: entry.value.status == WordStatus.known
+                        ? 'Known'
+                        : 'Unknown',
+                    onPressed: () => showWord(entry.key, entry.value),
                   ),
-                  trailing: PopupMenuButton<_WordAction>(
-                    tooltip: 'Word actions',
-                    onSelected: (action) {
-                      switch (action) {
-                        case _WordAction.changeStatus:
-                          save(
-                            context,
-                            ref
-                                .read(userProvider.notifier)
-                                .mark(
-                                  entry.key,
-                                  entry.value.status == WordStatus.known
-                                      ? WordStatus.unknown
-                                      : WordStatus.known,
-                                ),
-                          );
-                        case _WordAction.editMeanings:
-                          editMeanings(context, ref, entry.key);
-                        case _WordAction.clear:
-                          confirmClear(context, ref, entry.key);
-                      }
-                    },
-                    itemBuilder: (_) => [
-                      PopupMenuItem(
-                        value: _WordAction.changeStatus,
-                        child: Text(
-                          entry.value.status == WordStatus.known
-                              ? 'Mark as Unknown'
-                              : 'Mark as Known',
-                        ),
-                      ),
-                      const PopupMenuItem(
-                        value: _WordAction.editMeanings,
-                        child: Text('Edit meanings'),
-                      ),
-                      const PopupMenuItem(
-                        value: _WordAction.clear,
-                        child: Text('Clear'),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
+              ],
+            ),
           ],
         ),
       ),
