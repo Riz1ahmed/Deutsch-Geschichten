@@ -1,0 +1,51 @@
+{
+  "id": 54,
+  "title": {
+    "de": "Die Schöne und das Biest",
+    "en": "Beauty and the Beast"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic"],
+  "image": "54.webp",
+  "story": [
+    {
+      "de": "Ein Kaufmann verirrt sich im Wald und findet ein großes Schloss.",
+      "en": "A merchant gets lost in the forest and finds a large castle."
+    },
+    {
+      "de": "Im Garten pflückt er eine Rose für seine Tochter.",
+      "en": "In the garden he picks a rose for his daughter."
+    },
+    {
+      "de": "Ein Biest wird wütend und verlangt, dass der Mann zurückkommt.",
+      "en": "A beast becomes angry and demands that the man return."
+    },
+    {
+      "de": "Seine Tochter möchte ihn retten und geht selbst zum Schloss.",
+      "en": "His daughter wants to save him and goes to the castle herself."
+    },
+    {
+      "de": "Zuerst hat sie Angst vor dem Biest, doch es behandelt sie freundlich.",
+      "en": "At first she is afraid of the beast, but it treats her kindly."
+    },
+    {
+      "de": "Sie essen zusammen und sprechen jeden Abend miteinander.",
+      "en": "They eat together and talk to each other every evening."
+    },
+    {
+      "de": "Als ihr Vater krank wird, darf sie nach Hause gehen.",
+      "en": "When her father becomes ill, she is allowed to go home."
+    },
+    {
+      "de": "Später kehrt sie zurück und findet das Biest sehr schwach im Garten.",
+      "en": "Later she returns and finds the beast very weak in the garden."
+    },
+    {
+      "de": "Sie sagt ihm, dass sie ihn liebt, und plötzlich wird er zu einem Prinzen.",
+      "en": "She tells him that she loves him, and suddenly he turns into a prince."
+    },
+    {
+      "de": "Sie verstehen, dass ein gutes Herz wichtiger ist als ein schönes Gesicht.",
+      "en": "They understand that a good heart is more important than a beautiful face."
+    }
+  ]
+}

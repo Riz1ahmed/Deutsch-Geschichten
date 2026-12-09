@@ -1,0 +1,51 @@
+{
+  "id": 59,
+  "title": {
+    "de": "Die drei Ziegenböcke",
+    "en": "The Three Billy Goats Gruff"
+  },
+  "tags": ["A1", "Folktale", "Animals"],
+  "image": "59.webp",
+  "story": [
+    {
+      "de": "Drei Ziegenböcke leben in einem Tal.",
+      "en": "Three billy goats live in a valley."
+    },
+    {
+      "de": "Auf der anderen Seite eines Flusses wächst frisches grünes Gras.",
+      "en": "Fresh green grass grows on the other side of a river."
+    },
+    {
+      "de": "Sie müssen über eine Brücke gehen, um dorthin zu kommen.",
+      "en": "They must cross a bridge to get there."
+    },
+    {
+      "de": "Unter der Brücke wohnt ein böser Troll.",
+      "en": "An evil troll lives under the bridge."
+    },
+    {
+      "de": "Der kleinste Ziegenbock geht zuerst über die Brücke.",
+      "en": "The smallest billy goat crosses the bridge first."
+    },
+    {
+      "de": "Der Troll will ihn fressen, aber der Kleine sagt: „Mein Bruder ist größer.“",
+      "en": "The troll wants to eat him, but the little one says, “My brother is bigger.”"
+    },
+    {
+      "de": "Auch der zweite Ziegenbock darf weitergehen, weil der dritte noch größer ist.",
+      "en": "The second billy goat is also allowed to pass because the third is even bigger."
+    },
+    {
+      "de": "Dann kommt der größte Ziegenbock, und der Troll springt auf die Brücke.",
+      "en": "Then the biggest billy goat arrives, and the troll jumps onto the bridge."
+    },
+    {
+      "de": "Der starke Ziegenbock stößt den Troll in den Fluss.",
+      "en": "The strong billy goat knocks the troll into the river."
+    },
+    {
+      "de": "Jetzt können alle drei in Ruhe das frische Gras fressen.",
+      "en": "Now all three can eat the fresh grass in peace."
+    }
+  ]
+}

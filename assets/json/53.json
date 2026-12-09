@@ -1,0 +1,51 @@
+{
+  "id": 53,
+  "title": {
+    "de": "Der gestiefelte Kater",
+    "en": "Puss in Boots"
+  },
+  "tags": ["A2", "Fairy Tale", "Animals"],
+  "image": "53.webp",
+  "story": [
+    {
+      "de": "Ein Müller stirbt und hinterlässt seinem jüngsten Sohn nur einen Kater.",
+      "en": "A miller dies and leaves his youngest son only a cat."
+    },
+    {
+      "de": "Der junge Mann ist traurig, weil er kein Geld hat.",
+      "en": "The young man is sad because he has no money."
+    },
+    {
+      "de": "Doch der Kater kann sprechen und bittet um ein Paar Stiefel.",
+      "en": "But the cat can talk and asks for a pair of boots."
+    },
+    {
+      "de": "Mit seinen Stiefeln geht er auf die Jagd und bringt dem König Geschenke.",
+      "en": "With his boots on, he goes hunting and brings gifts to the king."
+    },
+    {
+      "de": "Er behauptet, die Geschenke kommen von einem reichen Grafen.",
+      "en": "He claims that the gifts come from a rich count."
+    },
+    {
+      "de": "Eines Tages begegnet der junge Mann dem König und seiner Tochter.",
+      "en": "One day the young man meets the king and his daughter."
+    },
+    {
+      "de": "Der Kater geht inzwischen zu einem mächtigen Zauberer in einem Schloss.",
+      "en": "Meanwhile the cat goes to a powerful magician in a castle."
+    },
+    {
+      "de": "Er bittet den Zauberer, sich in eine kleine Maus zu verwandeln.",
+      "en": "He asks the magician to turn into a little mouse."
+    },
+    {
+      "de": "Als der Zauberer das tut, fängt der Kater die Maus und bekommt das Schloss.",
+      "en": "When the magician does so, the cat catches the mouse and gains the castle."
+    },
+    {
+      "de": "Der junge Mann heiratet die Prinzessin und dankt seinem klugen Kater.",
+      "en": "The young man marries the princess and thanks his clever cat."
+    }
+  ]
+}

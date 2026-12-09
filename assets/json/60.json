@@ -1,0 +1,51 @@
+{
+  "id": 60,
+  "title": {
+    "de": "Der Pfannkuchen",
+    "en": "The Runaway Pancake"
+  },
+  "tags": ["A1", "Folktale", "Humor"],
+  "image": "60.webp",
+  "story": [
+    {
+      "de": "Eine alte Frau macht einen großen Pfannkuchen für ihre Familie.",
+      "en": "An old woman makes a big pancake for her family."
+    },
+    {
+      "de": "Plötzlich springt der Pfannkuchen aus der Pfanne.",
+      "en": "Suddenly the pancake jumps out of the pan."
+    },
+    {
+      "de": "Er rollt durch die offene Tür und über die Straße.",
+      "en": "He rolls through the open door and across the road."
+    },
+    {
+      "de": "Die Frau läuft hinter ihm her, aber sie kann ihn nicht fangen.",
+      "en": "The woman runs after him, but she cannot catch him."
+    },
+    {
+      "de": "Auf dem Weg trifft er eine Kuh, einen Hund und ein Huhn.",
+      "en": "On the way he meets a cow, a dog and a hen."
+    },
+    {
+      "de": "Alle möchten ihn essen, doch er rollt einfach weiter.",
+      "en": "Everyone wants to eat him, but he simply keeps rolling."
+    },
+    {
+      "de": "Schließlich trifft er ein Schwein in der Nähe eines Flusses.",
+      "en": "Finally he meets a pig near a river."
+    },
+    {
+      "de": "Das Schwein sagt, dass es ihm über den Fluss helfen kann.",
+      "en": "The pig says that it can help him across the river."
+    },
+    {
+      "de": "Der Pfannkuchen rollt näher und vertraut dem Schwein.",
+      "en": "The pancake rolls closer and trusts the pig."
+    },
+    {
+      "de": "Doch das Schwein öffnet sein Maul und frisst den Pfannkuchen auf.",
+      "en": "But the pig opens its mouth and eats the pancake up."
+    }
+  ]
+}

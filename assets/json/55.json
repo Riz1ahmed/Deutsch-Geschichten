@@ -1,0 +1,51 @@
+{
+  "id": 55,
+  "title": {
+    "de": "Der Rattenfänger von Hameln",
+    "en": "The Pied Piper of Hamelin"
+  },
+  "tags": ["A2", "Folktale", "Magic"],
+  "image": "55.webp",
+  "story": [
+    {
+      "de": "In der Stadt Hameln gibt es sehr viele Ratten.",
+      "en": "There are a great many rats in the town of Hamelin."
+    },
+    {
+      "de": "Sie fressen das Essen und laufen durch die Häuser.",
+      "en": "They eat the food and run through the houses."
+    },
+    {
+      "de": "Eines Tages kommt ein Mann mit einer Flöte in die Stadt.",
+      "en": "One day a man with a flute comes to the town."
+    },
+    {
+      "de": "Die Einwohner versprechen ihm Geld, wenn er die Ratten vertreibt.",
+      "en": "The inhabitants promise him money if he drives the rats away."
+    },
+    {
+      "de": "Er spielt auf seiner Flöte, und alle Ratten folgen ihm zum Fluss.",
+      "en": "He plays his flute, and all the rats follow him to the river."
+    },
+    {
+      "de": "Bald sind die Straßen frei von Ratten.",
+      "en": "Soon the streets are free of rats."
+    },
+    {
+      "de": "Doch die Einwohner wollen dem Mann sein Geld nicht geben.",
+      "en": "But the inhabitants do not want to give the man his money."
+    },
+    {
+      "de": "Der Rattenfänger ist wütend und kommt später zurück.",
+      "en": "The piper is angry and comes back later."
+    },
+    {
+      "de": "Er spielt wieder, und diesmal folgen ihm die Kinder aus der Stadt.",
+      "en": "He plays again, and this time the children follow him out of town."
+    },
+    {
+      "de": "Die Eltern suchen vergeblich nach ihnen und bereuen ihr gebrochenes Versprechen.",
+      "en": "The parents search for them in vain and regret breaking their promise."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 57,
+  "title": {
+    "de": "Die kleine rote Henne",
+    "en": "The Little Red Hen"
+  },
+  "tags": ["A1", "Fable", "Animals"],
+  "image": "57.webp",
+  "story": [
+    {
+      "de": "Eine kleine rote Henne lebt mit anderen Tieren auf einem Bauernhof.",
+      "en": "A little red hen lives with other animals on a farm."
+    },
+    {
+      "de": "Eines Tages findet sie einige Weizenkörner.",
+      "en": "One day she finds some grains of wheat."
+    },
+    {
+      "de": "Sie fragt: „Wer hilft mir, den Weizen zu pflanzen?“",
+      "en": "She asks, “Who will help me plant the wheat?”"
+    },
+    {
+      "de": "Der Hund, die Katze und die Ente sagen alle Nein.",
+      "en": "The dog, the cat and the duck all say no."
+    },
+    {
+      "de": "Die Henne pflanzt den Weizen allein und gießt ihn jeden Tag.",
+      "en": "The hen plants the wheat alone and waters it every day."
+    },
+    {
+      "de": "Als der Weizen groß ist, erntet sie ihn ohne Hilfe.",
+      "en": "When the wheat is tall, she harvests it without help."
+    },
+    {
+      "de": "Sie macht Mehl daraus und backt ein schönes Brot.",
+      "en": "She makes flour from it and bakes a lovely loaf of bread."
+    },
+    {
+      "de": "Bald riecht es im ganzen Haus nach frischem Brot.",
+      "en": "Soon the whole house smells of fresh bread."
+    },
+    {
+      "de": "Jetzt wollen alle Tiere ein Stück haben.",
+      "en": "Now all the animals want a piece."
+    },
+    {
+      "de": "Die Henne sagt: „Ihr habt mir nicht geholfen, deshalb esse ich das Brot allein.“",
+      "en": "The hen says, “You did not help me, so I will eat the bread alone.”"
+    }
+  ]
+}

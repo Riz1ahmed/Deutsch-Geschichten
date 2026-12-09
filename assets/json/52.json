@@ -1,0 +1,51 @@
+{
+  "id": 52,
+  "title": {
+    "de": "Jack und die Bohnenranke",
+    "en": "Jack and the Beanstalk"
+  },
+  "tags": ["A2", "Fairy Tale", "Magic", "Adventure"],
+  "image": "52.webp",
+  "story": [
+    {
+      "de": "Jack lebt mit seiner Mutter in einem kleinen Haus.",
+      "en": "Jack lives with his mother in a little house."
+    },
+    {
+      "de": "Sie sind arm, deshalb soll Jack ihre Kuh verkaufen.",
+      "en": "They are poor, so Jack is supposed to sell their cow."
+    },
+    {
+      "de": "Auf dem Markt tauscht er die Kuh gegen fünf magische Bohnen.",
+      "en": "At the market he trades the cow for five magic beans."
+    },
+    {
+      "de": "Seine Mutter ist wütend und wirft die Bohnen aus dem Fenster.",
+      "en": "His mother is angry and throws the beans out of the window."
+    },
+    {
+      "de": "Am nächsten Morgen steht eine riesige Bohnenranke im Garten.",
+      "en": "The next morning a giant beanstalk stands in the garden."
+    },
+    {
+      "de": "Jack klettert hinauf und entdeckt ein Schloss über den Wolken.",
+      "en": "Jack climbs up and discovers a castle above the clouds."
+    },
+    {
+      "de": "Dort lebt ein Riese, der einen Schatz besitzt.",
+      "en": "A giant who owns a treasure lives there."
+    },
+    {
+      "de": "Jack nimmt eine goldene Henne mit und klettert schnell hinunter.",
+      "en": "Jack takes a golden hen and quickly climbs down."
+    },
+    {
+      "de": "Der Riese folgt ihm, aber Jack fällt die Bohnenranke mit einer Axt.",
+      "en": "The giant follows him, but Jack cuts down the beanstalk with an axe."
+    },
+    {
+      "de": "Die Henne legt goldene Eier, und Jack und seine Mutter haben genug Geld.",
+      "en": "The hen lays golden eggs, and Jack and his mother have enough money."
+    }
+  ]
+}

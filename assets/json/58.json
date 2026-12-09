@@ -1,0 +1,51 @@
+{
+  "id": 58,
+  "title": {
+    "de": "Die Steinsuppe",
+    "en": "Stone Soup"
+  },
+  "tags": ["A2", "Folktale", "Kindness"],
+  "image": "58.webp",
+  "story": [
+    {
+      "de": "Ein müder Reisender kommt in ein kleines Dorf.",
+      "en": "A tired traveler arrives in a small village."
+    },
+    {
+      "de": "Er hat Hunger, aber niemand möchte ihm etwas zu essen geben.",
+      "en": "He is hungry, but nobody wants to give him anything to eat."
+    },
+    {
+      "de": "Da stellt er einen großen Topf mit Wasser auf das Feuer.",
+      "en": "So he puts a large pot of water over the fire."
+    },
+    {
+      "de": "Er legt einen sauberen Stein hinein und sagt: „Ich koche Steinsuppe.“",
+      "en": "He puts a clean stone inside and says, “I am making stone soup.”"
+    },
+    {
+      "de": "Die Leute werden neugierig und kommen näher.",
+      "en": "The people become curious and come closer."
+    },
+    {
+      "de": "Der Mann erklärt, dass die Suppe mit etwas Gemüse besser schmecken würde.",
+      "en": "The man explains that the soup would taste better with some vegetables."
+    },
+    {
+      "de": "Eine Frau bringt Karotten, ein Mann Kartoffeln und ein Kind etwas Salz.",
+      "en": "A woman brings carrots, a man potatoes and a child some salt."
+    },
+    {
+      "de": "Immer mehr Menschen bringen etwas für die Suppe.",
+      "en": "More and more people bring something for the soup."
+    },
+    {
+      "de": "Am Ende nehmen sie den Stein heraus und essen gemeinsam die leckere Suppe.",
+      "en": "In the end they take out the stone and eat the delicious soup together."
+    },
+    {
+      "de": "Alle merken, wie viel man erreichen kann, wenn jeder etwas beiträgt.",
+      "en": "Everyone realizes how much can be achieved when each person contributes something."
+    }
+  ]
+}

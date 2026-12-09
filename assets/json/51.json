@@ -1,0 +1,51 @@
+{
+  "id": 51,
+  "title": {
+    "de": "Goldlöckchen und die drei Bären",
+    "en": "Goldilocks and the Three Bears"
+  },
+  "tags": ["A1", "Fairy Tale", "Animals"],
+  "image": "51.webp",
+  "story": [
+    {
+      "de": "Drei Bären leben in einem kleinen Haus im Wald.",
+      "en": "Three bears live in a little house in the forest."
+    },
+    {
+      "de": "Eines Morgens kochen sie Brei und gehen spazieren.",
+      "en": "One morning they cook porridge and go for a walk."
+    },
+    {
+      "de": "Ein Mädchen mit goldenen Haaren findet das Haus.",
+      "en": "A girl with golden hair finds the house."
+    },
+    {
+      "de": "Sie geht hinein und probiert den Brei aus drei Schüsseln.",
+      "en": "She goes inside and tries the porridge from three bowls."
+    },
+    {
+      "de": "Der Brei in der kleinen Schüssel schmeckt ihr am besten.",
+      "en": "She likes the porridge in the little bowl best."
+    },
+    {
+      "de": "Dann setzt sie sich auf einen kleinen Stuhl, aber er geht kaputt.",
+      "en": "Then she sits on a little chair, but it breaks."
+    },
+    {
+      "de": "Oben findet sie drei Betten und schläft im kleinsten Bett ein.",
+      "en": "Upstairs she finds three beds and falls asleep in the smallest bed."
+    },
+    {
+      "de": "Die Bären kommen nach Hause und sehen das Chaos.",
+      "en": "The bears come home and see the mess."
+    },
+    {
+      "de": "Als sie das Mädchen finden, wacht es auf und bekommt Angst.",
+      "en": "When they find the girl, she wakes up and gets scared."
+    },
+    {
+      "de": "Goldlöckchen läuft schnell nach Hause und geht nie wieder ohne Erlaubnis in ein fremdes Haus.",
+      "en": "Goldilocks runs home and never enters a stranger's house without permission again."
+    }
+  ]
+}

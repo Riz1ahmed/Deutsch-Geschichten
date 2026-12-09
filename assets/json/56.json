@@ -1,0 +1,51 @@
+{
+  "id": 56,
+  "title": {
+    "de": "Der Lebkuchenmann",
+    "en": "The Gingerbread Man"
+  },
+  "tags": ["A1", "Folktale", "Animals"],
+  "image": "56.webp",
+  "story": [
+    {
+      "de": "Eine alte Frau backt einen kleinen Mann aus Lebkuchen.",
+      "en": "An old woman bakes a little man out of gingerbread."
+    },
+    {
+      "de": "Als sie den Ofen öffnet, springt er heraus und läuft weg.",
+      "en": "When she opens the oven, he jumps out and runs away."
+    },
+    {
+      "de": "Die Frau und ihr Mann laufen hinter ihm her.",
+      "en": "The woman and her husband run after him."
+    },
+    {
+      "de": "Der Lebkuchenmann ruft: „Ihr könnt mich nicht fangen!“",
+      "en": "The gingerbread man shouts, “You cannot catch me!”"
+    },
+    {
+      "de": "Eine Kuh und ein Pferd wollen ihn auch fangen.",
+      "en": "A cow and a horse want to catch him too."
+    },
+    {
+      "de": "Er ist aber schneller als alle anderen.",
+      "en": "But he is faster than everyone else."
+    },
+    {
+      "de": "Dann kommt er an einen Fluss und kann nicht weiterlaufen.",
+      "en": "Then he reaches a river and cannot run any farther."
+    },
+    {
+      "de": "Ein Fuchs bietet ihm Hilfe an und trägt ihn auf seinem Rücken.",
+      "en": "A fox offers him help and carries him on his back."
+    },
+    {
+      "de": "Im Wasser klettert der Lebkuchenmann auf die Nase des Fuchses.",
+      "en": "In the water the gingerbread man climbs onto the fox's nose."
+    },
+    {
+      "de": "Der Fuchs wirft ihn in die Luft und frisst ihn auf.",
+      "en": "The fox tosses him into the air and eats him up."
+    }
+  ]
+}

@@ -1,33 +1,73 @@
 # Deutsch Geschichten
 
-An offline Android and iOS Flutter reader with ten illustrated German–English stories from *German A1–A2 10 Short Stories*. The app opens to the story library. Tap a German word to mark it Known or Unknown, or clear a saved word. The Words tab lets you edit multiple meanings and export or restore your vocabulary.
+An offline German–English story reader for Android and iOS. Read illustrated stories at your level, mark unfamiliar words as you go, and build your own vocabulary list.
 
-## Run the project
+[Download the Android APK](https://github.com/Riz1ahmed/Deutsch-Geschichten/releases) · [Run from source](#run-from-source)
 
-Use Flutter 3.44 or later with Dart 3.13 or later. Open the unzipped project folder in Android Studio or VS Code, or run these commands from that folder with an Android or iOS target connected.
+<p align="center">
+  <a href="assets/ss/featuegraphy.webp">
+    <img src="assets/ss/featuegraphy.webp" width="720" alt="Deutsch Geschichten feature preview showing the story library, bilingual reader, vocabulary practice, typography settings, progress, and story import">
+  </a>
+</p>
+
+The current bundled library contains **100 illustrated A1–A2 stories**.
+
+## Features
+
+- **Story library** · Search by title, story number, or tag. Filter by level or category and browse in a two- or three-column grid, a compact list, or detail view.
+- **Bilingual reader** · Read German with optional English translations. Choose from eight bundled fonts or your system font, set the text size from 10 to 28, and switch between left and justified alignment.
+- **Vocabulary** · Mark words as Known or Unknown in the reader with one tap once a mode is selected. Open a word from the compact vocabulary list to see or edit its meanings, change its status, or clear it.
+- **Reading progress** · See known and unknown word counts and completed stories on the home screen. **Continue reading** reopens the most recently viewed story. **Next story** follows the library’s sort order and active tag filter.
+- **Custom stories** · Import an illustrated story at any level using a JSON file and a cover image. The library, fonts, vocabulary, and progress are available offline.
+
+## Import your own story
+
+1. Tap **Import Story** beside **Stories** on the home screen.
+2. Tap **AI Instructions** and paste the prompt into an AI that can generate a JSON file and a cover image. The prompt includes the next story ID, the bilingual JSON format, and guidance for a 2:1 illustrated cover.
+3. Select the JSON and its WebP, PNG, JPG, or JPEG image, then tap **Import Story**. Check that the ID in the JSON matches the one shown in the app.
+
+The **Imported stories** list lets you preview or remove your imported entries. The app saves copies in its local library, names the cover after the story ID, and updates the saved JSON to match.
+
+<details>
+<summary>Story JSON format</summary>
+
+Use a positive integer ID, a bilingual title, tags, a cover filename, and at least one bilingual paragraph. The number below is an example. For an in-app import, use the ID shown on **Import Story**.
+
+```json
+{
+  "id": 101,
+  "title": { "de": "Ein neuer Weg", "en": "A New Path" },
+  "tags": ["A2", "Adventure"],
+  "image": "101.webp",
+  "story": [
+    {
+      "de": "Am Samstag entdeckt Lina einen neuen Weg durch den Wald.",
+      "en": "On Saturday, Lina discovers a new path through the forest."
+    }
+  ]
+}
+```
+
+To bundle stories with the source, place JSON files in `assets/json/` and covers in `assets/images/`, then rebuild the app. Use unique IDs and matching cover filenames.
+
+</details>
+
+## Vocabulary backup
+
+Tap **Known words** or **Unknown words** on the home screen to open **My Vocabulary**. Choose **Export** to save `vocabulary_backup.json`. To restore it, choose **Import**, then **Merge** to add entries and update duplicates, or **Replace** to restore the saved list in full. The backup covers word status and meanings.
+
+## Run from source
+
+Use a Flutter SDK with **Dart 3.13 or later**. Android builds require the Android SDK and Java. iOS builds require macOS and Xcode.
+
+From the project directory, with a device or simulator available:
 
 ```sh
 flutter pub get
 flutter run
 ```
 
-Android builds require the Android SDK and Java. iOS builds require macOS and Xcode. Select your signing team for a physical iOS device. The app reads local data after installation. The development tools may need internet access to obtain dependencies.
-
-## Add a story on your phone
-
-Open **Settings → Import Story**. Copy the JSON template and edit its fields while keeping the assigned integer ID. Save as a UTF-8 JSON file. Select that JSON and a WebP, PNG, JPG or JPEG image, then tap **Import Story**. The app copies both into its private library, names the illustration after the story ID and updates the saved JSON to match the image format. The original source files are preserved.
-
-## Bundle more stories with the source
-
-Put each story JSON in `assets/json/` and its illustration in `assets/images/`. Use a unique positive integer ID, a bilingual `title`, a `level` label, the illustration's filename in `image`, and bilingual entries in `story`. The app discovers bundled entries and derives level filters from the loaded stories. Rebuild to ship changes to bundled assets. When distributing updates, assign bundled additions IDs that avoid collisions with existing users' imports. If a collision occurs, the imported story remains visible.
-
-## Vocabulary backup
-
-In **Words**, choose **Export** and save `vocabulary_backup.json` outside the app. **Import** offers **Merge**, which takes the backup entry for a duplicate word, or **Replace**, which restores the vocabulary from the file. The backup covers word status and meanings. Keep the original JSON and illustration files for imported stories you want to retain outside the app. **Continue reading** opens the most recently viewed story from its beginning.
-
-## Architecture and checks
-
-Models and repositories live in `lib/data`. Riverpod view models live in `lib/state`. The screens, widgets, and feature-specific dialogs live under `lib/features`. Shared confirmations and snackbar feedback are in `lib/features/shared`, with app-wide styling in `lib/app_theme.dart`.
+The app uses Material 3 and Riverpod. Feature screens and their widgets live in [`lib/features`](lib/features/), view models in [`lib/state`](lib/state/), and models and repositories in [`lib/data`](lib/data/).
 
 ```sh
 flutter analyze
