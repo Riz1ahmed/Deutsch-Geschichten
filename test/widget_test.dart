@@ -6,6 +6,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:deutsch_geschichten/app.dart';
@@ -381,9 +382,26 @@ void main() {
       }
       expect(find.byTooltip('Imported story options'), findsNothing);
       expect(find.byTooltip('Delete story'), findsNothing);
+      PackageInfo.setMockInitialValues(
+        appName: 'Deutsch Geschichten',
+        packageName: 'com.tricodelab.deutsch_geschichten',
+        version: '8.1.3',
+        buildNumber: '42',
+        buildSignature: '',
+      );
       await tester.tap(find.byTooltip('Settings'));
       await tester.pumpAndSettle();
       expect(find.text('Import Story'), findsNothing);
+      await tester.scrollUntilVisible(find.text('Developer'), 220);
+      await tester.pumpAndSettle();
+      expect(find.text('Version: 8.1.3+42'), findsOneWidget);
+      expect(find.text('Rizwan Ahmed'), findsOneWidget);
+      expect(find.widgetWithText(InkWell, 'GitHub'), findsOneWidget);
+      expect(find.widgetWithText(InkWell, 'Portfolio'), findsOneWidget);
+      expect(
+        tester.widget<CircleAvatar>(find.byType(CircleAvatar)).backgroundImage,
+        const AssetImage('assets/ss/riz1_scholars.webp'),
+      );
       await tester.pageBack();
       await tester.pumpAndSettle();
       await tester.tap(find.byTooltip('Import Story'));

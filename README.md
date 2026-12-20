@@ -73,3 +73,7 @@ The app uses Material 3 and Riverpod. Feature screens and their widgets live in 
 flutter analyze
 flutter test
 ```
+
+```sh
+flutter build apk --release --target-platform android-arm,android-arm64
+```

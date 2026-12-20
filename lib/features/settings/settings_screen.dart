@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:deutsch_geschichten/features/settings/about_section.dart';
 import 'package:deutsch_geschichten/features/shared/feedback.dart';
 import 'package:deutsch_geschichten/features/shared/reader_typography.dart';
 import 'package:deutsch_geschichten/state/user_view_model.dart';
@@ -61,6 +62,8 @@ class SettingsScreen extends ConsumerWidget {
                 }
               },
             ),
+            const Divider(height: 32),
+            const AboutSection(),
           ],
         ),
       ),

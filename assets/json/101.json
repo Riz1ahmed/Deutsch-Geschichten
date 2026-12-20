@@ -1,0 +1,35 @@
+{
+  "id": 101,
+  "title": {
+    "de": "Das rote Band am Korb",
+    "en": "The Red Ribbon on the Basket"
+  },
+  "level": "A2",
+  "image": "101.webp",
+  "story": [
+    {
+      "de": "Am Samstagmorgen geht Mina auf den Markt. Sie möchte Äpfel für einen Kuchen kaufen. Auf dem Markt duftet es nach frischem Brot.",
+      "en": "On Saturday morning, Mina goes to the market. She wants to buy apples for a cake. The market smells of fresh bread."
+    },
+    {
+      "de": "Vor einem Stand steht ein älterer Mann mit einem Korb voller Äpfel. Plötzlich geht der Griff kaputt. Der Korb fällt auf den Boden, und die Äpfel rollen in alle Richtungen.",
+      "en": "An older man stands in front of a stall with a basket full of apples. Suddenly the handle breaks. The basket falls to the ground, and the apples roll in every direction."
+    },
+    {
+      "de": "Mina hat ein rotes Band in ihrer Tasche. Sie bindet den Griff mit dem Band wieder fest. Der Mann hält den Korb, und Mina hebt die Äpfel auf.",
+      "en": "Mina has a red ribbon in her bag. She uses it to tie the handle back in place. The man holds the basket while Mina picks up the apples."
+    },
+    {
+      "de": "Der Mann lächelt und sagt: „Danke! Ich heiße Paul.“ Er schenkt Mina drei Äpfel. Jetzt hat sie genug für ihren Kuchen.",
+      "en": "The man smiles and says, “Thank you! My name is Paul.” He gives Mina three apples. Now she has enough for her cake."
+    },
+    {
+      "de": "Zu Hause backt Mina den Kuchen. Als er fertig ist, packt sie zwei Stücke ein. Sie hofft, dass Paul noch auf dem Markt ist.",
+      "en": "Mina bakes the cake at home. When it’s ready, she packs up two slices. She hopes Paul is still at the market."
+    },
+    {
+      "de": "Auf dem Markt sieht Mina das rote Band. Paul sitzt mit seinem Korb auf einer Bank. Mina setzt sich zu ihm, und sie essen zusammen Kuchen.",
+      "en": "At the market, Mina spots the red ribbon. Paul is sitting on a bench with his basket. Mina sits down beside him, and they eat cake together."
+    }
+  ]
+}
